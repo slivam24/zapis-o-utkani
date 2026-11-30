@@ -11,6 +11,7 @@ export const CHANGES = [
       '<b>Oblíbený vzhled zápisu</b> si nastavíš v Mém profilu, u jednotlivého zápisu ho jde v kroku Výstup změnit. Záloha profilu ho přenese na jiné zařízení.',
       '<b>Hledání hráče v LOK:</b> hráče, který na soupisce chybí, najdeš podle příjmení nebo čísla LOK. Aplikace ukáže oddíl, ročník a Elo a vyplní jméno, Elo i číslo LOK.',
       'U rozhodčího jde zapsat i <b>e-mail</b>, jak to chce svazový formulář.',
+      'Svazový originál se vyplňuje tak, jak jsou lidé zvyklí: soutěž a skupina zvlášť (KP II, B), sezóna krátce, u hráče jen pořadí na soupisce a jméno (bez Ela a čísla LOK), u neobsazené šachovnice pomlčka a podpisy bez vytištěných jmen.',
     ],
   },
   {

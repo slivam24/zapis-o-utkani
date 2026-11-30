@@ -28,8 +28,10 @@ V kroku Výstup se vybírá vzhled zápisu pro náhled, PDF, PNG, e-mail i sdíl
 - **Svazový originál** (`js/render-sscr.js`): formulář ŠSČR „Zápis o konaném šachovém utkání“ ze stránky
   [Formuláře ŠSČR](https://www.chess.cz/sachovy-svaz-cr/formulare/) (Zápis.pdf, 03/2026) převedený na obrázek
   `img/zapis-sscr.png` (dvojnásobné rozlišení stránky, 64 barev) a údaje vepsané do políček. Souřadnice políček
-  jsou změřené z originálního PDF. U hráče je podle záhlaví „(ELO FRL a LOK)“ Elo FIDE (jinak národní) a číslo LOK,
-  za tím typ hráče. Dlouhý záznam rozhodčího pokračuje na druhé straně. Originál má řádky pro 8 šachovnic,
+  jsou změřené z originálního PDF. Vyplňuje se tak, jak lidé papírový zápis opravdu vyplňují: soutěž a skupina zvlášť
+  (zkratka „KP II B“ → „KP II“ a „B“), sezóna krátce („2026/27“), u hráče jen pořadí na soupisce a jméno (Elo, číslo
+  LOK ani typ hráče se nepíšou, i když je má záhlaví), neobsazená šachovnice pomlčkou, rozhodčí jménem a e-mailem,
+  podpisy bez vytištěných jmen. Dlouhý záznam rozhodčího pokračuje na druhé straně. Originál má řádky pro 8 šachovnic,
   zápis s víc šachovnicemi se vykreslí přehledně. Loga kraje a družstev se do originálu nekreslí.
 
 Při nové verzi formuláře na chess.cz: stáhnout Zápis.pdf, převést
@@ -42,7 +44,7 @@ Hráč, který na soupisce chybí, se v kroku Sestavy najde podle příjmení (b
 „nov ja“) nebo čísla LOK (`js/lok.js`). Listinu `data/lok.json` připravuje úloha Aktualizace soupisek
 ze stejné listiny LOK, ze které bere Elo (`lokIndex` ve `scripts/lok.mjs`): oddíly zvlášť, hráči jako
 `[ID, jméno, oddíl, ročník, národní Elo, FIDE]`. Aplikace ji stáhne až při prvním hledání a service worker
-ji uloží pro provoz bez internetu. Vybraný hráč se přidá i s číslem LOK, které se pak píše do svazového originálu.
+ji uloží pro provoz bez internetu. Vybraný hráč se přidá i s číslem LOK.
 
 ### Partie v PGN
 
