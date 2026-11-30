@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { xlsToGrid } from '../scripts/xls.mjs';
-import { readLok, applyLok } from '../scripts/lok.mjs';
+import { readLok, applyLok, lokIndex } from '../scripts/lok.mjs';
+import { unpackLok, searchLok, plain } from '../js/lok.js';
 import { toDoc, parseAllRosters } from '../scripts/chesscz.mjs';
 
 // Výřez listiny LOK ve formátu .xls (BIFF8) se stejnými sloupci jako lok_sm_cz.xls z elo.miramal.com.
@@ -28,7 +29,7 @@ test('xls: jiný soubor než .xls se odmítne', () => {
 test('LOK: hráči podle ID i FIDE ID, pojistka proti useknuté listině', () => {
   const l = lok();
   assert.equal(l.size, 65);
-  assert.deepEqual(l.byId.get(34231), { id: 34231, name: 'Horák Aleš', nat: 2101, fide: 2133, fideId: 345678 });
+  assert.deepEqual(l.byId.get(34231), { id: 34231, name: 'Horák Aleš', nat: 2101, fide: 2133, fideId: 345678, club: 'ŠK Ústí', year: 1990 });
   assert.equal(l.byFide.get(23767537).name, 'Kříž Denis');
   assert.equal(l.byId.get(5002).fideId, 0);
   assert.throws(() => readLok(xls()), /jen 65 hráčů/);
@@ -83,4 +84,39 @@ test('LOK: soupisky z chess.cz nesou ID hráče a doplní se z listiny', () => {
   assert.ok(teams.flatMap((t) => t.players).every((p) => Number.isInteger(p.id) && p.id > 0));
   applyLok(teams, lok());
   assert.deepEqual(teams[0].players[0], { no: 1, id: 34231, name: 'Horák Aleš', types: ['V'], rtg: null, nat: 2101, fide: 2133 });
+});
+
+test('LOK pro aplikaci: zhuštěná listina s oddíly a ročníky', () => {
+  const idx = lokIndex(lok());
+  assert.equal(idx.players.length, 65);
+  const row = idx.players.find((r) => r[0] === 2231);
+  assert.deepEqual(row, [2231, 'Drobný Zbyněk', idx.clubs.indexOf('Šachový klub Louny z.s.'), 1970, 1813, 1827]);
+  assert.ok(idx.clubs.length < idx.players.length, 'oddíly se neopakují');
+  // seřazeno podle jména
+  const names = idx.players.map((r) => r[1]);
+  assert.deepEqual(names, [...names].sort((a, b) => a.localeCompare(b, 'cs')));
+  const p = unpackLok(idx).find((x) => x.id === 2231);
+  assert.deepEqual({ ...p, key: undefined }, { id: 2231, name: 'Drobný Zbyněk', club: 'Šachový klub Louny z.s.', year: 1970, nat: 1813, fide: 1827, key: undefined });
+});
+
+test('LOK pro aplikaci: hledání podle jména bez diakritiky a podle čísla LOK', () => {
+  const list = unpackLok({
+    clubs: ['ŠK Louny', 'TJ Žatec'],
+    players: [
+      [10, 'Novák Jan', 0, 1980, 1900, 2000],
+      [11, 'Nováková Jana', 1, 1990, 1700, 0],
+      [12, 'Janák Petr', 1, 1975, 1800, 0],
+      [123, 'Dvořák Jiří', -1, 0, 0, 0],
+      [1234, 'Černý Jan', 0, 2001, 1500, 0],
+    ],
+  });
+  assert.equal(plain('Dvořák Jiří'), 'dvorak jiri');
+  assert.deepEqual(searchLok(list, 'novak').map((p) => p.id), [10, 11]);
+  assert.deepEqual(searchLok(list, 'nov ja').map((p) => p.id), [10, 11]);
+  // příjmení napřed, pak shoda v křestním jménu
+  assert.deepEqual(searchLok(list, 'jan').map((p) => p.id), [12, 10, 11, 1234]);
+  assert.deepEqual(searchLok(list, 'DVORAK').map((p) => p.id), [123]);
+  assert.deepEqual(searchLok(list, '123').map((p) => p.id), [123, 1234]);
+  assert.deepEqual(searchLok(list, 'n'), []);
+  assert.equal(searchLok(list, 'jan', 2).length, 2);
 });

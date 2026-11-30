@@ -54,7 +54,9 @@ export function infoPage() {
       <dt>Soupisky a rozlosování</dt><dd>ze stránek svazu <a href="https://www.chess.cz/souteze/vyber-kraje/" target="_blank" rel="noopener">chess.cz</a>,
       u několika soutěží z <a href="https://chess-results.com" target="_blank" rel="noopener">chess-results.com</a>; obnovují se každý pátek</dd>
       <dt>Hrací místnosti</dt><dd>ze stránek družstev na chess.cz, jak je zadaly oddíly</dd>
-      <dt>Aktuální Elo</dt><dd>z listiny LOK (<a href="https://elo.miramal.com/" target="_blank" rel="noopener">elo.miramal.com</a>)</dd>
+      <dt>Aktuální Elo a hledání hráčů</dt><dd>z listiny LOK (<a href="https://elo.miramal.com/" target="_blank" rel="noopener">elo.miramal.com</a>)</dd>
+      <dt>Svazový originál</dt><dd>formulář „Zápis o konaném šachovém utkání“ ze stránky
+      <a href="https://www.chess.cz/sachovy-svaz-cr/formulare/" target="_blank" rel="noopener">Formuláře ŠSČR</a> (verze 03/2026)</dd>
       <dt>Server</dt><dd>žádný: zápisy zůstávají v zařízení, viz <button class="link-btn" type="button" data-act="go" data-tab="soukromi">Ochrana osobních údajů</button></dd>
       <dt>Zdrojový kód</dt><dd><a href="${REPO_URL}" target="_blank" rel="noopener">GitHub</a>, aplikace běží na GitHub Pages</dd>
     </dl>
@@ -106,7 +108,8 @@ export function helpPage() {
       <li>Aplikace hlídá nejmenší počet hráčů a upozorní, když je hostů, volných hráčů a cizinců víc,
       než soutěžní řád dovoluje (8 šachovnic: nejvýše 3, 5 šachovnic: nejvýše 2).</li>
       <li>Tužkou u hráče opravíš jméno nebo Elo. Hráče, který na soupisce chybí, přidáš pod soupiskou
-      (<i>Přidat hráče, který není v soupisce</i>).</li>
+      (<i>Přidat hráče, který není v soupisce</i>): napiš příjmení nebo číslo LOK, vyber hráče z listiny LOK
+      (ukáže oddíl, ročník a Elo) a doplň pořadí na soupisce a typ. Jméno, Elo a číslo LOK se vyplní samy.</li>
       <li>Typy hráčů: <b>K</b> kapitán, <b>ZK</b> zástupce kapitána, <b>H</b> host, <b>V</b> volný hráč, <b>C</b> cizinec.</li>
     </ul>
 
@@ -122,13 +125,16 @@ export function helpPage() {
 
     <h3>4. Závěr a podpisy</h3>
     <ul>
-      <li>Vyplň <b>rozhodčího</b> (jde vybrat i ze soupisky) a <b>kapitány</b>.</li>
+      <li>Vyplň <b>rozhodčího</b> (jde vybrat i ze soupisky), jeho <b>e-mail</b> (chce ho svazový formulář) a <b>kapitány</b>.</li>
       <li>Do <b>záznamu rozhodčího</b> napiš připomínky. Tlačítka s rychlými texty vloží nejčastější věty.</li>
       <li>Kapitán domácích, rozhodčí a kapitán hostů se podepíšou prstem nebo perem do tří polí.</li>
     </ul>
 
     <h3>5. Výstup</h3>
     <ul>
+      <li><b>Vzhled zápisu:</b> <i>Přehledný</i> (zápis aplikace s barvami, typy hráčů a logy) nebo <i>Svazový originál</i>
+      (formulář ŠSČR „Zápis o konaném šachovém utkání“ s vepsanými údaji, přesně jako papírový). Platí pro náhled, PDF,
+      obrázek i e-mail. Výchozí vzhled si nastavíš v <b>Nastavení → Vzhled zápisu</b>.</li>
       <li><b>Kontrola zápisu</b> ukáže, co je nutné opravit a co jen doporučujeme doplnit, s odkazem na příslušný krok.</li>
       <li>Klepnutím na náhled se zápis zobrazí na celou obrazovku.</li>
       <li><b>Stáhnout PDF</b>, případně obrázek (PNG), <b>Sdílet</b> nebo <b>Odeslat e-mailem</b>.
@@ -210,6 +216,7 @@ export function privacyPage() {
       <li>Nikam, dokud zápis sami nepošlete e-mailem nebo nesdílíte. E-mail odchází z vaší pošty.</li>
       <li>Soupisky se stahují z veřejných stránek svazu chess.cz (u několika soutěží z chess-results.com):
       jména, Elo, typ hráče, jméno kapitána a adresa hrací místnosti družstva.
+      Při hledání hráče mimo soupisku se stáhne veřejná listina LOK (jméno, číslo LOK, oddíl, ročník a Elo).
       Kontakty kapitánů ani identifikátory FIDE aplikace neukládá.</li>
       <li>Při podpisu na telefonu je zápis (bez podpisů) přímo v QR kódu a v odkazu, který telefon otevře.
       Část odkazu se zápisem prohlížeč na server neposílá, odkaz ale zůstane v historii prohlížeče telefonu.</li>

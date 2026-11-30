@@ -1,5 +1,5 @@
 // Service worker: aplikace funguje bez internetu. Data (soupisky) se berou přednostně ze sítě.
-const CACHE = 'zapis-v27';
+const CACHE = 'zapis-v28';
 const SHELL = [
   './',
   'index.html',
@@ -17,6 +17,8 @@ const SHELL = [
   'js/pages.js',
   'js/changelog.js',
   'js/pgn.js',
+  'js/render-sscr.js',
+  'js/lok.js',
   'js/link.js',
   'js/catalog.js',
   'js/vendor/qrcode.js',
@@ -27,6 +29,7 @@ const SHELL = [
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
   'img/logo-sscr.png',
+  'img/zapis-sscr.png',
   'data/index.json',
 ];
 

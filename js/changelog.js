@@ -5,6 +5,15 @@
 
 export const CHANGES = [
   {
+    date: '2026-11-30',
+    items: [
+      '<b>Svazový originál:</b> zápis jde vytvořit i přesně ve vzhledu formuláře ŠSČR „Zápis o konaném šachovém utkání“ s vepsanými údaji a podpisy. V kroku Výstup si vybereš vzhled pro náhled, PDF, obrázek i e-mail.',
+      '<b>Výchozí vzhled zápisu</b> si nastavíš v Nastavení, u jednotlivého zápisu ho jde v kroku Výstup změnit.',
+      '<b>Hledání hráče v LOK:</b> hráče, který na soupisce chybí, najdeš podle příjmení nebo čísla LOK. Aplikace ukáže oddíl, ročník a Elo a vyplní jméno, Elo i číslo LOK.',
+      'U rozhodčího jde zapsat i <b>e-mail</b>, jak to chce svazový formulář.',
+    ],
+  },
+  {
     date: '2026-11-28',
     items: [
       '<b>Hrací místnost se doplní sama</b> podle stránky domácího družstva na chess.cz. Když vybereš jiný zápas, vymění se za místnost nového domácího družstva.',
