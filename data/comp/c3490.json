@@ -11,7 +11,7 @@
  "teams": [
   {
    "name": "TJ Jiskra Jaroměř",
-   "cz": 214931,
+   "cz": 217976,
    "captain": "",
    "players": [
     {
@@ -43,7 +43,7 @@
      "types": [],
      "rtg": null,
      "nat": 1125,
-     "fide": 1419
+     "fide": 1402
     },
     {
      "no": 4,
@@ -52,7 +52,7 @@
      "types": [],
      "rtg": null,
      "nat": 1098,
-     "fide": 1472
+     "fide": 1477
     },
     {
      "no": 5,
@@ -192,310 +192,8 @@
    "venue": ""
   },
   {
-   "name": "ŠŠPM Lipky HK B",
-   "cz": 214932,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 55946,
-     "name": "Rejzek Zdeněk",
-     "types": [
-      "V",
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1643,
-     "fide": 1761
-    },
-    {
-     "no": 2,
-     "id": 58130,
-     "name": "Makový Matouš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1553,
-     "fide": 1640
-    },
-    {
-     "no": 3,
-     "id": 55906,
-     "name": "Rejzek Ondřej",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1462,
-     "fide": 1528
-    },
-    {
-     "no": 4,
-     "id": 48791,
-     "name": "Holubář Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1335,
-     "fide": 1489
-    },
-    {
-     "no": 5,
-     "id": 63071,
-     "name": "Nagy Tomáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 55816,
-     "name": "Kašpar Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": 1065,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 56747,
-     "name": "Pecina Vratislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1046,
-     "fide": 1415
-    },
-    {
-     "no": 8,
-     "id": 62528,
-     "name": "Derner Filip",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 54394,
-     "name": "Vaněk Tadeáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 57882,
-     "name": "Matoušek Filip",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 56606,
-     "name": "Koupil Jáchym",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 61102,
-     "name": "Kašparová Ema",
-     "types": [
-      "D",
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 61332,
-     "name": "Müller Jakub",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 62766,
-     "name": "Kulda Michael",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": ""
-  },
-  {
-   "name": "ŠK Lípa C",
-   "cz": 214934,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 50374,
-     "name": "Rudová Jana",
-     "types": [
-      "D",
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1549,
-     "fide": 1710
-    },
-    {
-     "no": 2,
-     "id": 55322,
-     "name": "Myronova Sofia",
-     "types": [
-      "D",
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1573,
-     "fide": 1695
-    },
-    {
-     "no": 3,
-     "id": 50375,
-     "name": "Brož Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1107,
-     "fide": 1452
-    },
-    {
-     "no": 4,
-     "id": 60617,
-     "name": "Hrubý Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 54159,
-     "name": "Smutek David",
-     "types": [],
-     "rtg": null,
-     "nat": 1043,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 62295,
-     "name": "Štochl Petr",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 57863,
-     "name": "Hanka Václav",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 60776,
-     "name": "Jenčovský Jan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 57861,
-     "name": "Nečas Robin",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 63148,
-     "name": "Lhota David",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 57011,
-     "name": "Zelba Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63811,
-     "name": "Enkhbaatar Enkh-Erdem",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 61248,
-     "name": "Nagy Rozálie",
-     "types": [
-      "D"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 53427,
-     "name": "Ruda Matěj",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": ""
-  },
-  {
    "name": "Panda Rychnov n. K. B",
-   "cz": 214929,
+   "cz": 217974,
    "captain": "",
    "players": [
     {
@@ -631,8 +329,426 @@
    "venue": ""
   },
   {
+   "name": "ŠŠPM Lipky HK B",
+   "cz": 217977,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 55946,
+     "name": "Rejzek Zdeněk",
+     "types": [
+      "V",
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1643,
+     "fide": 1793
+    },
+    {
+     "no": 2,
+     "id": 58130,
+     "name": "Makový Matouš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1553,
+     "fide": 1606
+    },
+    {
+     "no": 3,
+     "id": 55906,
+     "name": "Rejzek Ondřej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1462,
+     "fide": 1580
+    },
+    {
+     "no": 4,
+     "id": 48791,
+     "name": "Holubář Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1335,
+     "fide": 1489
+    },
+    {
+     "no": 5,
+     "id": 63071,
+     "name": "Nagy Tomáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 55816,
+     "name": "Kašpar Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1065,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 56747,
+     "name": "Pecina Vratislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1046,
+     "fide": 1423
+    },
+    {
+     "no": 8,
+     "id": 62528,
+     "name": "Derner Filip",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 54394,
+     "name": "Vaněk Tadeáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 57882,
+     "name": "Matoušek Filip",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 56606,
+     "name": "Koupil Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 61102,
+     "name": "Kašparová Ema",
+     "types": [
+      "D",
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 61332,
+     "name": "Müller Jakub",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 62766,
+     "name": "Kulda Michael",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": ""
+  },
+  {
+   "name": "ŠK Lípa C",
+   "cz": 217979,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 50374,
+     "name": "Rudová Jana",
+     "types": [
+      "D",
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1549,
+     "fide": 1684
+    },
+    {
+     "no": 2,
+     "id": 55322,
+     "name": "Myronova Sofia",
+     "types": [
+      "D",
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1573,
+     "fide": 1717
+    },
+    {
+     "no": 3,
+     "id": 50375,
+     "name": "Brož Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1107,
+     "fide": 1452
+    },
+    {
+     "no": 4,
+     "id": 60617,
+     "name": "Hrubý Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 54159,
+     "name": "Smutek David",
+     "types": [],
+     "rtg": null,
+     "nat": 1043,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 62295,
+     "name": "Štochl Petr",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 57863,
+     "name": "Hanka Václav",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 60776,
+     "name": "Jenčovský Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 57861,
+     "name": "Nečas Robin",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63148,
+     "name": "Lhota David",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 57011,
+     "name": "Zelba Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63811,
+     "name": "Enkhbaatar Enkh-Erdem",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 61248,
+     "name": "Nagy Rozálie",
+     "types": [
+      "D"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 53427,
+     "name": "Ruda Matěj",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": ""
+  },
+  {
+   "name": "Panda Rychnov n. K. C",
+   "cz": 217975,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 62546,
+     "name": "Špingr Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1051,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 61501,
+     "name": "Hrubý Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1010,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 49946,
+     "name": "Dvořák Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1072,
+     "fide": 1505
+    },
+    {
+     "no": 4,
+     "id": 62708,
+     "name": "Boleček Jonáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 58305,
+     "name": "Schüler Filip",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 56445,
+     "name": "Zábrodský Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 53170,
+     "name": "Dvořáková Karolína",
+     "types": [
+      "D",
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63249,
+     "name": "Vaněk Václav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 60031,
+     "name": "Schülerová Jana",
+     "types": [
+      "D"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63958,
+     "name": "Jindra Tomáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 63957,
+     "name": "Jindra Lukáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": ""
+  },
+  {
    "name": "TJ Náchod",
-   "cz": 214933,
+   "cz": 217978,
    "captain": "",
    "players": [
     {
@@ -826,122 +942,6 @@
      "name": "Yahelska Vita",
      "types": [
       "D"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": ""
-  },
-  {
-   "name": "Panda Rychnov n. K. C",
-   "cz": 214930,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 62546,
-     "name": "Špingr Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1051,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 61501,
-     "name": "Hrubý Jindřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1010,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 49946,
-     "name": "Dvořák Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1072,
-     "fide": 1505
-    },
-    {
-     "no": 4,
-     "id": 62708,
-     "name": "Boleček Jonáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 58305,
-     "name": "Schüler Filip",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 56445,
-     "name": "Zábrodský Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 53170,
-     "name": "Dvořáková Karolína",
-     "types": [
-      "D",
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 63249,
-     "name": "Vaněk Václav",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 60031,
-     "name": "Schülerová Jana",
-     "types": [
-      "D"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 63958,
-     "name": "Jindra Tomáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 63957,
-     "name": "Jindra Lukáš",
-     "types": [
-      "M"
      ],
      "rtg": null,
      "nat": null,

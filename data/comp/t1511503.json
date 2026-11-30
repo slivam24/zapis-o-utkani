@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "ŠO TJ Hradec nad Moravicí",
-   "cz": 216950,
+   "cz": 218208,
    "captain": "Škrobánek Vít",
    "players": [
     {
@@ -71,7 +71,7 @@
      ],
      "rtg": null,
      "nat": 1793,
-     "fide": 1878
+     "fide": 1885
     },
     {
      "no": 7,
@@ -168,7 +168,7 @@
   },
   {
    "name": "SK Kravaře B",
-   "cz": 216955,
+   "cz": 218213,
    "captain": "",
    "players": [
     {
@@ -180,7 +180,7 @@
      ],
      "rtg": null,
      "nat": 1697,
-     "fide": 1788
+     "fide": 1800
     },
     {
      "no": 2,
@@ -307,8 +307,138 @@
    "venue": "Kostelní 12"
   },
   {
+   "name": "Slezan Opava E",
+   "cz": 218209,
+   "captain": "Kurka Michal",
+   "players": [
+    {
+     "no": 1,
+     "id": 10142,
+     "name": "Kurka Michal",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1672,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 56972,
+     "name": "Hellebrand Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1324,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 56971,
+     "name": "Hellebrand David",
+     "types": [],
+     "rtg": null,
+     "nat": 1168,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 62985,
+     "name": "Štěpánek Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 60745,
+     "name": "Sýkora Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1074,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 62984,
+     "name": "Blažek Petr",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1452
+    },
+    {
+     "no": 7,
+     "id": 63774,
+     "name": "Šenk Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1549
+    },
+    {
+     "no": 8,
+     "id": 56974,
+     "name": "Špilháček Mikuláš",
+     "types": [],
+     "rtg": null,
+     "nat": 1167,
+     "fide": 1522
+    },
+    {
+     "no": 9,
+     "id": 61372,
+     "name": "Žůrek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62863,
+     "name": "Hederváry Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1016,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 63773,
+     "name": "Pola Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63769,
+     "name": "Černín Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 1446,
+     "name": "Sovadina Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1854,
+     "fide": 1910
+    }
+   ],
+   "venue": "Boženy Němcové 20"
+  },
+  {
    "name": "Orel Opava D",
-   "cz": 216953,
+   "cz": 218211,
    "captain": "Jureček Daniel",
    "players": [
     {
@@ -449,14 +579,14 @@
      ],
      "rtg": null,
      "nat": 1789,
-     "fide": 1881
+     "fide": 1879
     }
    ],
    "venue": "Beethovenova 2"
   },
   {
    "name": "ŠK Píšť B",
-   "cz": 216949,
+   "cz": 218207,
    "captain": "Lejnar Ondřej",
    "players": [
     {
@@ -551,7 +681,7 @@
      "types": [],
      "rtg": null,
      "nat": 1796,
-     "fide": 1819
+     "fide": 1836
     },
     {
      "no": 11,
@@ -560,7 +690,7 @@
      "types": [],
      "rtg": null,
      "nat": 1651,
-     "fide": 1753
+     "fide": 1729
     },
     {
      "no": 12,
@@ -612,7 +742,7 @@
   },
   {
    "name": "Orel Opava C",
-   "cz": 216954,
+   "cz": 218212,
    "captain": "Hasík Karel",
    "players": [
     {
@@ -760,138 +890,8 @@
    "venue": "Beethovenova 2"
   },
   {
-   "name": "Slezan Opava E",
-   "cz": 216951,
-   "captain": "Kurka Michal",
-   "players": [
-    {
-     "no": 1,
-     "id": 10142,
-     "name": "Kurka Michal",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1672,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 56972,
-     "name": "Hellebrand Petr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1324,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 56971,
-     "name": "Hellebrand David",
-     "types": [],
-     "rtg": null,
-     "nat": 1168,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 62985,
-     "name": "Štěpánek Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 60745,
-     "name": "Sýkora Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1074,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 62984,
-     "name": "Blažek Petr",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": 1452
-    },
-    {
-     "no": 7,
-     "id": 63774,
-     "name": "Šenk Samuel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": 1549
-    },
-    {
-     "no": 8,
-     "id": 56974,
-     "name": "Špilháček Mikuláš",
-     "types": [],
-     "rtg": null,
-     "nat": 1167,
-     "fide": 1522
-    },
-    {
-     "no": 9,
-     "id": 61372,
-     "name": "Žůrek Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 62863,
-     "name": "Hederváry Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1016,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 63773,
-     "name": "Pola Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63769,
-     "name": "Černín Vilém",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 1446,
-     "name": "Sovadina Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1854,
-     "fide": 1910
-    }
-   ],
-   "venue": "Boženy Němcové 20"
-  },
-  {
    "name": "ŠK TJ Dolní Benešov E",
-   "cz": 216948,
+   "cz": 218206,
    "captain": "Slanina Maxmilián",
    "players": [
     {
@@ -910,7 +910,7 @@
      "types": [],
      "rtg": null,
      "nat": 1496,
-     "fide": 1640
+     "fide": 1615
     },
     {
      "no": 3,
@@ -939,7 +939,7 @@
      ],
      "rtg": null,
      "nat": 1584,
-     "fide": 1669
+     "fide": 1663
     },
     {
      "no": 6,
@@ -957,7 +957,7 @@
      "types": [],
      "rtg": null,
      "nat": 1539,
-     "fide": 1692
+     "fide": 1683
     },
     {
      "no": 8,
@@ -1075,131 +1075,8 @@
    "venue": "Dům služeb - přízemí (u kostela).Náměstí Cvpriána Lellka 73"
   },
   {
-   "name": "ŠO TJ Vítkov C",
-   "cz": 216952,
-   "captain": "Dudová Anna",
-   "players": [
-    {
-     "no": 1,
-     "id": 15798,
-     "name": "Vlček Antonín",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1578,
-     "fide": 1687
-    },
-    {
-     "no": 2,
-     "id": 8228,
-     "name": "Šauman Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1347,
-     "fide": 1493
-    },
-    {
-     "no": 3,
-     "id": 37434,
-     "name": "Kundrát Jiří",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1542,
-     "fide": 1725
-    },
-    {
-     "no": 4,
-     "id": 27542,
-     "name": "Jančálek Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1516,
-     "fide": 1691
-    },
-    {
-     "no": 5,
-     "id": 46489,
-     "name": "Dudová Anna",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1147,
-     "fide": 1583
-    },
-    {
-     "no": 6,
-     "id": 50721,
-     "name": "Pavlica Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1151,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 52447,
-     "name": "Turoň Dominik",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 52879,
-     "name": "Gros Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1026,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 31234,
-     "name": "Laschober Jindřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1411,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 51852,
-     "name": "Beran Božík",
-     "types": [],
-     "rtg": null,
-     "nat": 1077,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 52493,
-     "name": "Pravda Daniel Thomas",
-     "types": [],
-     "rtg": null,
-     "nat": 1388,
-     "fide": 1562
-    },
-    {
-     "no": 12,
-     "id": 27648,
-     "name": "Plavecký Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1355,
-     "fide": null
-    }
-   ],
-   "venue": "Restaurace u Berana, Zemědělská 720"
-  },
-  {
    "name": "TJ Sokol Kobeřice B",
-   "cz": 216956,
+   "cz": 218214,
    "captain": "Mrovec Jakub",
    "players": [
     {
@@ -1392,6 +1269,129 @@
     }
    ],
    "venue": "Klubovna TJ SOKOL Kobeřice-areál hřiště"
+  },
+  {
+   "name": "ŠO TJ Vítkov C",
+   "cz": 218210,
+   "captain": "Dudová Anna",
+   "players": [
+    {
+     "no": 1,
+     "id": 15798,
+     "name": "Vlček Antonín",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1578,
+     "fide": 1678
+    },
+    {
+     "no": 2,
+     "id": 8228,
+     "name": "Šauman Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1347,
+     "fide": 1493
+    },
+    {
+     "no": 3,
+     "id": 37434,
+     "name": "Kundrát Jiří",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1542,
+     "fide": 1730
+    },
+    {
+     "no": 4,
+     "id": 27542,
+     "name": "Jančálek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1516,
+     "fide": 1691
+    },
+    {
+     "no": 5,
+     "id": 46489,
+     "name": "Dudová Anna",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1147,
+     "fide": 1583
+    },
+    {
+     "no": 6,
+     "id": 50721,
+     "name": "Pavlica Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1151,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 52447,
+     "name": "Turoň Dominik",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 52879,
+     "name": "Gros Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1026,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 31234,
+     "name": "Laschober Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1411,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 51852,
+     "name": "Beran Božík",
+     "types": [],
+     "rtg": null,
+     "nat": 1077,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 52493,
+     "name": "Pravda Daniel Thomas",
+     "types": [],
+     "rtg": null,
+     "nat": 1388,
+     "fide": 1562
+    },
+    {
+     "no": 12,
+     "id": 27648,
+     "name": "Plavecký Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1355,
+     "fide": null
+    }
+   ],
+   "venue": "Restaurace u Berana, Zemědělská 720"
   }
  ],
  "rounds": [

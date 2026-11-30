@@ -11,7 +11,7 @@
  "teams": [
   {
    "name": "SK GPOA Znojmo \"B\"",
-   "cz": 216280,
+   "cz": 218252,
    "captain": "",
    "players": [
     {
@@ -199,177 +199,8 @@
    "venue": ""
   },
   {
-   "name": "ŠK Kuřim D",
-   "cz": 216282,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 39159,
-     "name": "Kříž Tomáš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1932,
-     "fide": 1979
-    },
-    {
-     "no": 2,
-     "id": 38513,
-     "name": "Keprt Tomáš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1880,
-     "fide": 1912
-    },
-    {
-     "no": 3,
-     "id": 14503,
-     "name": "Pešl Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1846,
-     "fide": 1926
-    },
-    {
-     "no": 4,
-     "id": 4328,
-     "name": "Číhal Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1745,
-     "fide": 1824
-    },
-    {
-     "no": 5,
-     "id": 3542,
-     "name": "Křena Bohuslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1822,
-     "fide": 1855
-    },
-    {
-     "no": 6,
-     "id": 4131,
-     "name": "Horák Bronislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1804,
-     "fide": 1864
-    },
-    {
-     "no": 7,
-     "id": 32770,
-     "name": "Snášel Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1680,
-     "fide": 1776
-    },
-    {
-     "no": 8,
-     "id": 40924,
-     "name": "Matula Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1584,
-     "fide": 1795
-    },
-    {
-     "no": 9,
-     "id": 2984,
-     "name": "Vašek Michael",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1686,
-     "fide": 1807
-    },
-    {
-     "no": 10,
-     "id": 53600,
-     "name": "Heneš Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1563,
-     "fide": 1687
-    },
-    {
-     "no": 11,
-     "id": 3320,
-     "name": "Kolařík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1720,
-     "fide": 1820
-    },
-    {
-     "no": 12,
-     "id": 3655,
-     "name": "Laštovička František",
-     "types": [],
-     "rtg": null,
-     "nat": 1576,
-     "fide": 1759
-    },
-    {
-     "no": 13,
-     "id": 37504,
-     "name": "Bauer Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1678,
-     "fide": 1788
-    },
-    {
-     "no": 14,
-     "id": 40817,
-     "name": "Matějů Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1298,
-     "fide": 1637
-    },
-    {
-     "no": 15,
-     "id": 51791,
-     "name": "Jorratt Pascal",
-     "types": [],
-     "rtg": null,
-     "nat": 1738,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 12464,
-     "name": "Krupica Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1628,
-     "fide": 1818
-    },
-    {
-     "no": 17,
-     "id": 63300,
-     "name": "Valent Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": ""
-  },
-  {
    "name": "Duras Charlies Street Brno D",
-   "cz": 216278,
+   "cz": 218250,
    "captain": "",
    "players": [
     {
@@ -564,8 +395,177 @@
    "venue": ""
   },
   {
+   "name": "ŠK Kuřim D",
+   "cz": 218254,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 39159,
+     "name": "Kříž Tomáš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1932,
+     "fide": 1979
+    },
+    {
+     "no": 2,
+     "id": 38513,
+     "name": "Keprt Tomáš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1880,
+     "fide": 1912
+    },
+    {
+     "no": 3,
+     "id": 14503,
+     "name": "Pešl Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1846,
+     "fide": 1926
+    },
+    {
+     "no": 4,
+     "id": 4328,
+     "name": "Číhal Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1745,
+     "fide": 1824
+    },
+    {
+     "no": 5,
+     "id": 3542,
+     "name": "Křena Bohuslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1822,
+     "fide": 1855
+    },
+    {
+     "no": 6,
+     "id": 4131,
+     "name": "Horák Bronislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1804,
+     "fide": 1864
+    },
+    {
+     "no": 7,
+     "id": 32770,
+     "name": "Snášel Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1680,
+     "fide": 1776
+    },
+    {
+     "no": 8,
+     "id": 40924,
+     "name": "Matula Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1584,
+     "fide": 1795
+    },
+    {
+     "no": 9,
+     "id": 2984,
+     "name": "Vašek Michael",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1686,
+     "fide": 1807
+    },
+    {
+     "no": 10,
+     "id": 53600,
+     "name": "Heneš Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1563,
+     "fide": 1687
+    },
+    {
+     "no": 11,
+     "id": 3320,
+     "name": "Kolařík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1720,
+     "fide": 1820
+    },
+    {
+     "no": 12,
+     "id": 3655,
+     "name": "Laštovička František",
+     "types": [],
+     "rtg": null,
+     "nat": 1576,
+     "fide": 1759
+    },
+    {
+     "no": 13,
+     "id": 37504,
+     "name": "Bauer Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1678,
+     "fide": 1788
+    },
+    {
+     "no": 14,
+     "id": 40817,
+     "name": "Matějů Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1298,
+     "fide": 1637
+    },
+    {
+     "no": 15,
+     "id": 51791,
+     "name": "Jorratt Pascal",
+     "types": [],
+     "rtg": null,
+     "nat": 1738,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 12464,
+     "name": "Krupica Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1628,
+     "fide": 1818
+    },
+    {
+     "no": 17,
+     "id": 63300,
+     "name": "Valent Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": ""
+  },
+  {
    "name": "ŠK Salesiáni Žabiny",
-   "cz": 216277,
+   "cz": 218249,
    "captain": "",
    "players": [
     {
@@ -705,7 +705,7 @@
   },
   {
    "name": "VSK Univerzita Brno B",
-   "cz": 216275,
+   "cz": 218247,
    "captain": "",
    "players": [
     {
@@ -895,7 +895,7 @@
   },
   {
    "name": "Bíločerný Ořechov B",
-   "cz": 216281,
+   "cz": 218253,
    "captain": "",
    "players": [
     {
@@ -1090,7 +1090,7 @@
   },
   {
    "name": "TJ Slovan Ivančice",
-   "cz": 216274,
+   "cz": 218246,
    "captain": "",
    "players": [
     {
@@ -1233,7 +1233,7 @@
   },
   {
    "name": "ŠK Lokomotiva Brno D",
-   "cz": 216276,
+   "cz": 218248,
    "captain": "",
    "players": [
     {
@@ -1402,7 +1402,7 @@
   },
   {
    "name": "ŠK Střelice",
-   "cz": 216279,
+   "cz": 218251,
    "captain": "",
    "players": [
     {
@@ -1536,7 +1536,7 @@
   },
   {
    "name": "Šachy Vyškov",
-   "cz": 216283,
+   "cz": 218255,
    "captain": "",
    "players": [
     {

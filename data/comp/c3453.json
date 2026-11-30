@@ -10,153 +10,8 @@
  "url": "https://www.chess.cz/soutez/3453/",
  "teams": [
   {
-   "name": "TJ Náchod B",
-   "cz": 215720,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 45461,
-     "name": "Bubeníček Šimon",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1788,
-     "fide": 1853
-    },
-    {
-     "no": 2,
-     "id": 55562,
-     "name": "Vokůrka Vilém",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1838,
-     "fide": 1920
-    },
-    {
-     "no": 3,
-     "id": 51615,
-     "name": "Jirman Jonáš",
-     "types": [
-      "V",
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1798,
-     "fide": 1965
-    },
-    {
-     "no": 4,
-     "id": 621,
-     "name": "Mojžíš Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1909,
-     "fide": 1921
-    },
-    {
-     "no": 5,
-     "id": 409,
-     "name": "Semerák Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1935,
-     "fide": 1972
-    },
-    {
-     "no": 6,
-     "id": 36591,
-     "name": "Šobotník Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1888,
-     "fide": 1917
-    },
-    {
-     "no": 7,
-     "id": 6005,
-     "name": "Bednář Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1764,
-     "fide": 1890
-    },
-    {
-     "no": 8,
-     "id": 8624,
-     "name": "Pultar Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1789,
-     "fide": 1859
-    },
-    {
-     "no": 9,
-     "id": 61586,
-     "name": "Khurelbaatar Ugtakhbayar",
-     "types": [],
-     "rtg": null,
-     "nat": 1683,
-     "fide": 1834
-    },
-    {
-     "no": 10,
-     "id": 50868,
-     "name": "Zima Andreas Otakar",
-     "types": [],
-     "rtg": null,
-     "nat": 1661,
-     "fide": 1707
-    },
-    {
-     "no": 11,
-     "id": 7141,
-     "name": "Vágner Patrik",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1732,
-     "fide": 1817
-    },
-    {
-     "no": 12,
-     "id": 12480,
-     "name": "Hepnar David",
-     "types": [],
-     "rtg": null,
-     "nat": 1728,
-     "fide": 1800
-    },
-    {
-     "no": 13,
-     "id": 61762,
-     "name": "Kudrna Jakub Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 10599,
-     "name": "Novotný Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1840,
-     "fide": 1882
-    }
-   ],
-   "venue": ""
-  },
-  {
    "name": "ŠK Lípa E",
-   "cz": 215727,
+   "cz": 218489,
    "captain": "",
    "players": [
     {
@@ -349,8 +204,153 @@
    "venue": ""
   },
   {
+   "name": "TJ Náchod B",
+   "cz": 218482,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 45461,
+     "name": "Bubeníček Šimon",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1788,
+     "fide": 1853
+    },
+    {
+     "no": 2,
+     "id": 55562,
+     "name": "Vokůrka Vilém",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1838,
+     "fide": 1920
+    },
+    {
+     "no": 3,
+     "id": 51615,
+     "name": "Jirman Jonáš",
+     "types": [
+      "V",
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1798,
+     "fide": 1965
+    },
+    {
+     "no": 4,
+     "id": 621,
+     "name": "Mojžíš Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1909,
+     "fide": 1921
+    },
+    {
+     "no": 5,
+     "id": 409,
+     "name": "Semerák Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1935,
+     "fide": 1972
+    },
+    {
+     "no": 6,
+     "id": 36591,
+     "name": "Šobotník Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1888,
+     "fide": 1917
+    },
+    {
+     "no": 7,
+     "id": 6005,
+     "name": "Bednář Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1764,
+     "fide": 1890
+    },
+    {
+     "no": 8,
+     "id": 8624,
+     "name": "Pultar Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1789,
+     "fide": 1859
+    },
+    {
+     "no": 9,
+     "id": 61586,
+     "name": "Khurelbaatar Ugtakhbayar",
+     "types": [],
+     "rtg": null,
+     "nat": 1683,
+     "fide": 1834
+    },
+    {
+     "no": 10,
+     "id": 50868,
+     "name": "Zima Andreas Otakar",
+     "types": [],
+     "rtg": null,
+     "nat": 1661,
+     "fide": 1707
+    },
+    {
+     "no": 11,
+     "id": 7141,
+     "name": "Vágner Patrik",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1732,
+     "fide": 1817
+    },
+    {
+     "no": 12,
+     "id": 12480,
+     "name": "Hepnar David",
+     "types": [],
+     "rtg": null,
+     "nat": 1728,
+     "fide": 1800
+    },
+    {
+     "no": 13,
+     "id": 61762,
+     "name": "Kudrna Jakub Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 10599,
+     "name": "Novotný Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1840,
+     "fide": 1882
+    }
+   ],
+   "venue": ""
+  },
+  {
    "name": "DDM Kostelec n. Orl.",
-   "cz": 215721,
+   "cz": 218483,
    "captain": "",
    "players": [
     {
@@ -483,8 +483,198 @@
    "venue": ""
   },
   {
+   "name": "ŠŠPM Lipky HK D",
+   "cz": 218484,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 542,
+     "name": "Přibík Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1781,
+     "fide": 1854
+    },
+    {
+     "no": 2,
+     "id": 1664,
+     "name": "Rozkovec Ludvík",
+     "types": [],
+     "rtg": null,
+     "nat": 1615,
+     "fide": 1720
+    },
+    {
+     "no": 3,
+     "id": 45101,
+     "name": "Valík Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1640,
+     "fide": 1736
+    },
+    {
+     "no": 4,
+     "id": 47207,
+     "name": "Špriňar Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": 1613,
+     "fide": 1745
+    },
+    {
+     "no": 5,
+     "id": 49748,
+     "name": "Kocek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1626,
+     "fide": 1754
+    },
+    {
+     "no": 6,
+     "id": 61799,
+     "name": "Škoda Denis",
+     "types": [],
+     "rtg": null,
+     "nat": 1505,
+     "fide": 1703
+    },
+    {
+     "no": 7,
+     "id": 63587,
+     "name": "Rudnytskyi Illia",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1698
+    },
+    {
+     "no": 8,
+     "id": 44183,
+     "name": "Horký Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": 1093,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 48321,
+     "name": "Šlapák Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1541,
+     "fide": 1685
+    },
+    {
+     "no": 10,
+     "id": 11757,
+     "name": "Volf Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1554,
+     "fide": 1692
+    },
+    {
+     "no": 11,
+     "id": 45016,
+     "name": "Střeleček Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1220,
+     "fide": 1689
+    },
+    {
+     "no": 12,
+     "id": 59661,
+     "name": "Karatnyk Arsen",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 1653
+    },
+    {
+     "no": 13,
+     "id": 2702,
+     "name": "Vochozka Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1519,
+     "fide": 1641
+    },
+    {
+     "no": 14,
+     "id": 63481,
+     "name": "Adane Daniel Temesgen",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 53135,
+     "name": "Zmija Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1285,
+     "fide": 1513
+    },
+    {
+     "no": 16,
+     "id": 55946,
+     "name": "Rejzek Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1643,
+     "fide": 1761
+    },
+    {
+     "no": 17,
+     "id": 55906,
+     "name": "Rejzek Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1462,
+     "fide": 1528
+    },
+    {
+     "no": 18,
+     "id": 49081,
+     "name": "Dokoupil Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1548,
+     "fide": 1638
+    },
+    {
+     "no": 19,
+     "id": 55814,
+     "name": "Buchar Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1460,
+     "fide": 1564
+    },
+    {
+     "no": 20,
+     "id": 58130,
+     "name": "Makový Matouš",
+     "types": [],
+     "rtg": null,
+     "nat": 1553,
+     "fide": 1640
+    }
+   ],
+   "venue": ""
+  },
+  {
    "name": "TJ Jiskra Jaroměř B",
-   "cz": 215723,
+   "cz": 218485,
    "captain": "",
    "players": [
     {
@@ -676,7 +866,7 @@
   },
   {
    "name": "Panda Rychnov n. K. C",
-   "cz": 215719,
+   "cz": 218481,
    "captain": "",
    "players": [
     {
@@ -860,198 +1050,8 @@
    "venue": ""
   },
   {
-   "name": "ŠŠPM Lipky HK D",
-   "cz": 215722,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 542,
-     "name": "Přibík Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1781,
-     "fide": 1854
-    },
-    {
-     "no": 2,
-     "id": 1664,
-     "name": "Rozkovec Ludvík",
-     "types": [],
-     "rtg": null,
-     "nat": 1615,
-     "fide": 1720
-    },
-    {
-     "no": 3,
-     "id": 45101,
-     "name": "Valík Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1640,
-     "fide": 1736
-    },
-    {
-     "no": 4,
-     "id": 47207,
-     "name": "Špriňar Luděk",
-     "types": [],
-     "rtg": null,
-     "nat": 1613,
-     "fide": 1745
-    },
-    {
-     "no": 5,
-     "id": 49748,
-     "name": "Kocek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1626,
-     "fide": 1754
-    },
-    {
-     "no": 6,
-     "id": 61799,
-     "name": "Škoda Denis",
-     "types": [],
-     "rtg": null,
-     "nat": 1505,
-     "fide": 1703
-    },
-    {
-     "no": 7,
-     "id": 63587,
-     "name": "Rudnytskyi Illia",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": 1698
-    },
-    {
-     "no": 8,
-     "id": 44183,
-     "name": "Horký Jáchym",
-     "types": [],
-     "rtg": null,
-     "nat": 1093,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 48321,
-     "name": "Šlapák Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1541,
-     "fide": 1685
-    },
-    {
-     "no": 10,
-     "id": 11757,
-     "name": "Volf Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1554,
-     "fide": 1692
-    },
-    {
-     "no": 11,
-     "id": 45016,
-     "name": "Střeleček Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1220,
-     "fide": 1689
-    },
-    {
-     "no": 12,
-     "id": 59661,
-     "name": "Karatnyk Arsen",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 1653
-    },
-    {
-     "no": 13,
-     "id": 2702,
-     "name": "Vochozka Jindřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1519,
-     "fide": 1641
-    },
-    {
-     "no": 14,
-     "id": 63481,
-     "name": "Adane Daniel Temesgen",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 53135,
-     "name": "Zmija Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1285,
-     "fide": 1513
-    },
-    {
-     "no": 16,
-     "id": 55946,
-     "name": "Rejzek Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1643,
-     "fide": 1761
-    },
-    {
-     "no": 17,
-     "id": 55906,
-     "name": "Rejzek Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1462,
-     "fide": 1528
-    },
-    {
-     "no": 18,
-     "id": 49081,
-     "name": "Dokoupil Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1548,
-     "fide": 1638
-    },
-    {
-     "no": 19,
-     "id": 55814,
-     "name": "Buchar Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1460,
-     "fide": 1564
-    },
-    {
-     "no": 20,
-     "id": 58130,
-     "name": "Makový Matouš",
-     "types": [],
-     "rtg": null,
-     "nat": 1553,
-     "fide": 1640
-    }
-   ],
-   "venue": ""
-  },
-  {
    "name": "ŠK Doudleby n. Orl.",
-   "cz": 215725,
+   "cz": 218487,
    "captain": "",
    "players": [
     {
@@ -1220,7 +1220,7 @@
   },
   {
    "name": "ŠK Červený Kostelec",
-   "cz": 215718,
+   "cz": 218480,
    "captain": "",
    "players": [
     {
@@ -1393,7 +1393,7 @@
   },
   {
    "name": "DDM Třebechovice p. Or.",
-   "cz": 215726,
+   "cz": 218488,
    "captain": "",
    "players": [
     {
@@ -1551,7 +1551,7 @@
   },
   {
    "name": "TJ Jiskra Jaroměř C",
-   "cz": 215724,
+   "cz": 218486,
    "captain": "",
    "players": [
     {

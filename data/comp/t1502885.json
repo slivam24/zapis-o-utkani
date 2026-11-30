@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "TJ Vlčnov E",
-   "cz": 215778,
+   "cz": 218000,
    "captain": "Kadlčík Petr",
    "players": [
     {
@@ -177,156 +177,8 @@
    "venue": ""
   },
   {
-   "name": "ŠK Veselí nad Moravou D",
-   "cz": 215779,
-   "captain": "Uřičář Zdeněk",
-   "players": [
-    {
-     "no": 1,
-     "id": 3279,
-     "name": "Uřičář Zdeněk",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1868,
-     "fide": 1936
-    },
-    {
-     "no": 2,
-     "id": 54445,
-     "name": "Páč David",
-     "types": [],
-     "rtg": null,
-     "nat": 1415,
-     "fide": 1541
-    },
-    {
-     "no": 3,
-     "id": 50705,
-     "name": "Tutka Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1320,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 10012,
-     "name": "Eliáš Petr",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1375,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 61870,
-     "name": "Maňák Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1030,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 54443,
-     "name": "Macík Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1134,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 62891,
-     "name": "Solařík Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 60972,
-     "name": "Polách Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1067,
-     "fide": 1476
-    },
-    {
-     "no": 9,
-     "id": 61871,
-     "name": "Mokroš Tobiáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 60214,
-     "name": "Adámek Jan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 45698,
-     "name": "Tutková Ludmila",
-     "types": [],
-     "rtg": null,
-     "nat": 1417,
-     "fide": 1607
-    },
-    {
-     "no": 12,
-     "id": 55352,
-     "name": "Tutka Rudolf",
-     "types": [],
-     "rtg": null,
-     "nat": 1292,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 63952,
-     "name": "Morrelli Raffaele Bruce",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 63953,
-     "name": "Rychlá Alexandra",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 63950,
-     "name": "Kozumplík Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": ""
-  },
-  {
    "name": "SK Boršice C",
-   "cz": 215777,
+   "cz": 217999,
    "captain": "Stodůlka Václav",
    "players": [
     {
@@ -347,7 +199,7 @@
      ],
      "rtg": null,
      "nat": 1710,
-     "fide": 1793
+     "fide": 1798
     },
     {
      "no": 3,
@@ -494,7 +346,7 @@
   },
   {
    "name": "ŠO Kunovice B",
-   "cz": 215781,
+   "cz": 218003,
    "captain": "Růčka Pavel",
    "players": [
     {
@@ -661,8 +513,156 @@
    "venue": ""
   },
   {
+   "name": "ŠK Veselí nad Moravou D",
+   "cz": 218001,
+   "captain": "Uřičář Zdeněk",
+   "players": [
+    {
+     "no": 1,
+     "id": 3279,
+     "name": "Uřičář Zdeněk",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1868,
+     "fide": 1933
+    },
+    {
+     "no": 2,
+     "id": 54445,
+     "name": "Páč David",
+     "types": [],
+     "rtg": null,
+     "nat": 1415,
+     "fide": 1541
+    },
+    {
+     "no": 3,
+     "id": 50705,
+     "name": "Tutka Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1320,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 10012,
+     "name": "Eliáš Petr",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1375,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 61870,
+     "name": "Maňák Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1030,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 54443,
+     "name": "Macík Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1134,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 62891,
+     "name": "Solařík Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 60972,
+     "name": "Polách Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1067,
+     "fide": 1476
+    },
+    {
+     "no": 9,
+     "id": 61871,
+     "name": "Mokroš Tobiáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 60214,
+     "name": "Adámek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 45698,
+     "name": "Tutková Ludmila",
+     "types": [],
+     "rtg": null,
+     "nat": 1417,
+     "fide": 1607
+    },
+    {
+     "no": 12,
+     "id": 55352,
+     "name": "Tutka Rudolf",
+     "types": [],
+     "rtg": null,
+     "nat": 1292,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 63952,
+     "name": "Morrelli Raffaele Bruce",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63953,
+     "name": "Rychlá Alexandra",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 63950,
+     "name": "Kozumplík Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": ""
+  },
+  {
    "name": "ŠK Dolňácko, z.s. E",
-   "cz": 215782,
+   "cz": 218004,
    "captain": "Macháček Antonín",
    "players": [
     {
@@ -801,7 +801,7 @@
   },
   {
    "name": "ŠK Dolňácko, z.s. D",
-   "cz": 215780,
+   "cz": 218002,
    "captain": "Kadlček Petr",
    "players": [
     {
@@ -861,7 +861,7 @@
      "types": [],
      "rtg": null,
      "nat": 1754,
-     "fide": 1926
+     "fide": 1956
     },
     {
      "no": 7,

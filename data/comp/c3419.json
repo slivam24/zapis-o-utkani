@@ -11,7 +11,7 @@
  "teams": [
   {
    "name": "SK Podlužan Prušánky B",
-   "cz": 215759,
+   "cz": 218036,
    "captain": "",
    "players": [
     {
@@ -206,338 +206,8 @@
    "venue": "KLubovna DPS1 Prušánky 100 (u obec.úřadu)"
   },
   {
-   "name": "ŠK Lokomotiva Brno C",
-   "cz": 215766,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 957,
-     "name": "Přibyl René",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1944,
-     "fide": 1985
-    },
-    {
-     "no": 2,
-     "id": 46142,
-     "name": "Marša Alexandr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1896,
-     "fide": 1970
-    },
-    {
-     "no": 3,
-     "id": 20056,
-     "name": "Pelikán Jaromír",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1775,
-     "fide": 1897
-    },
-    {
-     "no": 4,
-     "id": 37816,
-     "name": "Lisik Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1747,
-     "fide": 1830
-    },
-    {
-     "no": 5,
-     "id": 4102,
-     "name": "Martišek Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1731,
-     "fide": 1822
-    },
-    {
-     "no": 6,
-     "id": 59890,
-     "name": "Žiaran Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1634,
-     "fide": 1843
-    },
-    {
-     "no": 7,
-     "id": 26246,
-     "name": "Matzner Radomil",
-     "types": [],
-     "rtg": null,
-     "nat": 1678,
-     "fide": 1830
-    },
-    {
-     "no": 8,
-     "id": 38945,
-     "name": "Baťa Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1554,
-     "fide": 1630
-    },
-    {
-     "no": 9,
-     "id": 1702,
-     "name": "Lička Vlastimil",
-     "types": [],
-     "rtg": null,
-     "nat": 1815,
-     "fide": 1907
-    },
-    {
-     "no": 10,
-     "id": 24799,
-     "name": "Škaroupka Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1734,
-     "fide": 1787
-    },
-    {
-     "no": 11,
-     "id": 59752,
-     "name": "Krakovsky Matej",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 1719
-    },
-    {
-     "no": 12,
-     "id": 60392,
-     "name": "Rotrekl Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": 1485,
-     "fide": 1606
-    },
-    {
-     "no": 13,
-     "id": 49026,
-     "name": "Bergrová Elen",
-     "types": [],
-     "rtg": null,
-     "nat": 1278,
-     "fide": 1508
-    },
-    {
-     "no": 14,
-     "id": 45481,
-     "name": "Procházka Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1130,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 61719,
-     "name": "Sekora Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "ZŠ TGM Havlíčkova 452, Rajhrad"
-  },
-  {
-   "name": "Jezdci Jundrov D",
-   "cz": 215758,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 48933,
-     "name": "Komárek Tobiáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1754,
-     "fide": 1896
-    },
-    {
-     "no": 2,
-     "id": 3131,
-     "name": "Šípek Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1928,
-     "fide": 1988
-    },
-    {
-     "no": 3,
-     "id": 3114,
-     "name": "Šípek Oldřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1889,
-     "fide": 1944
-    },
-    {
-     "no": 4,
-     "id": 53538,
-     "name": "Keprt Dominik",
-     "types": [],
-     "rtg": null,
-     "nat": 1731,
-     "fide": 1866
-    },
-    {
-     "no": 5,
-     "id": 53447,
-     "name": "Stareček Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 1651,
-     "fide": 1815
-    },
-    {
-     "no": 6,
-     "id": 3758,
-     "name": "Továrek Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": 1695,
-     "fide": 1828
-    },
-    {
-     "no": 7,
-     "id": 55190,
-     "name": "Levchenko Alisa",
-     "types": [],
-     "rtg": null,
-     "nat": 1634,
-     "fide": 1862
-    },
-    {
-     "no": 8,
-     "id": 57169,
-     "name": "Strmeň René",
-     "types": [],
-     "rtg": null,
-     "nat": 1622,
-     "fide": 1736
-    },
-    {
-     "no": 9,
-     "id": 5559,
-     "name": "Slezák Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1763,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 46689,
-     "name": "Mácová Markéta",
-     "types": [],
-     "rtg": null,
-     "nat": 1472,
-     "fide": 1568
-    },
-    {
-     "no": 11,
-     "id": 54318,
-     "name": "Benda Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": 1376,
-     "fide": 1503
-    },
-    {
-     "no": 12,
-     "id": 49131,
-     "name": "Zusmanovich Yvette",
-     "types": [],
-     "rtg": null,
-     "nat": 1266,
-     "fide": 1456
-    },
-    {
-     "no": 13,
-     "id": 56759,
-     "name": "Seget Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 1006,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 60538,
-     "name": "Loubal Michael",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 55044,
-     "name": "Maňásek David",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 59159,
-     "name": "Čupr Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1014,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 57378,
-     "name": "Zámečník Viktor",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 61379,
-     "name": "Adam Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1020,
-     "fide": null
-    },
-    {
-     "no": 19,
-     "id": 60238,
-     "name": "Baibiekova Yaroslava",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "ÚMČ Brno - Jundrov, Veslařská 56, Brno"
-  },
-  {
    "name": "ŠK Moravská Slavia Brno D",
-   "cz": 215763,
+   "cz": 218040,
    "captain": "",
    "players": [
     {
@@ -718,7 +388,7 @@
   },
   {
    "name": "ŠK Veselí nad Mor. B",
-   "cz": 215762,
+   "cz": 218039,
    "captain": "",
    "players": [
     {
@@ -896,7 +566,7 @@
   },
   {
    "name": "ŠK Hodonín B",
-   "cz": 215764,
+   "cz": 218041,
    "captain": "",
    "players": [
     {
@@ -1064,8 +734,338 @@
    "venue": "SK (3.patro), Tyršova 8 - u zimního stadionu, Hodonín"
   },
   {
+   "name": "ŠK Lokomotiva Brno C",
+   "cz": 218043,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 957,
+     "name": "Přibyl René",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1944,
+     "fide": 1985
+    },
+    {
+     "no": 2,
+     "id": 46142,
+     "name": "Marša Alexandr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1896,
+     "fide": 1970
+    },
+    {
+     "no": 3,
+     "id": 20056,
+     "name": "Pelikán Jaromír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1775,
+     "fide": 1897
+    },
+    {
+     "no": 4,
+     "id": 37816,
+     "name": "Lisik Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1747,
+     "fide": 1830
+    },
+    {
+     "no": 5,
+     "id": 4102,
+     "name": "Martišek Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1731,
+     "fide": 1822
+    },
+    {
+     "no": 6,
+     "id": 59890,
+     "name": "Žiaran Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1634,
+     "fide": 1843
+    },
+    {
+     "no": 7,
+     "id": 26246,
+     "name": "Matzner Radomil",
+     "types": [],
+     "rtg": null,
+     "nat": 1678,
+     "fide": 1830
+    },
+    {
+     "no": 8,
+     "id": 38945,
+     "name": "Baťa Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1554,
+     "fide": 1630
+    },
+    {
+     "no": 9,
+     "id": 1702,
+     "name": "Lička Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": 1815,
+     "fide": 1907
+    },
+    {
+     "no": 10,
+     "id": 24799,
+     "name": "Škaroupka Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1734,
+     "fide": 1787
+    },
+    {
+     "no": 11,
+     "id": 59752,
+     "name": "Krakovsky Matej",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 1719
+    },
+    {
+     "no": 12,
+     "id": 60392,
+     "name": "Rotrekl Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": 1485,
+     "fide": 1606
+    },
+    {
+     "no": 13,
+     "id": 49026,
+     "name": "Bergrová Elen",
+     "types": [],
+     "rtg": null,
+     "nat": 1278,
+     "fide": 1508
+    },
+    {
+     "no": 14,
+     "id": 45481,
+     "name": "Procházka Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1130,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 61719,
+     "name": "Sekora Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "ZŠ TGM Havlíčkova 452, Rajhrad"
+  },
+  {
+   "name": "Jezdci Jundrov D",
+   "cz": 218035,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 48933,
+     "name": "Komárek Tobiáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1754,
+     "fide": 1896
+    },
+    {
+     "no": 2,
+     "id": 3131,
+     "name": "Šípek Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1928,
+     "fide": 1988
+    },
+    {
+     "no": 3,
+     "id": 3114,
+     "name": "Šípek Oldřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1889,
+     "fide": 1944
+    },
+    {
+     "no": 4,
+     "id": 53538,
+     "name": "Keprt Dominik",
+     "types": [],
+     "rtg": null,
+     "nat": 1731,
+     "fide": 1866
+    },
+    {
+     "no": 5,
+     "id": 53447,
+     "name": "Stareček Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1651,
+     "fide": 1815
+    },
+    {
+     "no": 6,
+     "id": 3758,
+     "name": "Továrek Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1695,
+     "fide": 1828
+    },
+    {
+     "no": 7,
+     "id": 55190,
+     "name": "Levchenko Alisa",
+     "types": [],
+     "rtg": null,
+     "nat": 1634,
+     "fide": 1862
+    },
+    {
+     "no": 8,
+     "id": 57169,
+     "name": "Strmeň René",
+     "types": [],
+     "rtg": null,
+     "nat": 1622,
+     "fide": 1736
+    },
+    {
+     "no": 9,
+     "id": 5559,
+     "name": "Slezák Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1763,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 46689,
+     "name": "Mácová Markéta",
+     "types": [],
+     "rtg": null,
+     "nat": 1472,
+     "fide": 1568
+    },
+    {
+     "no": 11,
+     "id": 54318,
+     "name": "Benda Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1376,
+     "fide": 1503
+    },
+    {
+     "no": 12,
+     "id": 49131,
+     "name": "Zusmanovich Yvette",
+     "types": [],
+     "rtg": null,
+     "nat": 1266,
+     "fide": 1456
+    },
+    {
+     "no": 13,
+     "id": 56759,
+     "name": "Seget Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1006,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 60538,
+     "name": "Loubal Michael",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 55044,
+     "name": "Maňásek David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 59159,
+     "name": "Čupr Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1014,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 57378,
+     "name": "Zámečník Viktor",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 61379,
+     "name": "Adam Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1020,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 60238,
+     "name": "Baibiekova Yaroslava",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "ÚMČ Brno - Jundrov, Veslařská 56, Brno"
+  },
+  {
    "name": "ŠK Merta Slavkov A",
-   "cz": 215761,
+   "cz": 218038,
    "captain": "",
    "players": [
     {
@@ -1257,7 +1257,7 @@
   },
   {
    "name": "ŠO MKS Vyškov B",
-   "cz": 215760,
+   "cz": 218037,
    "captain": "",
    "players": [
     {
@@ -1435,7 +1435,7 @@
   },
   {
    "name": "TJ Sokol Velké Němčice",
-   "cz": 215765,
+   "cz": 218042,
    "captain": "",
    "players": [
     {
@@ -1601,7 +1601,7 @@
   },
   {
    "name": "ŠK Hustopeče B",
-   "cz": 215767,
+   "cz": 218044,
    "captain": "",
    "players": [
     {

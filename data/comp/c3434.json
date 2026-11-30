@@ -10,163 +10,8 @@
  "url": "https://www.chess.cz/soutez/3434/",
  "teams": [
   {
-   "name": "TJ Tašovice B",
-   "cz": 216933,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 761,
-     "name": "Maglia Pavel",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1738,
-     "fide": 1857
-    },
-    {
-     "no": 2,
-     "id": 53630,
-     "name": "Dudek Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1607,
-     "fide": 1819
-    },
-    {
-     "no": 3,
-     "id": 925,
-     "name": "Vanko Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1750,
-     "fide": 1873
-    },
-    {
-     "no": 4,
-     "id": 13120,
-     "name": "Müller Vladimír",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1535,
-     "fide": 1705
-    },
-    {
-     "no": 5,
-     "id": 9880,
-     "name": "Filip Miroslav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1477,
-     "fide": 1647
-    },
-    {
-     "no": 6,
-     "id": 13786,
-     "name": "Střela Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1470,
-     "fide": 1599
-    },
-    {
-     "no": 7,
-     "id": 42866,
-     "name": "Uhlíř Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1382,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 42388,
-     "name": "Suljakovič Ibrišim",
-     "types": [],
-     "rtg": null,
-     "nat": 1409,
-     "fide": 1659
-    },
-    {
-     "no": 9,
-     "id": 7563,
-     "name": "David Ladislav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1684,
-     "fide": 1845
-    },
-    {
-     "no": 10,
-     "id": 9881,
-     "name": "Žemba Ladislav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1588,
-     "fide": 1771
-    },
-    {
-     "no": 11,
-     "id": 7564,
-     "name": "Ehlich Vladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1702,
-     "fide": 1787
-    },
-    {
-     "no": 12,
-     "id": 63582,
-     "name": "Loužil Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 15856,
-     "name": "Anděl Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1582,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 15863,
-     "name": "Růžičková Helena",
-     "types": [],
-     "rtg": null,
-     "nat": 1362,
-     "fide": 1589
-    },
-    {
-     "no": 15,
-     "id": 13787,
-     "name": "Dudek Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1295,
-     "fide": null
-    }
-   ],
-   "venue": "Březová u Karlových Varů, Hamerská 97, Hotel Slunce"
-  },
-  {
    "name": "ŠK Valdštejn Cheb D",
-   "cz": 216931,
+   "cz": 218006,
    "captain": "",
    "players": [
     {
@@ -178,7 +23,7 @@
      ],
      "rtg": null,
      "nat": 1783,
-     "fide": 1926
+     "fide": 1871
     },
     {
      "no": 2,
@@ -189,7 +34,7 @@
      ],
      "rtg": null,
      "nat": 1636,
-     "fide": 1813
+     "fide": 1791
     },
     {
      "no": 3,
@@ -200,7 +45,7 @@
      ],
      "rtg": null,
      "nat": 1795,
-     "fide": 1890
+     "fide": 1893
     },
     {
      "no": 4,
@@ -209,7 +54,7 @@
      "types": [],
      "rtg": null,
      "nat": 1617,
-     "fide": 1641
+     "fide": 1616
     },
     {
      "no": 5,
@@ -218,7 +63,7 @@
      "types": [],
      "rtg": null,
      "nat": 1416,
-     "fide": 1600
+     "fide": 1593
     },
     {
      "no": 6,
@@ -227,7 +72,7 @@
      "types": [],
      "rtg": null,
      "nat": 1552,
-     "fide": 1736
+     "fide": 1727
     },
     {
      "no": 7,
@@ -332,8 +177,163 @@
    "venue": "náměstí Krále Jiřího z poděbrad 6. Cheb"
   },
   {
+   "name": "TJ Tašovice B",
+   "cz": 218008,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 761,
+     "name": "Maglia Pavel",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1738,
+     "fide": 1855
+    },
+    {
+     "no": 2,
+     "id": 53630,
+     "name": "Dudek Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1607,
+     "fide": 1817
+    },
+    {
+     "no": 3,
+     "id": 925,
+     "name": "Vanko Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1750,
+     "fide": 1873
+    },
+    {
+     "no": 4,
+     "id": 13120,
+     "name": "Müller Vladimír",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1535,
+     "fide": 1712
+    },
+    {
+     "no": 5,
+     "id": 9880,
+     "name": "Filip Miroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1477,
+     "fide": 1647
+    },
+    {
+     "no": 6,
+     "id": 13786,
+     "name": "Střela Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1470,
+     "fide": 1613
+    },
+    {
+     "no": 7,
+     "id": 42866,
+     "name": "Uhlíř Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1382,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 42388,
+     "name": "Suljakovič Ibrišim",
+     "types": [],
+     "rtg": null,
+     "nat": 1409,
+     "fide": 1659
+    },
+    {
+     "no": 9,
+     "id": 7563,
+     "name": "David Ladislav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1684,
+     "fide": 1835
+    },
+    {
+     "no": 10,
+     "id": 9881,
+     "name": "Žemba Ladislav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1588,
+     "fide": 1792
+    },
+    {
+     "no": 11,
+     "id": 7564,
+     "name": "Ehlich Vladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1702,
+     "fide": 1787
+    },
+    {
+     "no": 12,
+     "id": 63582,
+     "name": "Loužil Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 15856,
+     "name": "Anděl Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1582,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 15863,
+     "name": "Růžičková Helena",
+     "types": [],
+     "rtg": null,
+     "nat": 1362,
+     "fide": 1589
+    },
+    {
+     "no": 15,
+     "id": 13787,
+     "name": "Dudek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1295,
+     "fide": null
+    }
+   ],
+   "venue": "Březová u Karlových Varů, Hamerská 97, Hotel Slunce"
+  },
+  {
    "name": "ŠK Valdštejn Cheb C",
-   "cz": 216932,
+   "cz": 218007,
    "captain": "",
    "players": [
     {
@@ -345,7 +345,7 @@
      ],
      "rtg": null,
      "nat": 1727,
-     "fide": 1835
+     "fide": 1857
     },
     {
      "no": 2,
@@ -365,7 +365,7 @@
      ],
      "rtg": null,
      "nat": 1777,
-     "fide": 1840
+     "fide": 1841
     },
     {
      "no": 4,
@@ -376,7 +376,7 @@
      ],
      "rtg": null,
      "nat": 1828,
-     "fide": 1878
+     "fide": 1879
     },
     {
      "no": 5,
@@ -396,7 +396,7 @@
      ],
      "rtg": null,
      "nat": 1830,
-     "fide": 1863
+     "fide": 1854
     },
     {
      "no": 7,
@@ -495,7 +495,7 @@
   },
   {
    "name": "ŠK Valdštejn Cheb E",
-   "cz": 216934,
+   "cz": 218009,
    "captain": "",
    "players": [
     {
@@ -610,167 +610,119 @@
    "venue": "náměstí Krále Jiřího z poděbrad 6. Cheb"
   },
   {
-   "name": "TJ Olympie Hroznětín z.s. C",
-   "cz": 216935,
+   "name": "ŠK Hartenberg D",
+   "cz": 218011,
    "captain": "",
    "players": [
     {
      "no": 1,
-     "id": 61986,
-     "name": "Hořejš Vít",
+     "id": 9876,
+     "name": "Wiedermann Jan",
      "types": [
       "H"
      ],
      "rtg": null,
-     "nat": null,
-     "fide": 1698
+     "nat": 1644,
+     "fide": 1776
     },
     {
      "no": 2,
-     "id": 12055,
-     "name": "Čornyj Milan",
+     "id": 5513,
+     "name": "Pittermann Jan",
      "types": [
       "H"
      ],
      "rtg": null,
-     "nat": 1577,
-     "fide": 1710
+     "nat": 1621,
+     "fide": 1796
     },
     {
      "no": 3,
-     "id": 34657,
-     "name": "Bača Petr",
-     "types": [
-      "V"
-     ],
+     "id": 46173,
+     "name": "Křížek Pavel",
+     "types": [],
      "rtg": null,
-     "nat": 1488,
-     "fide": 1658
+     "nat": 1491,
+     "fide": 1718
     },
     {
      "no": 4,
-     "id": 15203,
-     "name": "Ehlen Daniel",
-     "types": [
-      "V"
-     ],
+     "id": 61810,
+     "name": "Kertis Čeněk",
+     "types": [],
      "rtg": null,
-     "nat": 1572,
+     "nat": 1250,
      "fide": null
     },
     {
      "no": 5,
-     "id": 30971,
-     "name": "Fiala Rostislav",
+     "id": 58627,
+     "name": "Novotný Jiří",
      "types": [],
      "rtg": null,
-     "nat": 1383,
-     "fide": 1702
+     "nat": 1126,
+     "fide": null
     },
     {
      "no": 6,
-     "id": 12063,
-     "name": "Husák Vasil",
+     "id": 62543,
+     "name": "Nedvěd Marek",
      "types": [],
      "rtg": null,
-     "nat": 1480,
-     "fide": 1620
+     "nat": 1080,
+     "fide": null
     },
     {
      "no": 7,
-     "id": 31272,
-     "name": "Ornet Tomáš",
-     "types": [
-      "V"
-     ],
+     "id": 62372,
+     "name": "Dinh Erik",
+     "types": [],
      "rtg": null,
-     "nat": 1662,
-     "fide": 1752
+     "nat": null,
+     "fide": null
     },
     {
      "no": 8,
-     "id": 39804,
-     "name": "Tamáš Imrich",
-     "types": [
-      "V"
-     ],
+     "id": 62542,
+     "name": "Vu Viet Cuong",
+     "types": [],
      "rtg": null,
-     "nat": 1560,
-     "fide": 1729
+     "nat": null,
+     "fide": null
     },
     {
      "no": 9,
-     "id": 30969,
-     "name": "Hujsl Jan",
-     "types": [
-      "V"
-     ],
+     "id": 62371,
+     "name": "Hauzer Matouš",
+     "types": [],
      "rtg": null,
-     "nat": 1491,
-     "fide": 1622
+     "nat": null,
+     "fide": null
     },
     {
      "no": 10,
-     "id": 32470,
-     "name": "Rams Milan",
+     "id": 64183,
+     "name": "Hutta Kryštof",
      "types": [],
      "rtg": null,
-     "nat": 1596,
-     "fide": 1710
+     "nat": null,
+     "fide": null
     },
     {
      "no": 11,
-     "id": 17604,
-     "name": "Grieč Milan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1499,
-     "fide": 1692
-    },
-    {
-     "no": 12,
-     "id": 39803,
-     "name": "Bártová Eva",
-     "types": [],
-     "rtg": null,
-     "nat": 1202,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 48784,
-     "name": "Sedláček Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1261,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 29301,
-     "name": "Poláček Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1122,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 58784,
-     "name": "McGuirk Oliver",
+     "id": 64238,
+     "name": "Hulák Michal",
      "types": [],
      "rtg": null,
      "nat": null,
      "fide": null
     }
    ],
-   "venue": "fotbalové hřiště, Hřbitovní, Hroznětín"
+   "venue": "Josefov100"
   },
   {
    "name": "ŠK Hartenberg C",
-   "cz": 216937,
+   "cz": 218012,
    "captain": "",
    "players": [
     {
@@ -897,7 +849,7 @@
   },
   {
    "name": "Šachový oddíl Aš",
-   "cz": 216938,
+   "cz": 218013,
    "captain": "",
    "players": [
     {
@@ -909,7 +861,7 @@
      ],
      "rtg": null,
      "nat": 1713,
-     "fide": 1924
+     "fide": 1915
     },
     {
      "no": 2,
@@ -920,7 +872,7 @@
      ],
      "rtg": null,
      "nat": 1919,
-     "fide": 1963
+     "fide": 1964
     },
     {
      "no": 3,
@@ -931,7 +883,7 @@
      ],
      "rtg": null,
      "nat": null,
-     "fide": 1719
+     "fide": 1699
     },
     {
      "no": 4,
@@ -975,119 +927,167 @@
    "venue": "Štefánikova 2515, 352 01 Aš - budova C"
   },
   {
-   "name": "ŠK Hartenberg D",
-   "cz": 216936,
+   "name": "TJ Olympie Hroznětín z.s. C",
+   "cz": 218010,
    "captain": "",
    "players": [
     {
      "no": 1,
-     "id": 9876,
-     "name": "Wiedermann Jan",
+     "id": 61986,
+     "name": "Hořejš Vít",
      "types": [
       "H"
      ],
      "rtg": null,
-     "nat": 1644,
-     "fide": 1776
+     "nat": null,
+     "fide": 1704
     },
     {
      "no": 2,
-     "id": 5513,
-     "name": "Pittermann Jan",
+     "id": 12055,
+     "name": "Čornyj Milan",
      "types": [
       "H"
      ],
      "rtg": null,
-     "nat": 1621,
-     "fide": 1785
+     "nat": 1577,
+     "fide": 1700
     },
     {
      "no": 3,
-     "id": 46173,
-     "name": "Křížek Pavel",
-     "types": [],
+     "id": 34657,
+     "name": "Bača Petr",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": 1491,
-     "fide": 1732
+     "nat": 1488,
+     "fide": 1669
     },
     {
      "no": 4,
-     "id": 61810,
-     "name": "Kertis Čeněk",
-     "types": [],
+     "id": 15203,
+     "name": "Ehlen Daniel",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": 1250,
+     "nat": 1572,
      "fide": null
     },
     {
      "no": 5,
-     "id": 58627,
-     "name": "Novotný Jiří",
+     "id": 30971,
+     "name": "Fiala Rostislav",
      "types": [],
      "rtg": null,
-     "nat": 1126,
-     "fide": null
+     "nat": 1383,
+     "fide": 1702
     },
     {
      "no": 6,
-     "id": 62543,
-     "name": "Nedvěd Marek",
+     "id": 12063,
+     "name": "Husák Vasil",
      "types": [],
      "rtg": null,
-     "nat": 1080,
-     "fide": null
+     "nat": 1480,
+     "fide": 1620
     },
     {
      "no": 7,
-     "id": 62372,
-     "name": "Dinh Erik",
-     "types": [],
+     "id": 31272,
+     "name": "Ornet Tomáš",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": null,
-     "fide": null
+     "nat": 1662,
+     "fide": 1752
     },
     {
      "no": 8,
-     "id": 62542,
-     "name": "Vu Viet Cuong",
-     "types": [],
+     "id": 39804,
+     "name": "Tamáš Imrich",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": null,
-     "fide": null
+     "nat": 1560,
+     "fide": 1717
     },
     {
      "no": 9,
-     "id": 62371,
-     "name": "Hauzer Matouš",
-     "types": [],
+     "id": 30969,
+     "name": "Hujsl Jan",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": null,
-     "fide": null
+     "nat": 1491,
+     "fide": 1622
     },
     {
      "no": 10,
-     "id": 64183,
-     "name": "Hutta Kryštof",
+     "id": 32470,
+     "name": "Rams Milan",
      "types": [],
      "rtg": null,
-     "nat": null,
-     "fide": null
+     "nat": 1596,
+     "fide": 1710
     },
     {
      "no": 11,
-     "id": 64238,
-     "name": "Hulák Michal",
+     "id": 17604,
+     "name": "Grieč Milan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1499,
+     "fide": 1692
+    },
+    {
+     "no": 12,
+     "id": 39803,
+     "name": "Bártová Eva",
+     "types": [],
+     "rtg": null,
+     "nat": 1202,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 48784,
+     "name": "Sedláček Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1261,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 29301,
+     "name": "Poláček Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1122,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 58784,
+     "name": "McGuirk Oliver",
      "types": [],
      "rtg": null,
      "nat": null,
      "fide": null
     }
    ],
-   "venue": "Josefov100"
+   "venue": "fotbalové hřiště, Hřbitovní, Hroznětín"
   },
   {
    "name": "ŠK Caissa Nová Role",
-   "cz": 216930,
+   "cz": 218005,
    "captain": "",
    "players": [
     {
@@ -1099,7 +1099,7 @@
      ],
      "rtg": null,
      "nat": 1723,
-     "fide": 1820
+     "fide": 1786
     },
     {
      "no": 2,
@@ -1121,7 +1121,7 @@
      ],
      "rtg": null,
      "nat": 1756,
-     "fide": 1837
+     "fide": 1852
     },
     {
      "no": 4,
@@ -1130,7 +1130,7 @@
      "types": [],
      "rtg": null,
      "nat": 1612,
-     "fide": 1755
+     "fide": 1763
     },
     {
      "no": 5,

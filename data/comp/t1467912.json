@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Klub šachistů Říčany 1925 K",
-   "cz": 216978,
+   "cz": 218406,
    "captain": "Čech Lubomír",
    "players": [
     {
@@ -206,7 +206,7 @@
   },
   {
    "name": "Sokol Postupice",
-   "cz": 216982,
+   "cz": 218410,
    "captain": "Blažek Ladislav",
    "players": [
     {
@@ -309,8 +309,200 @@
    "venue": "Zasedací místnost OÚ Postupice, Školní 154, Postupice"
   },
   {
+   "name": "ŠK Český Brod C",
+   "cz": 218407,
+   "captain": "Vorlíčková Dana",
+   "players": [
+    {
+     "no": 1,
+     "id": 27545,
+     "name": "Fiala Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1889,
+     "fide": 1958
+    },
+    {
+     "no": 2,
+     "id": 26859,
+     "name": "Šedivý Ondřej",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1750,
+     "fide": 1801
+    },
+    {
+     "no": 3,
+     "id": 9405,
+     "name": "Lebeda Dušan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1664,
+     "fide": 1719
+    },
+    {
+     "no": 4,
+     "id": 59025,
+     "name": "Tutunaru Daniel",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1616,
+     "fide": 1727
+    },
+    {
+     "no": 5,
+     "id": 47213,
+     "name": "Štěpánek Vít",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1280,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 49486,
+     "name": "Hrebíček Tibor",
+     "types": [],
+     "rtg": null,
+     "nat": 1414,
+     "fide": 1604
+    },
+    {
+     "no": 7,
+     "id": 54403,
+     "name": "Benda Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1125,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 62899,
+     "name": "Vávrová Ema",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 47619,
+     "name": "Senft Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1391,
+     "fide": 1681
+    },
+    {
+     "no": 10,
+     "id": 63255,
+     "name": "Lopata Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 61050,
+     "name": "Rezek Adam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 4771,
+     "name": "Švec Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1348,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 41332,
+     "name": "Vorlíčková Dana",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1463,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 2508,
+     "name": "Máčik Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1737,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 59027,
+     "name": "Votický Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 54406,
+     "name": "Kleger Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 61048,
+     "name": "Malaník Matyáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 56623,
+     "name": "Dastych Viktor",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 57692,
+     "name": "Benda Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Domov Anna (kazetový sál v přízemí), Žitomířská 323, Český Brod"
+  },
+  {
    "name": "TJ Spartak Vlašim E",
-   "cz": 216980,
+   "cz": 218408,
    "captain": "Lalouček Miroslav",
    "players": [
     {
@@ -486,7 +678,7 @@
   },
   {
    "name": "JAWA Brodce B",
-   "cz": 216985,
+   "cz": 218413,
    "captain": "Steiner Juraj",
    "players": [
     {
@@ -678,7 +870,7 @@
   },
   {
    "name": "Sokol Struhařov B",
-   "cz": 216976,
+   "cz": 218404,
    "captain": "Křišťan Petr",
    "players": [
     {
@@ -822,200 +1014,8 @@
    "venue": "Fotbalové kabiny, ul. U hřiště, Struhařov u Mnichovic"
   },
   {
-   "name": "ŠK Český Brod C",
-   "cz": 216979,
-   "captain": "Vorlíčková Dana",
-   "players": [
-    {
-     "no": 1,
-     "id": 27545,
-     "name": "Fiala Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1889,
-     "fide": 1958
-    },
-    {
-     "no": 2,
-     "id": 26859,
-     "name": "Šedivý Ondřej",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1750,
-     "fide": 1801
-    },
-    {
-     "no": 3,
-     "id": 9405,
-     "name": "Lebeda Dušan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1664,
-     "fide": 1719
-    },
-    {
-     "no": 4,
-     "id": 59025,
-     "name": "Tutunaru Daniel",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1616,
-     "fide": 1727
-    },
-    {
-     "no": 5,
-     "id": 47213,
-     "name": "Štěpánek Vít",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1280,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 49486,
-     "name": "Hrebíček Tibor",
-     "types": [],
-     "rtg": null,
-     "nat": 1414,
-     "fide": 1604
-    },
-    {
-     "no": 7,
-     "id": 54403,
-     "name": "Benda Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1125,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 62899,
-     "name": "Vávrová Ema",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 47619,
-     "name": "Senft Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": 1391,
-     "fide": 1681
-    },
-    {
-     "no": 10,
-     "id": 63255,
-     "name": "Lopata Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 61050,
-     "name": "Rezek Adam",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 4771,
-     "name": "Švec Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1348,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 41332,
-     "name": "Vorlíčková Dana",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1463,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 2508,
-     "name": "Máčik Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1737,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 59027,
-     "name": "Votický Vilém",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 54406,
-     "name": "Kleger Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 61048,
-     "name": "Malaník Matyáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 56623,
-     "name": "Dastych Viktor",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 19,
-     "id": 57692,
-     "name": "Benda Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Domov Anna (kazetový sál v přízemí), Žitomířská 323, Český Brod"
-  },
-  {
    "name": "KŠ Stříbrná Skalice B",
-   "cz": 216984,
+   "cz": 218412,
    "captain": "Studzinski Boleslav",
    "players": [
     {
@@ -1192,74 +1192,8 @@
    "venue": "Obecní úřad, Sázavská 323, Stříbrná Skalice, přezůvky nutné"
   },
   {
-   "name": "Neveklov",
-   "cz": 216977,
-   "captain": "Procházka Václav",
-   "players": [
-    {
-     "no": 1,
-     "id": 3540,
-     "name": "Procházka Václav",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1667,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 12404,
-     "name": "Škvor Jiří",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1527,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 49873,
-     "name": "Peter Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1573,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 7398,
-     "name": "Řehoř Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1680,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 63813,
-     "name": "Hrubeš Jaromír",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 15602,
-     "name": "Forman Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1102,
-     "fide": null
-    }
-   ],
-   "venue": "Sokolovna, Rákosníkova 162, Neveklov (přízemí - boční vchod)"
-  },
-  {
    "name": "TJ Kavalier Sázava",
-   "cz": 216981,
+   "cz": 218409,
    "captain": "Gregorová Martina",
    "players": [
     {
@@ -1396,8 +1330,74 @@
    "venue": "Tyršovo nábřeží 82, Černé Budy, 285 06 Sázava, přezůvky nutné"
   },
   {
+   "name": "Neveklov",
+   "cz": 218405,
+   "captain": "Procházka Václav",
+   "players": [
+    {
+     "no": 1,
+     "id": 3540,
+     "name": "Procházka Václav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1667,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 12404,
+     "name": "Škvor Jiří",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1527,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 49873,
+     "name": "Peter Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1573,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 7398,
+     "name": "Řehoř Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1680,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 63813,
+     "name": "Hrubeš Jaromír",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 15602,
+     "name": "Forman Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1102,
+     "fide": null
+    }
+   ],
+   "venue": "Sokolovna, Rákosníkova 162, Neveklov (přízemí - boční vchod)"
+  },
+  {
    "name": "Kolín D",
-   "cz": 216983,
+   "cz": 218411,
    "captain": "Plechata Pavel",
    "players": [
     {
