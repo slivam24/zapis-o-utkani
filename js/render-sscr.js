@@ -2,7 +2,10 @@
 // (chess.cz → Formuláře ŠSČR → Zápis.pdf, verze 03/2026) jako podklad a údaje vepsané do jeho políček.
 // Podklad img/zapis-sscr.png je originál převedený na obrázek ve dvojnásobném rozlišení stránky.
 // Souřadnice políček jsou změřené z originálního PDF a přepočtené na stránku 794 × 1123 (A4 při 96 dpi).
-import { RESULTS, REFEREE_ROLES, sortedLineup, boardResult, totals, fmtPoints, fmtDate, typeLabel, matchBoards } from './logic.js';
+// Soutěž a skupina se píšou zvlášť („KP II“, „B“) a sezóna krátce, jak to lidé na papír píšou.
+// U hráče pořadí na soupisce, jméno a Elo; číslo LOK ani typ hráče do zápisu nepatří.
+import { RESULTS, REFEREE_ROLES, sortedLineup, boardResult, totals, fmtPoints, fmtDate, matchBoards } from './logic.js';
+import { standardShort } from './catalog.js';
 import { PAGE_W, PAGE_H, font, fitText, wrapLines, newPage, drawImageFit } from './render.js';
 
 export const SSCR_BACKGROUND = 'img/zapis-sscr.png';
@@ -20,8 +23,8 @@ const BOX = {
   round: [642.1, 170, 717.7, 197.2],
   date: [75.7, 215.3, 287.4, 241.8],
   venue: [298.7, 215.3, 718.4, 241.8],
-  homeTeam: [75.8, 284.7, 397.1, 312],
-  awayTeam: [397.1, 284.7, 718.5, 312],
+  homeTeam: [126, 296, 397.1, 324], // vpravo od předtištěného „Domácí“
+  awayTeam: [397.1, 296, 678, 324], // před předtištěným „Hosté“
   referee: [75.8, 734.6, 718.5, 761.1],
   notes: [80, 791, 714, 984],
 };
@@ -42,15 +45,25 @@ const SIGS = [
   [513.9, 1010.1, 718.4, 1080.1],
 ];
 
-/** Elo do závorky za jméno: FIDE (ELO FRL), jinak jiné Elo, které hráč má. */
+// skupina na konci zkratky soutěže: písmeno nebo světová strana
+const GROUP_END = /^(.+?)\s+([A-Z]|východ|západ|sever|jih|střed)$/;
+
+/** Soutěž a skupina do dvou políček: „KP II B“ → „KP II“ a „B“, „1. liga východ“ → „1. liga“ a „východ“. */
+export function compFields(comp) {
+  const short = (comp?.short || (comp?.name ? standardShort(comp) : '') || '').trim();
+  const m = GROUP_END.exec(short);
+  if (m) return { comp: m[1], group: m[2] };
+  return { comp: short || comp?.name || '', group: comp?.group ?? '' };
+}
+
+/** Elo za jménem: FIDE (ELO FRL), jinak jiné Elo, které hráč má. */
 const eloOf = (p) => [p?.fide, p?.nat, p?.rtg].find((n) => Number.isFinite(n) && n > 0) ?? null;
 
-/** Druhý řádek u hráče podle záhlaví originálu „(ELO FRL a LOK)“, za ním typ hráče. */
-export function playerInfo(p) {
-  const nums = [eloOf(p), p?.id ? `LOK ${p.id}` : null].filter(Boolean);
-  const type = typeLabel(p?.types);
-  return [nums.length ? `(${nums.join(', ')})` : '', type].filter(Boolean).join('  ');
-}
+/** Druhý řádek u hráče: Elo v závorce (bez čísla LOK a typu hráče). */
+export const playerInfo = (p) => (eloOf(p) ? `(${eloOf(p)})` : '');
+
+/** Sezóna krátce, jak se píše do zápisu: „2026/2027“ → „2026/27“. */
+export const shortSeason = (s) => String(s ?? '').replace(/^(\d{4})\s*\/\s*\d{2}(\d{2})$/, '$1/$2');
 
 /** Rozhodčí do políčka „Jméno, příjmení a e-mailová adresa rozhodčího“. */
 export function refereeLine(referee) {
@@ -74,9 +87,8 @@ export function sscrData(state, comp) {
   }
   return {
     fields: {
-      comp: comp?.name ?? '',
-      group: comp?.group ?? '',
-      season: comp?.season ?? '',
+      ...compFields(comp),
+      season: shortSeason(comp?.season),
       round: String(state.round ?? ''),
       date: fmtDate(state.date),
       venue: state.venue ?? '',
@@ -158,8 +170,9 @@ export async function renderSscrPages(state, comp, env, { scale = 2, background 
   await drawImageFit(ctx, env, background, 0, 0, PAGE_W, PAGE_H, 'left');
 
   for (const k of Object.keys(d.fields)) inBox(ctx, d.fields[k], BOX[k]);
+  // název družstva vpravo od předtištěného „Domácí“ a vlevo od „Hosté“, jako na papíře
   inBox(ctx, d.homeTeam, BOX.homeTeam, { size: 14, weight: 'bold' });
-  inBox(ctx, d.awayTeam, BOX.awayTeam, { size: 14, weight: 'bold', align: 'right' });
+  inBox(ctx, d.awayTeam, BOX.awayTeam, { size: 14, weight: 'bold' });
 
   for (const r of d.rows) {
     const y1 = ROWS[r.board - 1];
@@ -167,7 +180,8 @@ export async function renderSscrPages(state, comp, env, { scale = 2, background 
     const mid = (y1 + y2) / 2;
     const cell = (text, [x1, x2], opts = {}) => fitText(ctx, text, x1 + 2, mid + 0.5, x2 - x1 - 4, { size: 13, min: 7, color: INK, align: 'center', ...opts });
     const player = (p, [nx1, nx2], noCol) => {
-      if (!p) return;
+      // neobsazená šachovnice: pomlčka místo jména, jak se píše na papír
+      if (!p) return fitText(ctx, '—', nx1 + 10, mid + 0.5, 40, { size: 14, color: INK });
       cell(p.no, noCol, { size: 10.5 });
       const w = nx2 - nx1 - 12;
       if (p.info) {
