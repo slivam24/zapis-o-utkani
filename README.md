@@ -19,6 +19,31 @@ prstem a na konci vznikne **PDF** a **obrázek (PNG)** zápisu.
 5. **Výstup:** kontrola zápisu (co je nutné opravit a co jen doporučujeme, s odkazem na příslušný krok),
    loga v zápisu, náhled na celou obrazovku, PDF, PNG, partie v PGN, sdílení a odeslání e-mailem.
 
+### Vzhled zápisu: přehledný a svazový originál
+
+V kroku Výstup se vybírá vzhled zápisu pro náhled, PDF, PNG, e-mail i sdílení; výchozí je v Mém profilu
+(ukládá se do nastavení jako `settings.outputStyle`, záloha profilu ho přenese), volba u zápisu se ukládá do zápisu (`outputStyle`) a jde i v QR odkazu.
+
+- **Přehledný** (`js/render.js`): zápis aplikace s barvami na šachovnicích, typy hráčů, Elo ve sloupcích a logy.
+- **Svazový originál** (`js/render-sscr.js`): formulář ŠSČR „Zápis o konaném šachovém utkání“ ze stránky
+  [Formuláře ŠSČR](https://www.chess.cz/sachovy-svaz-cr/formulare/) (Zápis.pdf, 03/2026) převedený na obrázek
+  `img/zapis-sscr.png` (dvojnásobné rozlišení stránky, 64 barev) a údaje vepsané do políček. Souřadnice políček
+  jsou změřené z originálního PDF. U hráče je podle záhlaví „(ELO FRL a LOK)“ Elo FIDE (jinak národní) a číslo LOK,
+  za tím typ hráče. Dlouhý záznam rozhodčího pokračuje na druhé straně. Originál má řádky pro 8 šachovnic,
+  zápis s víc šachovnicemi se vykreslí přehledně. Loga kraje a družstev se do originálu nekreslí.
+
+Při nové verzi formuláře na chess.cz: stáhnout Zápis.pdf, převést
+(`pdftoppm -scale-to-x 1588 -scale-to-y 2246 -png -singlefile Zapis.pdf bg`, pak `convert bg.png +dither -colors 64 PNG8:img/zapis-sscr.png`)
+a souřadnice v `js/render-sscr.js` změřit znovu (např. `pdfplumber`: čáry, zaoblené rámečky a popisky).
+
+### Hledání hráče v LOK
+
+Hráč, který na soupisce chybí, se v kroku Sestavy najde podle příjmení (bez diakritiky, i začátky slov:
+„nov ja“) nebo čísla LOK (`js/lok.js`). Listinu `data/lok.json` připravuje úloha Aktualizace soupisek
+ze stejné listiny LOK, ze které bere Elo (`lokIndex` ve `scripts/lok.mjs`): oddíly zvlášť, hráči jako
+`[ID, jméno, oddíl, ročník, národní Elo, FIDE]`. Aplikace ji stáhne až při prvním hledání a service worker
+ji uloží pro provoz bez internetu. Vybraný hráč se přidá i s číslem LOK, které se pak píše do svazového originálu.
+
 ### Partie v PGN
 
 Tlačítko **Stáhnout partie (PGN)** v kroku Výstup (`js/pgn.js`) uloží jednu partii na šachovnici: hlavičky
@@ -234,7 +259,7 @@ jde upravit čtení v `scripts/chesscz.mjs` (chess.cz) nebo `js/parse.js` (chess
 
 ```bash
 npm install                 # jen linkedom, pro parsování HTML v Node
-npm test                    # 126 testů: logika zápisu, profil, PGN, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
+npm test                    # 134 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
 npm run serve               # lokální spuštění: http://localhost:8080
 ```
 

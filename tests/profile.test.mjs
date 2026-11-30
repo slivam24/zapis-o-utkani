@@ -106,3 +106,8 @@ test('profil: import vezme oblíbené a nastavení ze souboru, loga a historii s
   assert.deepEqual(m.userComps.map((c) => c.id).sort(), ['t123', 't9']);
   assert.match(describeSnapshot(file), /kraje 1, oblíbené soutěže 1, loga 2, vlastní soutěže 1/);
 });
+
+test('profil: soubor přenese oblíbený vzhled zápisu, neznámý vzhled zahodí', () => {
+  assert.equal(cleanSnapshot({ settings: { outputStyle: 'sscr' } }).settings.outputStyle, 'sscr');
+  assert.equal(cleanSnapshot({ settings: { outputStyle: 'jiny' } }).settings.outputStyle, undefined);
+});

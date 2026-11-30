@@ -122,3 +122,18 @@ test('krátký odkaz: prázdný a jiný kapitán zůstanou, jak byli', async () 
   assert.equal(back.home.captain, '');
   assert.equal(back.away.captain, 'Někdo, Jiný');
 });
+
+test('odkaz i archiv nesou číslo LOK hráče, e-mail rozhodčího a vzhled zápisu', async () => {
+  const { s, comp } = realMatch();
+  s.away.lineup[7] = { no: 30, name: 'Novák Jan', types: ['H'], rtg: null, fide: 2000, nat: 1950, id: 12345, manual: true };
+  s.referee = { name: 'Řeháček Jan', role: 'delegated', email: 'rozhodci@example.cz' };
+  s.outputStyle = 'sscr';
+  const url = await encodeLink(s, { comp, boards: 8 }, BASE);
+  const back = await decodeLink(url.slice(BASE.length), { competitions: DATA.competitions });
+  assert.equal(back.away.lineup.find((p) => p.no === 30).id, 12345);
+  // hráči ze soupisky mají číslo LOK ze soupisky chess.cz
+  const fromRoster = comp.teams[0].players[0];
+  if (fromRoster.id) assert.equal(back.home.lineup[0].id, fromRoster.id);
+  assert.equal(back.referee.email, 'rozhodci@example.cz');
+  assert.equal(back.outputStyle, 'sscr');
+});

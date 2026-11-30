@@ -17,7 +17,7 @@ import { xlsxToGrid } from '../js/xlsx.js';
 import { fetchPage, fetchExport, toDocument, sleep } from './chess_results.mjs';
 import { readData, writeData } from './data_store.mjs';
 import { fetchCompetition, detailUrl, fetchHtml, teamUrl, parseVenue, venueDue, toDoc } from './chesscz.mjs';
-import { fetchLok, readLok, applyLok } from './lok.mjs';
+import { fetchLok, readLok, applyLok, lokIndex } from './lok.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG = path.join(ROOT, 'scripts', 'competitions.json');
@@ -198,6 +198,13 @@ async function main() {
     for (const c of comps) {
       const st = applyLok(c.teams, lok);
       for (const k of Object.keys(sum)) sum[k] += st[k];
+    }
+    // listina pro vyhledání hráče mimo soupisku v aplikaci; přepíše se jen při změně
+    const lokOut = path.join(DATA_DIR, 'lok.json');
+    const lokJson = JSON.stringify(lokIndex(lok));
+    if ((await fs.readFile(lokOut, 'utf8').catch(() => '')) !== lokJson) {
+      await fs.writeFile(lokOut, lokJson);
+      console.log(`Zapsáno do data/: lok.json (${lok.size} hráčů, ${Math.round(lokJson.length / 1024)} kB)`);
     }
     console.log(
       `LOK (${lok.size} hráčů): spárováno ${sum.matched} z ${sum.players} hráčů, ` +

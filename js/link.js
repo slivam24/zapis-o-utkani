@@ -75,7 +75,7 @@ function packSide(side, team, teamIndex) {
     const r = team?.players?.find((x) => x.no === p.no);
     if (r && !p.manual && playerKey(r) === playerKey(p)) return p.no;
     // hráč mimo soupisku nebo upravený: celý
-    return { n: p.no, m: p.name, g: p.rtg, t: p.nat, f: p.fide, y: p.types, ...(p.manual ? { u: 1 } : {}) };
+    return { n: p.no, m: p.name, g: p.rtg, t: p.nat, f: p.fide, y: p.types, ...(p.id ? { l: p.id } : {}), ...(p.manual ? { u: 1 } : {}) };
   });
   const fromRoster = side.lineup.filter((p, i) => typeof lineup[i] === 'number');
   // družstvo pořadím v soutěži (kratší než název); bez hráčů ze soupisky by kontrolní součet záměnu
@@ -112,7 +112,9 @@ function packShort(state, comp, boards) {
     x: res.replace(/\.+$/, ''),
     f: state.referee?.name,
     o: state.referee?.role !== 'delegated' ? state.referee?.role : undefined,
+    e: state.referee?.email || undefined,
     n: state.notes,
+    v: state.outputStyle || undefined,
     l: logos,
   };
 }
@@ -134,9 +136,9 @@ function unpackSide(side, comp) {
     if (typeof e === 'number') {
       const p = team.players.find((x) => x.no === e);
       if (!p) throw rosterError();
-      return { no: p.no, name: p.name, types: [...(p.types ?? [])], rtg: p.rtg ?? null, fide: p.fide ?? null, nat: p.nat ?? null };
+      return { no: p.no, name: p.name, types: [...(p.types ?? [])], rtg: p.rtg ?? null, fide: p.fide ?? null, nat: p.nat ?? null, ...(p.id ? { id: p.id } : {}) };
     }
-    return { no: e.n, name: e.m ?? '', types: e.y ?? [], rtg: e.g ?? null, fide: e.f ?? null, nat: e.t ?? null, ...(e.u ? { manual: true } : {}) };
+    return { no: e.n, name: e.m ?? '', types: e.y ?? [], rtg: e.g ?? null, fide: e.f ?? null, nat: e.t ?? null, ...(e.l ? { id: e.l } : {}), ...(e.u ? { manual: true } : {}) };
   });
   const fromRoster = lineup.filter((p, i) => typeof side.l[i] === 'number');
   if (fromRoster.length && checksum(fromRoster.map(playerKey).join(';')) !== side.s) throw rosterError();
@@ -156,8 +158,9 @@ function unpackShort(o, competitions) {
   s.boards = o.b ?? comp.boards ?? null;
   s.home = unpackSide(o.h, comp);
   s.away = unpackSide(o.a, comp);
-  s.referee = { name: o.f ?? '', role: o.o ?? 'delegated' };
+  s.referee = { name: o.f ?? '', role: o.o ?? 'delegated', email: o.e ?? '' };
   s.notes = o.n ?? '';
+  if (o.v) s.outputStyle = o.v;
   if (o.l) s.logos = o.l;
   [...(o.x ?? '')].forEach((ch, i) => CHAR_RES[ch] && setBoardResult(s, i + 1, CHAR_RES[ch]));
   s.compInfo = { name: comp.name ?? '', short: comp.short ?? '', group: comp.group ?? '', season: comp.season ?? '', boards: comp.boards ?? null, teams: [], rounds: [] };

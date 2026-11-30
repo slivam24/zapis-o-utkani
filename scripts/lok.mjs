@@ -8,6 +8,7 @@ import { xlsToGrid } from './xls.mjs';
 
 export const LOK_URL = 'https://elo.miramal.com/download/lok_sm_cz.xls';
 const COLUMNS = ['ID_no', 'Name', 'Rtg_nat', 'Rtg_int', 'FIDE_no'];
+const EXTRA = ['ClubName', 'BirthDay']; // pro vyhledávání hráče v aplikaci, nepovinné
 const MIN_PLAYERS = 1000; // pojistka proti prázdné nebo useknuté listině
 
 const int = (v) => {
@@ -24,7 +25,7 @@ export function readLok(buffer, { min = MIN_PLAYERS } = {}) {
   const head = (grid[0] ?? []).map((h) => String(h).trim());
   const missing = COLUMNS.filter((c) => !head.includes(c));
   if (missing.length) throw new Error(`Neočekávaný formát LOK, chybí sloupce: ${missing.join(', ')}`);
-  const col = Object.fromEntries(COLUMNS.map((c) => [c, head.indexOf(c)]));
+  const col = Object.fromEntries([...COLUMNS, ...EXTRA].map((c) => [c, head.indexOf(c)]));
   const byId = new Map();
   const byFide = new Map();
   for (const row of grid.slice(1)) {
@@ -32,6 +33,10 @@ export function readLok(buffer, { min = MIN_PLAYERS } = {}) {
     const name = String(row[col.Name] ?? '').split(/\s+/).filter(Boolean).join(' ');
     if (!id || !name) continue;
     const p = { id, name, nat: int(row[col.Rtg_nat]), fide: int(row[col.Rtg_int]), fideId: int(row[col.FIDE_no]) };
+    const club = col.ClubName >= 0 ? String(row[col.ClubName] ?? '').replace(/\s+/g, ' ').trim() : '';
+    const year = col.BirthDay >= 0 ? Number(/(\d{4})\s*$/.exec(String(row[col.BirthDay] ?? ''))?.[1]) : 0;
+    if (club) p.club = club;
+    if (year > 1900) p.year = year;
     byId.set(id, p);
     if (p.fideId) byFide.set(p.fideId, p);
   }
@@ -83,4 +88,27 @@ export function applyLok(teams, lok) {
     }
   }
   return stats;
+}
+
+/**
+ * Zhuštěná listina pro vyhledávání hráče v aplikaci (data/lok.json): oddíly zvlášť, hráči jako
+ * [ID, jméno, index oddílu (-1 bez oddílu), ročník, národní Elo, FIDE], 0 = neuvedeno.
+ */
+export function lokIndex(lok) {
+  const clubs = [];
+  const clubNo = new Map();
+  const players = [...lok.byId.values()]
+    .sort((a, b) => a.name.localeCompare(b.name, 'cs') || a.id - b.id)
+    .map((p) => {
+      let c = -1;
+      if (p.club) {
+        if (!clubNo.has(p.club)) {
+          clubNo.set(p.club, clubs.length);
+          clubs.push(p.club);
+        }
+        c = clubNo.get(p.club);
+      }
+      return [p.id, p.name, c, p.year ?? 0, p.nat || 0, p.fide || 0];
+    });
+  return { clubs, players };
 }

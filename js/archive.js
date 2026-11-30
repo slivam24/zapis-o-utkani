@@ -26,6 +26,7 @@ function cleanSide(side) {
       rtg: Number.isFinite(p.rtg) ? p.rtg : null,
       fide: Number.isFinite(p.fide) ? p.fide : null,
       nat: Number.isFinite(p.nat) ? p.nat : null,
+      ...(Number.isInteger(p.id) && p.id > 0 ? { id: p.id } : {}),
       ...(p.manual ? { manual: true } : {}),
     })),
   };
@@ -57,8 +58,13 @@ export function cleanMatch(m) {
     home,
     away,
     results,
-    referee: { name: str(m.referee?.name), role: str(m.referee?.role) || 'delegated' },
+    referee: {
+      name: str(m.referee?.name),
+      role: str(m.referee?.role) || 'delegated',
+      ...(str(m.referee?.email) ? { email: str(m.referee.email) } : {}),
+    },
     notes: str(m.notes),
+    ...(['app', 'sscr'].includes(m.outputStyle) ? { outputStyle: m.outputStyle } : {}),
     sig: { home: sigOk(m.sig?.home), ref: sigOk(m.sig?.ref), away: sigOk(m.sig?.away) },
     ...(logos ? { logos } : {}),
     ...(isObj(m.compInfo)

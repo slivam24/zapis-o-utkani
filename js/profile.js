@@ -96,6 +96,7 @@ const cleanSettings = (s) => {
     out.features = Object.fromEntries(Object.entries(src.features).filter(([, v]) => typeof v === 'boolean').map(([k, v]) => [str(k, 40), v]));
   }
   if (Number.isInteger(src.retention) && src.retention >= 0 && src.retention <= 120) out.retention = src.retention;
+  if (['app', 'sscr'].includes(src.outputStyle)) out.outputStyle = src.outputStyle; // vzhled zápisu (Můj profil)
   return out;
 };
 

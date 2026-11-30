@@ -1,5 +1,6 @@
 import * as L from './logic.js';
 import { renderPages } from './render.js';
+import { renderSscrPages, SSCR_MAX_BOARDS } from './render-sscr.js';
 import { buildPdf } from './pdf.js';
 import { loadData, refreshData, reloadUserComps, dataSummary, ensureComp, isLoaded } from './data.js';
 import { buildFromFiles, readFiles, roundsFor, issueUrl } from './sources.js';
@@ -8,6 +9,7 @@ import * as store from './store.js';
 import { makeBackup, parseBackup, mergeArchive, olderThan } from './archive.js';
 import { aboutPage, privacyPage } from './pages.js';
 import { buildPgn, pgnGames } from './pgn.js';
+import { loadLok, searchLok } from './lok.js';
 import { VERSION, newerThan } from './changelog.js';
 import { encodeLink, decodeLink, hasLink } from './link.js';
 import qrcode from './vendor/qrcode.js';
@@ -94,6 +96,26 @@ const FEATURES = [
   ['addComp', 'Přidání vlastní soutěže', 'Soutěž, která v nabídce není, jde přidat ze souborů z chess-results.', false],
 ];
 const RETENTION = [6, 12, 24, 0];
+
+// Vzhled zápisu: přehledný zápis aplikace, nebo svazový originál (formulář ŠSČR s vepsanými údaji).
+// Výchozí si každý nastaví v Mém profilu (ukládá se do nastavení, záloha profilu ho přenese),
+// v kroku Výstup ho jde pro konkrétní zápis změnit.
+const STYLES = [
+  ['app', 'Přehledný', 'Zápis aplikace: barvy na šachovnicích, typy hráčů, Elo ve sloupcích, loga družstev.'],
+  ['sscr', 'Svazový originál', 'Formulář ŠSČR „Zápis o konaném šachovém utkání“ s vepsanými údaji, přesně jako papírový.'],
+];
+const isStyle = (v) => STYLES.some(([k]) => k === v);
+const defaultStyle = () => (isStyle(settings().outputStyle) ? settings().outputStyle : 'app');
+/** Vzhled tohoto zápisu; originál má jen 8 řádků, s víc šachovnicemi se použije přehledný. */
+const outputStyle = () => {
+  const s = isStyle(S.outputStyle) ? S.outputStyle : defaultStyle();
+  return s === 'sscr' && boards() > SSCR_MAX_BOARDS ? 'app' : s;
+};
+/** Stránky zápisu ve zvoleném vzhledu (náhled, celá obrazovka, PDF, PNG, e-mail, sdílení). */
+const renderDoc = (scale) =>
+  outputStyle() === 'sscr'
+    ? renderSscrPages(S, comp(), env, { scale })
+    : renderPages(S, comp(), env, { scale, logos: currentLogos() });
 
 const settings = () => store.loadSettings();
 function feature(key) {
@@ -606,6 +628,11 @@ function rosterCard(side, label) {
       feature('manualPlayer') || !t?.players?.length
         ? `<details>
       <summary>Přidat hráče, který není v soupisce</summary>
+      <div class="lok-search">
+        <label class="field"><span>Najít v LOK (příjmení, jméno nebo číslo LOK)</span>
+          <input type="search" data-lok="${side}" autocomplete="off" enterkeyhint="search" placeholder="např. Novák Jan nebo 12345"></label>
+        <div class="lok-res" data-lok-res="${side}" aria-live="polite"></div>
+      </div>
       <div class="grid three" data-manual="${side}">
         <label class="field"><span>Pořadí na soupisce</span><input type="text" inputmode="numeric" data-m="no"></label>
         <label class="field"><span>Příjmení, jméno</span><input type="text" data-m="name" autocomplete="off"></label>
@@ -619,6 +646,41 @@ function rosterCard(side, label) {
         : ''
     }
   </div>`;
+}
+
+// ---------- hledání hráče v LOK ----------
+const lokPick = { home: null, away: null }; // hráč vybraný z LOK, který se právě přidává
+const lokHits = { home: [], away: [] };
+let lokTimer;
+function showLokResults(side, query) {
+  const box = $(`[data-lok-res="${side}"]`);
+  if (!box) return;
+  const q = query.trim();
+  if (!/^\d+$/.test(q) && q.replace(/\s/g, '').length < 2) {
+    box.innerHTML = '';
+    return;
+  }
+  box.innerHTML = '<p class="muted small-text">Hledám v listině LOK…</p>';
+  loadLok()
+    .then((list) => {
+      if ($(`[data-lok="${side}"]`)?.value.trim() !== q) return; // mezitím se psalo dál
+      const hits = searchLok(list, q, 8);
+      lokHits[side] = hits;
+      const elo = (p) => [p.fide ? `FIDE ${p.fide}` : '', p.nat ? `nár. ${p.nat}` : ''].filter(Boolean).join(', ');
+      box.innerHTML = hits.length
+        ? `<ul class="lok-list">${hits
+            .map(
+              (p) => `<li><button type="button" data-act="lokPick" data-side="${side}" data-id="${p.id}">
+                <b>${esc(p.name)}</b>
+                <span class="muted small-text">LOK ${p.id}${p.year ? ` · ročník ${p.year}` : ''}${p.club ? ` · ${esc(p.club)}` : ''}${elo(p) ? ` · ${elo(p)}` : ''}</span>
+              </button></li>`,
+            )
+            .join('')}</ul>`
+        : '<p class="muted small-text">V LOK nikoho takového nenacházím. Hráče můžeš zapsat ručně níže.</p>';
+    })
+    .catch(() => {
+      box.innerHTML = '<p class="muted small-text">Listinu LOK se nepodařilo stáhnout (jsi online?). Hráče zapiš ručně níže.</p>';
+    });
 }
 
 function viewSestavy() {
@@ -736,6 +798,7 @@ function viewZaver() {
       <div class="grid two">
         <label class="field"><span>Funkce</span><select data-chg="refRole">${role('delegated', 'Delegovaný rozhodčí')}${role('substitute', 'Náhradní rozhodčí')}${role('captain', 'Kapitán domácího družstva')}${role('player', 'Hráč ze soupisky')}</select></label>
         <label class="field"><span>Jméno a příjmení rozhodčího</span><input type="text" list="dl-ref" data-bind="referee.name" value="${esc(S.referee.name)}" autocomplete="off"></label>
+        <label class="field"><span>E-mail rozhodčího <small class="muted">(chce ho svazový formulář)</small></span><input type="email" data-bind="referee.email" value="${esc(S.referee.email ?? '')}" autocomplete="email" inputmode="email"></label>
       </div>
       ${refPicker()}
       <datalist id="dl-ref">${refList}${namesList('home')}${namesList('away')}</datalist>
@@ -804,6 +867,30 @@ function logoImages() {
 
 /** Loga, která jdou do zápisu: zapnutá a s obrázkem. */
 const currentLogos = () => (feature('logos') ? L.activeLogos(S, logoImages()) : {});
+
+function styleCard() {
+  const cur = outputStyle();
+  const tooMany = boards() > SSCR_MAX_BOARDS;
+  const opt = ([key, label, desc]) => {
+    const off = key === 'sscr' && tooMany;
+    return `<label class="style-opt ${cur === key ? 'on' : ''} ${off ? 'off' : ''}">
+      <input type="radio" name="outStyle" data-chg="outStyle" value="${key}" ${cur === key ? 'checked' : ''} ${off ? 'disabled' : ''}>
+      <span><span class="style-head"><b>${esc(label)}</b>${key === defaultStyle() ? '<span class="badge k">výchozí</span>' : ''}</span>
+      <span class="muted small-text">${esc(desc)}</span></span>
+    </label>`;
+  };
+  const note = tooMany
+    ? `Svazový originál má řádky jen pro ${SSCR_MAX_BOARDS} šachovnic, tenhle zápis jich má ${boards()}.`
+    : cur === 'sscr'
+      ? 'Logo ŠSČR je ve formuláři předtištěné, loga kraje a družstev se do originálu nekreslí.'
+      : '';
+  return `<div class="card">
+    <h2>Vzhled zápisu</h2>
+    <div class="style-opts" role="radiogroup" aria-label="Vzhled zápisu">${STYLES.map(opt).join('')}</div>
+    ${note ? `<p class="muted small-text" style="margin:.4rem 0 0">${esc(note)}</p>` : ''}
+    <p class="muted small-text" style="margin:.3rem 0 0">Výchozí vzhled pro nové zápisy nastavíš v <button class="link-btn" type="button" data-act="go" data-tab="profil">Mém profilu</button>.</p>
+  </div>`;
+}
 
 function logosCard() {
   const flags = L.logoFlags(S);
@@ -883,6 +970,8 @@ function mailCard() {
 function viewVystup() {
   const issues = L.validate(S, comp(), { forFinal: true });
   if (!canvasReadable()) issues.unshift({ level: 'error', text: CANVAS_BLOCKED });
+  if (outputStyle() === 'sscr' && S.referee.name?.trim() && !S.referee.email?.trim())
+    issues.push({ level: 'warn', text: 'Svazový formulář chce i e-mail rozhodčího.', tab: 'zaver' });
   const tabName = Object.fromEntries(TABS);
   const item = (i) =>
     `<li class="${i.level}"><span>${esc(i.text)}</span>${
@@ -897,6 +986,7 @@ function viewVystup() {
     : '<ul class="issues"><li class="okmsg">Zápis je v pořádku a podle soutěžního řádu úplný.</li></ul>';
   return `<div class="vystup">
     <div class="vystup-side">
+    ${styleCard()}
     <div class="card">
       <h2>Kontrola zápisu</h2>
       ${list}
@@ -907,7 +997,7 @@ function viewVystup() {
         ${feature('share') ? '<button class="btn secondary" type="button" data-act="share" id="btnShare">Sdílet</button>' : ''}
       </div>
     </div>
-    ${feature('logos') ? logosCard() : ''}
+    ${feature('logos') && outputStyle() === 'app' ? logosCard() : ''}
     ${feature('mail') ? mailCard() : ''}
     <div class="card vystup-done">
       <h2>Dokončení</h2>
@@ -1093,7 +1183,7 @@ function viewProfil() {
   return `${backBar()}
   <div class="card">
     <h2>Můj profil</h2>
-    <p class="muted small-text">Kraje, oblíbené soutěže, moje družstva, loga a můj podpis. Profil je jen v tomto zařízení.
+    <p class="muted small-text">Kraje, oblíbené soutěže, moje družstva, loga, vzhled zápisu a můj podpis. Profil je jen v tomto zařízení.
     Na jiné zařízení ho přeneseš souborem (dole Záloha profilu).</p>
   </div>
   <div class="cols">
@@ -1158,6 +1248,14 @@ function viewProfil() {
           ${kraj ? '<button class="btn small ghost" type="button" data-act="logoRemove" data-slot="kraj" aria-label="Smazat logo">✕</button>' : ''}</span></div>
     </div>
     ${otherLogos ? `<p class="small-text" style="margin:.8rem 0 .3rem"><b>Loga ostatních družstev</b> <span class="muted">(nahraná v zápisu)</span></p><div class="prof-list">${otherLogos}</div>` : ''}
+  </div>
+  <div class="card">
+    <h3>Vzhled zápisu</h3>
+    <p class="muted small-text">Můj oblíbený vzhled pro nové zápisy: náhled, PDF, obrázek i zápis poslaný e-mailem.
+    V kroku Výstup ho jde u každého zápisu změnit.</p>
+    <div class="set-radios">
+      ${STYLES.map(([k, label, desc]) => `<label class="set-radio"><input type="radio" name="defStyle" data-chg="defStyle" value="${k}" ${defaultStyle() === k ? 'checked' : ''}><span><b>${esc(label)}</b> <span class="muted small-text">${esc(desc)}</span></span></label>`).join('')}
+    </div>
   </div>
   <div class="card">
     <h3>Záloha profilu</h3>
@@ -1557,7 +1655,7 @@ async function renderOverlay() {
     <div class="ov-body ${mode} ${overlayZoom ? 'page' : ''}">${mode === 'prubeh' ? prubehHtml() : '<p class="muted">Vykresluji…</p>'}</div>`;
   if (mode === 'prubeh') fitPrubeh();
   if (mode === 'zapis') {
-    const pages = await renderPages(S, comp(), env, { scale: 2, logos: currentLogos() });
+    const pages = await renderDoc(2);
     const body = $('.ov-body', overlay);
     if (overlayMode === 'zapis' && body) body.replaceChildren(...pages);
   }
@@ -1645,7 +1743,7 @@ const toBlob = (canvas, type, q) => new Promise((res) => canvas.toBlob(res, type
 let previewToken = 0;
 async function renderPreview() {
   const token = ++previewToken;
-  const pages = await renderPages(S, comp(), env, { scale: 1.6, logos: currentLogos() });
+  const pages = await renderDoc(1.6);
   const box = $('#preview');
   if (token !== previewToken || tab !== 'vystup' || !box) return;
   box.replaceChildren(...pages);
@@ -1712,7 +1810,7 @@ async function pageImage(c) {
 }
 
 async function makePdfBlob() {
-  const pages = await renderPages(S, comp(), env, { scale: 2, logos: currentLogos() });
+  const pages = await renderDoc(2);
   const list = [];
   for (const c of pages) list.push(await pageImage(c));
   const bytes = buildPdf(list, { title: `Zapis o utkani ${S.date}` });
@@ -1752,7 +1850,7 @@ function exportPgn() {
 async function exportPng() {
   if (!ensureCanvas()) return;
   toast('Vytvářím obrázek…');
-  const pages = await renderPages(S, comp(), env, { scale: 2, logos: currentLogos() });
+  const pages = await renderDoc(2);
   for (let i = 0; i < pages.length; i++) {
     const blob = await toBlob(pages[i], 'image/png');
     download(blob, `${L.fileBase(S, comp())}${pages.length > 1 ? `_strana${i + 1}` : ''}.png`);
@@ -1878,6 +1976,7 @@ view.addEventListener('click', (e) => {
           rtg: p.rtg ?? null,
           fide: p.fide ?? null,
           nat: p.nat ?? null,
+          ...(p.id ? { id: p.id } : {}),
         });
       }
       save();
@@ -1905,9 +2004,35 @@ view.addEventListener('click', (e) => {
       const num = (v) => (Number.isFinite(parseInt(v, 10)) ? parseInt(v, 10) : null);
       const player = { no, name, types: get('type') ? [get('type')] : [], rtg: null, fide: null, nat: null, manual: true };
       for (const r of L.ratingColumns([...(teamOf(side)?.players ?? []), ...S[side].lineup])) player[r.key] = num(get(r.key));
+      // hráč vybraný z LOK: číslo LOK a Elo, které ve formuláři nemá kolonku
+      const pick = lokPick[side];
+      if (pick && pick.name === name) {
+        player.id = pick.id;
+        player.fide ??= pick.fide;
+        player.nat ??= pick.nat;
+      }
+      lokPick[side] = null;
       S[side].lineup.push(player);
       save();
       return renderView();
+    }
+    case 'lokPick': {
+      const p = lokHits[side]?.find((x) => x.id === Number(el.dataset.id));
+      const box = $(`[data-manual="${side}"]`);
+      if (!p || !box) return;
+      lokPick[side] = p;
+      const put = (k, v) => {
+        const inp = $(`[data-m="${k}"]`, box);
+        if (inp) inp.value = v ?? '';
+      };
+      put('name', p.name);
+      put('fide', p.fide);
+      put('nat', p.nat);
+      put('rtg', p.fide || p.nat);
+      const res = $(`[data-lok-res="${side}"]`);
+      if (res) res.innerHTML = `<p class="lok-chosen">Vybráno: <b>${esc(p.name)}</b> (LOK ${p.id}). Doplň pořadí na soupisce a typ hráče a přidej ho do sestavy.</p>`;
+      $(`[data-m="no"]`, box)?.focus();
+      return;
     }
     case 'openBoard': {
       const b = Number(el.dataset.b);
@@ -2271,6 +2396,11 @@ view.addEventListener('input', (e) => {
     if (el.dataset.add === 'url') syncUrlUi();
     return;
   }
+  if (el.dataset.lok) {
+    clearTimeout(lokTimer);
+    lokTimer = setTimeout(() => showLokResults(el.dataset.lok, el.value), 120);
+    return;
+  }
   if (el.dataset.prof === 'name') {
     const p = profile();
     setProfile({ ...p, me: { ...p.me, name: el.value } });
@@ -2357,6 +2487,15 @@ view.addEventListener('change', (e) => {
       const p = profile();
       setProfile({ ...p, logoDefaults: { ...p.logoDefaults, teams: el.value } });
       return;
+    }
+    case 'outStyle':
+      S.outputStyle = el.value;
+      save();
+      return renderView();
+    case 'defStyle': {
+      setSetting('outputStyle', el.value);
+      const label = STYLES.find(([k]) => k === el.value)?.[1];
+      return toast(`Výchozí vzhled zápisu: ${label}.`);
     }
     case 'logo':
       S.logos = { ...L.logoFlags(S), [el.dataset.slot]: el.checked };

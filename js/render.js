@@ -18,12 +18,12 @@ const SHADE = '#f3f4f6';
 const MX = 36; // okraj
 const CW = PAGE_W - 2 * MX; // šířka obsahu
 
-function font(ctx, size, weight = 'normal') {
+export function font(ctx, size, weight = 'normal') {
   ctx.font = `${weight} ${size}px ${FONT}`;
 }
 
 /** Zmenší písmo tak, aby se text vešel do šířky `w`. */
-function fitText(ctx, text, x, y, w, { size = 11, min = 7, weight = 'normal', align = 'left', color = INK } = {}) {
+export function fitText(ctx, text, x, y, w, { size = 11, min = 7, weight = 'normal', align = 'left', color = INK } = {}) {
   let s = size;
   font(ctx, s, weight);
   while (s > min && ctx.measureText(text).width > w) {
@@ -75,7 +75,7 @@ function vline(ctx, x, y1, y2, color = LINE, lw = 0.6) {
   ctx.stroke();
 }
 
-function wrapLines(ctx, text, width) {
+export function wrapLines(ctx, text, width) {
   const out = [];
   for (const para of String(text ?? '').split(/\r?\n/)) {
     if (!para.trim()) {
@@ -167,7 +167,7 @@ function footer(ctx, pageNo, pageCount, state) {
  * Nakreslí obrázek (logo) do rámečku se zachováním poměru stran. align: 'left' | 'right' | 'center'.
  * Vrací šířku, kterou obrázek zabral, nebo 0, když se nepodařilo ho načíst.
  */
-async function drawImageFit(ctx, env, src, x, y, w, h, align = 'left') {
+export async function drawImageFit(ctx, env, src, x, y, w, h, align = 'left') {
   if (!src) return 0;
   try {
     const img = await env.loadImage(src);
@@ -182,7 +182,7 @@ async function drawImageFit(ctx, env, src, x, y, w, h, align = 'left') {
   }
 }
 
-function newPage(env, scale) {
+export function newPage(env, scale) {
   const canvas = env.createCanvas(Math.round(PAGE_W * scale), Math.round(PAGE_H * scale));
   const ctx = canvas.getContext('2d');
   ctx.scale(scale, scale);

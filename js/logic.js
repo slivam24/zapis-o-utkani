@@ -176,7 +176,7 @@ export function newMatch({ today } = {}) {
     home: { team: '', lineup: [], captain: '' },
     away: { team: '', lineup: [], captain: '' },
     results: {},
-    referee: { name: '', role: 'delegated' },
+    referee: { name: '', role: 'delegated', email: '' },
     notes: '',
     sig: { home: '', ref: '', away: '' },
     logos: { ...DEFAULT_LOGOS },
