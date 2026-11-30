@@ -44,11 +44,32 @@ export function readLok(buffer, { min = MIN_PLAYERS } = {}) {
   return { byId, byFide, size: byId.size };
 }
 
-/** Stáhne a přečte LOK. */
-export async function fetchLok(url = LOK_URL) {
-  const res = await fetch(url, { headers: { 'User-Agent': 'zapis-o-utkani (aktualizace soupisek)' } });
-  if (!res.ok) throw new Error(`LOK: HTTP ${res.status}`);
-  return readLok(await res.arrayBuffer());
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Stáhne a přečte LOK. Server elo.miramal.com občas krátce nejde (30. 11. 2026 „fetch failed“),
+ * proto několik pokusů s rostoucí prodlevou a časovým limitem na každý pokus.
+ */
+export async function fetchLok(url = LOK_URL, { tries = 4, waits = [15000, 45000, 90000], timeoutMs = 60000, get = fetch } = {}) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const res = await get(url, { headers: { 'User-Agent': 'zapis-o-utkani (aktualizace soupisek)' }, signal: ctrl.signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return readLok(await res.arrayBuffer());
+    } catch (e) {
+      last = e;
+      if (i < tries - 1) {
+        console.error(`  ! LOK, pokus ${i + 1}/${tries}: ${e.message}`);
+        await sleep(waits[i] ?? waits.at(-1) ?? 0);
+      }
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw new Error(`${last?.message ?? 'nejde stáhnout'} (${tries} pokusy)`);
 }
 
 /** Jméno bez diakritiky, interpunkce a rozdílů ve velikosti písmen („Kriz, Denis“ = „Kříž Denis“). */
@@ -88,6 +109,36 @@ export function applyLok(teams, lok) {
     }
   }
   return stats;
+}
+
+/**
+ * Když LOK nejde stáhnout: hráčům zůstanou ratingy (a jméno podle LOK) z minulé aktualizace,
+ * aby se aktuální Elo nevrátilo na Elo z přihlášek ze soupisky. Hráč se páruje podle ID z chess.cz,
+ * FIDE ID, jinak podle pořadí a jména. Mění objekty na místě, vrací počet hráčů s převzatými údaji.
+ */
+export function keepRatings(teams, oldTeams = []) {
+  let kept = 0;
+  for (const team of teams ?? []) {
+    const old = oldTeams.find((t) => t.cz && t.cz === team.cz) ?? oldTeams.find((t) => t.name === team.name);
+    if (!old) continue;
+    for (const p of team.players ?? []) {
+      const o =
+        (p.id && old.players.find((x) => x.id === p.id)) ||
+        (p.fideId && old.players.find((x) => x.fideId === p.fideId)) ||
+        old.players.find((x) => x.no === p.no && plain(x.name) === plain(p.name));
+      if (!o) continue;
+      const before = [p.rtg, p.nat, p.fide, p.name].join('|');
+      p.rtg = o.rtg ?? null;
+      p.nat = o.nat ?? null;
+      p.fide = o.fide ?? null;
+      if (p.name !== o.name && plain(p.name) === plain(o.name)) {
+        if (team.captain === p.name) team.captain = o.name;
+        p.name = o.name;
+      }
+      if ([p.rtg, p.nat, p.fide, p.name].join('|') !== before) kept++;
+    }
+  }
+  return kept;
 }
 
 /**

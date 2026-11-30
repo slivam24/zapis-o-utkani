@@ -170,7 +170,7 @@ a Elo FIDE na aktuální (`scripts/lok.mjs`). Hráči se párují přesně, ne p
 u soupisek z chess.cz podle ID hráče (číslo v odkazu `chess.cz/hrac/<ID>/` je ID v LOK), u soupisek
 z chess-results podle FIDE ID. Když hráč v LOK není nebo tam rating nemá, zůstane Elo ze soupisky.
 Jméno se z LOK vezme, jen když se od soupisky liší diakritikou nebo tvarem („Kriz, Denis“ → „Kříž Denis“).
-Když listina nejde stáhnout, soupisky se uloží s ratingy ze soupisek. Soubor `.xls` (starý formát Excelu)
+Stažení se při výpadku několikrát opakuje; když listina nejde stáhnout ani tak, zůstanou hráčům ratingy z minulé aktualizace (`keepRatings`), ne Elo z přihlášek ze soupisky, a `data/lok.json` se nemění. Soubor `.xls` (starý formát Excelu)
 čte vlastní čtečka `scripts/xls.mjs`, bez knihoven. Ručně jde listina zadat ze souboru:
 `node scripts/fetch_data.mjs --lok lok_sm_cz.xls`.
 

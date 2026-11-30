@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { xlsToGrid } from '../scripts/xls.mjs';
-import { readLok, applyLok, lokIndex } from '../scripts/lok.mjs';
+import { readLok, applyLok, lokIndex, fetchLok, keepRatings } from '../scripts/lok.mjs';
 import { unpackLok, searchLok, plain } from '../js/lok.js';
 import { toDoc, parseAllRosters } from '../scripts/chesscz.mjs';
 
@@ -119,4 +119,52 @@ test('LOK pro aplikaci: hledání podle jména bez diakritiky a podle čísla LO
   assert.deepEqual(searchLok(list, '123').map((p) => p.id), [123, 1234]);
   assert.deepEqual(searchLok(list, 'n'), []);
   assert.equal(searchLok(list, 'jan', 2).length, 2);
+});
+
+test('LOK: stažení zkusí znovu, když server krátce nejde', async () => {
+  let calls = 0;
+  const buf = xls();
+  const get = async () => {
+    calls++;
+    if (calls < 3) throw new Error('fetch failed');
+    return { ok: true, arrayBuffer: async () => buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength) };
+  };
+  const orig = console.error;
+  console.error = () => {};
+  try {
+    await assert.rejects(fetchLok('x', { tries: 2, waits: [0], get }), /fetch failed \(2 pokusy\)/);
+    calls = 0;
+    // pojistka proti useknuté listině je i tady, 65 hráčů je málo
+    await assert.rejects(fetchLok('x', { tries: 3, waits: [0], get }), /jen 65 hráčů/);
+    assert.equal(calls, 3);
+  } finally {
+    console.error = orig;
+  }
+});
+
+test('LOK nejde stáhnout: Elo zůstane z minulé aktualizace, ne ze soupisky', () => {
+  const old = [
+    { name: 'ŠK Ústí', cz: 7, captain: 'Kříž Denis', players: [
+      { no: 1, id: 5001, name: 'Kříž Denis', rtg: null, nat: 1990, fide: 2011 },
+      { no: 2, name: 'Novák Jan', rtg: null, nat: 1700, fide: null },
+      { no: 3, fideId: 999, name: 'Doe John', rtg: null, nat: null, fide: 2200 },
+    ] },
+  ];
+  const fresh = [
+    { name: 'ŠK Ústí', cz: 7, captain: 'Kriz Denis', players: [
+      { no: 1, id: 5001, name: 'Kriz Denis', rtg: null, nat: 1950, fide: 2000 },
+      { no: 2, name: 'Novák Jan', rtg: 1650, nat: null, fide: null },
+      { no: 3, fideId: 999, name: 'Doe John', rtg: 2150, nat: null, fide: null },
+      { no: 4, name: 'Nový Hráč', rtg: 1500, nat: null, fide: null },
+    ] },
+  ];
+  assert.equal(keepRatings(fresh, old), 3);
+  const [p1, p2, p3, p4] = fresh[0].players;
+  assert.deepEqual([p1.name, p1.nat, p1.fide], ['Kříž Denis', 1990, 2011]);
+  assert.equal(fresh[0].captain, 'Kříž Denis');
+  assert.deepEqual([p2.rtg, p2.nat], [null, 1700]);
+  assert.deepEqual([p3.rtg, p3.fide], [null, 2200]);
+  // nový hráč na soupisce si nechá Elo ze soupisky
+  assert.equal(p4.rtg, 1500);
+  assert.equal(keepRatings(fresh, undefined), 0);
 });
