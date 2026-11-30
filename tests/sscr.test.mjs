@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { sscrData, compFields, shortSeason, refereeLine, SSCR_BACKGROUND, SSCR_MAX_BOARDS } from '../js/render-sscr.js';
+import { sscrData, compFields, shortSeason, refereeLine, playerInfo, SSCR_BACKGROUND, SSCR_MAX_BOARDS } from '../js/render-sscr.js';
 import { newMatch, setBoardResult } from '../js/logic.js';
 
 const pl = (no, name, extra = {}) => ({ no, name, types: [], rtg: null, fide: null, nat: null, ...extra });
@@ -17,15 +17,19 @@ test('svazový originál: soutěž a skupina zvlášť, jak se píšou na papír
   assert.deepEqual(compFields({ name: 'Krajský přebor II. třídy', group: 'A' }), { comp: 'KP II', group: 'A' });
 });
 
-test('svazový originál: sezóna krátce a rozhodčí jen se jménem a kontaktem', () => {
+test('svazový originál: sezóna krátce, rozhodčí se jménem, e-mailem a funkcí, hráč s Elem bez LOK', () => {
   assert.equal(shortSeason('2026/2027'), '2026/27');
   assert.equal(shortSeason('2026'), '2026');
   assert.equal(refereeLine({ name: 'Jan Řeháček', email: 'r@example.cz', role: 'delegated' }), 'Jan Řeháček, r@example.cz');
-  assert.equal(refereeLine({ name: 'Jan Kapitán', role: 'captain' }), 'Jan Kapitán');
+  assert.equal(refereeLine({ name: 'Jan Kapitán', role: 'captain' }), 'Jan Kapitán (kapitán domácího družstva)');
+  // Elo FIDE, jinak národní; číslo LOK ani typ hráče se nepíšou
+  assert.equal(playerInfo(pl(1, 'Novák Jan', { fide: 2100, nat: 2150, id: 12345, types: ['H'] })), '(2100)');
+  assert.equal(playerInfo(pl(1, 'Novák Jan', { nat: 1950 })), '(1950)');
+  assert.equal(playerInfo(pl(1, 'Novák Jan', { id: 7 })), '');
   assert.equal(refereeLine({ name: '', email: 'r@example.cz' }), '');
 });
 
-test('svazový originál: u hráče jen pořadí na soupisce a jméno, body a součet', () => {
+test('svazový originál: u hráče pořadí na soupisce, jméno a Elo, body, součet a podepisující', () => {
   const s = newMatch({ today: '2026-11-29' });
   s.round = '4';
   s.venue = 'Restaurace Na Rudce';
@@ -36,11 +40,12 @@ test('svazový originál: u hráče jen pořadí na soupisce a jméno, body a so
   const d = sscrData(s, { short: 'KP II B', name: 'Krajský přebor II. třídy', group: 'B', season: '2026/2027', boards: 5 });
   assert.deepEqual(d.fields, { comp: 'KP II', group: 'B', season: '2026/27', round: '4', date: '29. 11. 2026', venue: 'Restaurace Na Rudce' });
   assert.equal(d.rows.length, 5);
-  // Elo, LOK ani typ hráče na zápis nepatří
-  assert.deepEqual(d.rows[0].home, { no: '2', name: 'Ederer Karel' });
+  assert.deepEqual(d.rows[0].home, { no: '2', name: 'Ederer Karel', info: '(2000)' });
+  assert.deepEqual(d.rows[1].home, { no: '4', name: 'A2', info: '' });
   assert.deepEqual(d.rows.map((r) => [r.hp, r.ap]), [['½', '½'], ['1', '0'], ['0', '1'], ['½', '½'], ['1K', '0K']]);
   assert.equal(d.rows[4].away, null);
   assert.deepEqual(d.total, { home: '3', away: '2' });
+  assert.deepEqual(d.signers, { home: 'Kapitán A', ref: '', away: 'Kapitán B' });
 });
 
 test('svazový originál: bez všech výsledků není součet, víc než 8 šachovnic se ořízne', () => {
