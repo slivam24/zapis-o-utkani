@@ -8,7 +8,7 @@ export const CHANGES = [
     date: '2026-11-30',
     items: [
       '<b>Svazový originál:</b> zápis jde vytvořit i přesně ve vzhledu formuláře ŠSČR „Zápis o konaném šachovém utkání“ s vepsanými údaji a podpisy. V kroku Výstup si vybereš vzhled pro náhled, PDF, obrázek i e-mail.',
-      '<b>Výchozí vzhled zápisu</b> si nastavíš v Nastavení, u jednotlivého zápisu ho jde v kroku Výstup změnit.',
+      '<b>Oblíbený vzhled zápisu</b> si nastavíš v Mém profilu, u jednotlivého zápisu ho jde v kroku Výstup změnit. Záloha profilu ho přenese na jiné zařízení.',
       '<b>Hledání hráče v LOK:</b> hráče, který na soupisce chybí, najdeš podle příjmení nebo čísla LOK. Aplikace ukáže oddíl, ročník a Elo a vyplní jméno, Elo i číslo LOK.',
       'U rozhodčího jde zapsat i <b>e-mail</b>, jak to chce svazový formulář.',
     ],
@@ -19,6 +19,11 @@ export const CHANGES = [
       '<b>Hrací místnost se doplní sama</b> podle stránky domácího družstva na chess.cz. Když vybereš jiný zápas, vymění se za místnost nového domácího družstva.',
       'Hrací místnost, kterou přepíšeš, si zařízení u družstva zapamatuje a příště ji nabídne místo té z chess.cz.',
       '<b>Partie v PGN:</b> v kroku Výstup tlačítko <b>Stáhnout partie (PGN)</b>. Barvy se střídají podle soutěžního řádu (domácí na 1. šachovnici bílými, na 2. černými…), texty jsou bez diakritiky a uvozovek. Kontumace se nehrály, v PGN nejsou.',
+      'Nový <b>Můj profil</b> v menu: víc krajů najednou, <b>oblíbené soutěže</b> úplně nahoře v nabídce, <b>moje družstva</b>, loga a můj podpis.',
+      'Hvězdičkou ☆ u soutěže ji přidáš do oblíbených, u družstva ho označíš jako svoje. Po výběru kola se zápas tvého družstva vybere sám.',
+      'Loga družstev můžou být v novém zápisu zapnutá vždy, jen u tvého družstva, nebo nikdy.',
+      '<b>Vložit můj podpis:</b> jednou se podepíšeš v profilu a v kroku Závěr a podpisy podpis vložíš jedním klepnutím, i se jménem.',
+      'Profil jde stáhnout do souboru i s logy a nastavením a nahrát na jiném zařízení. Podpis se přidá jen po zaškrtnutí.',
     ],
   },
   {
