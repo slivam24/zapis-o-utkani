@@ -17,7 +17,7 @@ import { xlsxToGrid } from '../js/xlsx.js';
 import { fetchPage, fetchExport, toDocument, sleep } from './chess_results.mjs';
 import { readData, writeData } from './data_store.mjs';
 import { fetchCompetition, detailUrl, fetchHtml, teamUrl, parseVenue, venueDue, toDoc } from './chesscz.mjs';
-import { fetchLok, readLok, applyLok, lokIndex } from './lok.mjs';
+import { fetchLok, readLok, applyLok, keepRatings, lokIndex } from './lok.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG = path.join(ROOT, 'scripts', 'competitions.json');
@@ -191,7 +191,7 @@ async function main() {
     return 1;
   }
 
-  // Aktuální Elo z LOK. Když listina nevyjde, zůstanou ratingy ze soupisek a data se uloží i tak.
+  // Aktuální Elo z LOK. Když listina nevyjde, zůstanou ratingy z minulé aktualizace a data se uloží i tak.
   try {
     const lok = lokFile ? readLok(await fs.readFile(lokFile)) : await fetchLok();
     const sum = { players: 0, matched: 0, rating: 0, name: 0 };
@@ -211,7 +211,10 @@ async function main() {
         `aktuální Elo u ${sum.rating}, jméno podle LOK u ${sum.name}`,
     );
   } catch (e) {
-    console.error(`! LOK: ${e.message}, ratingy zůstávají ze soupisek`);
+    // bez LOK zůstane Elo z minulé aktualizace, ne Elo z přihlášek ze soupisky; data/lok.json beze změny
+    let kept = 0;
+    for (const c of comps) kept += keepRatings(c.teams, previous.get(c.id)?.teams);
+    console.error(`! LOK: ${e.message}. Ratingy zůstávají z minulé aktualizace (${kept} hráčů), listina pro hledání beze změny.`);
   }
 
   const changed = await writeData(DATA_DIR, { season: cfg.season, comps });
