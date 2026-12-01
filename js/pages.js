@@ -127,7 +127,7 @@ export function helpPage() {
     <ul>
       <li>Vyplň <b>rozhodčího</b> (jde vybrat i ze soupisky), jeho <b>e-mail</b> (chce ho svazový formulář) a <b>kapitány</b>.</li>
       <li>Do <b>záznamu rozhodčího</b> napiš připomínky. Tlačítka s rychlými texty vloží nejčastější věty.</li>
-      <li>Kapitán domácích, rozhodčí a kapitán hostů se podepíšou prstem nebo perem do tří polí.</li>
+      <li>Kapitán domácích, rozhodčí a kapitán hostů se podepíšou: klepnutím na rámeček se otevře okno, do kterého se podepíše prstem nebo perem.</li>
     </ul>
 
     <h3>5. Výstup</h3>
