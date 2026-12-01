@@ -5,6 +5,18 @@
 
 export const CHANGES = [
   {
+    date: '2026-12-01',
+    items: [
+      '<b>Podpis v samostatném okně:</b> v kroku Závěr a podpisy klepneš na rámeček a podepíšeš se v okně, které se otevře. Stránka se na telefonu už nezasekává o podpisová pole a nevzniknou v nich čáry navíc.',
+      'Na telefonu je v liště kroků u každého čísla i krátký název (Zápas, Sestavy, Výsledky, Podpisy, Výstup).',
+      '<b>Sestavy:</b> po výběru celé sestavy se soupiska sbalí a sestava je hned vidět. Typy hráčů (K, ZK, H, V, C) mají vysvětlivky.',
+      '<b>Výsledky:</b> jméno hráče se na telefonu vejde celé (na dva řádky), Elo je krátce jako v sestavě a nápověda je nad šachovnicemi.',
+      '<b>Výstup:</b> náhled zápisu je na telefonu hned za kontrolou, před tlačítky pro stažení.',
+      'V nabídce soutěží je u krajských soutěží zkratka kraje, takže se „KP – Krajský přebor“ různých krajů nepletou.',
+      'Čitelnější hlavní tlačítka v tmavém režimu, větší popisky polí a větší tlačítka pro prst. Na celé obrazovce jsou nad šachovnicemi popisky sloupců (šach., poř.).',
+    ],
+  },
+  {
     date: '2026-11-30',
     items: [
       '<b>Svazový originál:</b> zápis jde vytvořit i přesně ve vzhledu formuláře ŠSČR „Zápis o konaném šachovém utkání“ s vepsanými údaji a podpisy. V kroku Výstup si vybereš vzhled pro náhled, PDF, obrázek i e-mail.',

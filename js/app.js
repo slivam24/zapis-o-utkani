@@ -51,13 +51,21 @@ let openBoard = null; // která šachovnice má otevřený výběr výsledku
 let editRow = null; // hráč v sestavě, kterému se upravuje jméno nebo Elo ('home:3')
 let addComp = { open: false, busy: false, url: '', boards: '8', short: '', msg: '', error: '', downloaded: false };
 
+// [id, název, krátký název pro lištu kroků na telefonu]
 const TABS = [
-  ['zapas', 'Zápas'],
-  ['sestavy', 'Sestavy'],
-  ['vysledky', 'Výsledky'],
-  ['zaver', 'Závěr a podpisy'],
-  ['vystup', 'Výstup'],
+  ['zapas', 'Zápas', 'Zápas'],
+  ['sestavy', 'Sestavy', 'Sestavy'],
+  ['vysledky', 'Výsledky', 'Výsledky'],
+  ['zaver', 'Závěr a podpisy', 'Podpisy'],
+  ['vystup', 'Výstup', 'Výstup'],
 ];
+
+/** Typy hráčů ze soupisky (Z = základní sestava se nezobrazuje). */
+const TYPE_NAMES = { K: 'kapitán', ZK: 'zástupce kapitána', H: 'host', V: 'volný hráč', C: 'cizinec' };
+const typeBadges = (types) =>
+  (types ?? [])
+    .map((x) => `<span class="badge ${x === 'K' || x === 'ZK' ? 'k' : ''}" title="${esc(TYPE_NAMES[x] ?? x)}">${esc(x)}</span>`)
+    .join('');
 
 const NOTE_PRESETS = [
   ['Bez připomínek', 'Utkání proběhlo bez připomínek.'],
@@ -417,7 +425,9 @@ function viewZapas() {
     const short = standardShort(x);
     // zkratka se nepřidává, když je stejná jako název, ať se nabídka nezdvojuje
     const label = short && !full.startsWith(short) ? `${short} – ${full}` : full;
-    return `${label}${(x.teams?.length ?? x.teamCount) ? '' : ' (bez soupisek)'}`;
+    // krajská soutěž se zkratkou kraje: zavřená nabídka skupinu neukáže a „KP – Krajský přebor“ má každý kraj
+    const region = REGIONS.find((r) => r.code === x.region && r.code !== 'CR');
+    return `${label}${region ? ` · ${region.abbr}` : ''}${(x.teams?.length ?? x.teamCount) ? '' : ' (bez soupisek)'}`;
   };
   const opt = (x) => `<option value="${esc(x.id)}" ${x.id === S.compId ? 'selected' : ''}>${esc(compLabel(x))}</option>`;
   // nabídka po skupinách: celostátní, mládež, kraje (můj kraj první), vlastní, ukončené
@@ -563,8 +573,17 @@ function sideCounters(side) {
   const rCls = r > L.maxRestricted(b) ? 'err' : 'ok';
   return `<div class="counter">
     <span class="chip ${nCls}">Hráčů: ${n} z ${b}</span>
-    <span class="chip ${rCls}" title="Hosté, volní hráči a cizinci">H+V+C: ${r} (nejvýše ${L.maxRestricted(b)})</span>
+    <span class="chip ${rCls}">Hosté, volní, cizinci: ${r} z nejvýše ${L.maxRestricted(b)}</span>
   </div>`;
+}
+
+/** Vysvětlivky jen k typům, které v soupisce nebo sestavě opravdu jsou. */
+function typeLegend(players) {
+  const used = new Set(players.flatMap((p) => p.types ?? []));
+  const items = Object.keys(TYPE_NAMES).filter((x) => used.has(x));
+  return items.length
+    ? `<p class="type-legend small-text muted">${items.map((x) => `${typeBadges([x])} ${TYPE_NAMES[x]}`).join(' · ')}</p>`
+    : '';
 }
 
 function rosterCard(side, label) {
@@ -580,14 +599,18 @@ function rosterCard(side, label) {
       .map((p) => {
         const on = lineup.some((x) => x.no === p.no);
         const off = !on && full;
-        const badges = (p.types ?? []).map((x) => `<span class="badge ${x === 'K' || x === 'ZK' ? 'k' : ''}">${esc(x)}</span>`).join('');
         return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}">
           <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-label="${esc(p.name)}">
-          <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${badges}</div>
+          <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${typeBadges(p.types)}</div>
           <div class="r">${esc(L.ratingSummary(p) || '–')}</div>
         </div>`;
       })
       .join('')}</div>`;
+  // plná sestava: soupiska se sbalí, ať je sestava hned vidět (hráč se mění křížkem v sestavě)
+  if (full && t?.players?.length) {
+    const rest = t.players.length - lineup.filter((x) => t.players.some((p) => p.no === x.no)).length;
+    roster = `<details class="roster-more"><summary>Celá soupiska (${rest} dalších hráčů)</summary>${roster}</details>`;
+  }
 
   // kolonky s ratingem podle toho, co je na soupisce: při jediném Elu jen jedna
   const ratings = L.ratingColumns([...(t?.players ?? []), ...lineup]);
@@ -609,7 +632,7 @@ function rosterCard(side, label) {
         : '';
       return `<li class="lu-row ${editing ? 'editing' : ''}">
         <span class="b">${i + 1}.</span>
-        <span class="nm">${esc(p.name)}${(p.types ?? []).map((x) => `<span class="badge ${x === 'K' || x === 'ZK' ? 'k' : ''}">${esc(x)}</span>`).join('')}</span>
+        <span class="nm">${esc(p.name)}${typeBadges(p.types)}</span>
         <span class="r">${esc(ratings.map((r) => p[r.key] ?? '–').join(' / ') || '')}</span>
         ${feature('editPlayers') ? `<button class="icon-btn" type="button" data-act="editRow" data-key="${key}" aria-label="Upravit jméno a Elo" title="Upravit">✎</button>` : '<span></span>'}
         <button class="icon-btn" type="button" data-act="rm" data-side="${side}" data-no="${p.no}" aria-label="Odebrat ze sestavy" title="Odebrat">✕</button>
@@ -621,9 +644,11 @@ function rosterCard(side, label) {
   return `<div class="card">
     <h2>${label}: ${esc(S[side].team || '—')}</h2>
     ${sideCounters(side)}
-    ${roster}
+    ${typeLegend([...(t?.players ?? []), ...lineup])}
+    ${full ? '' : roster}
     <h3 style="margin-top:1rem">Sestava (šachovnice podle pořadí na soupisce)</h3>
     ${lineup.length ? `<ol class="lineup">${rows}</ol>` : '<p class="muted">Zatím nikdo nevybrán.</p>'}
+    ${full ? roster : ''}
     ${
       feature('manualPlayer') || !t?.players?.length
         ? `<details>
@@ -700,6 +725,9 @@ function viewVysledky() {
   const finished = t.missing.length === 0;
   const score = `${L.fmtPoints(t.home)} : ${L.fmtPoints(t.away)}`;
   const lead = t.home > t.away ? 'home' : t.away > t.home ? 'away' : 'draw';
+  // Elo krátce jako v sestavě ('2216 / 2241'), druhy ratingu jsou v legendě pod šachovnicemi
+  const ratings = L.ratingColumns([...home, ...away]);
+  const elo = (p) => ratings.map((r) => p[r.key] || '–').join(' / ');
 
   const rows = [];
   for (let i = 1; i <= b; i++) {
@@ -712,7 +740,7 @@ function viewVysledky() {
     const player = (p, white) =>
       `<span class="nm"><span class="dot ${white ? 'w' : 'b'}"></span><span class="t${p ? '' : ' muted'}">${
         p ? esc(p.name) : 'neobsazeno'
-      }</span></span><span class="elo">${p ? esc(L.ratingSummary(p) || '–') : '&nbsp;'}</span>`;
+      }</span></span><span class="elo">${p ? esc(elo(p)) : '&nbsp;'}</span>`;
     const res = code
       ? `<span class="rchip ${L.RESULTS[code].forfeit ? 'k' : ''} ${code === 'W' || code === 'WK' ? 'h' : code === 'L' || code === 'LK' ? 'a' : 'd'}">${L.RESULTS[code].label}</span>`
       : '<span class="rchip none">–</span>';
@@ -753,9 +781,10 @@ function viewVysledky() {
           : `Průběžný stav, rozhodnuto ${done} z ${b} šachovnic${t.missing.length <= 4 ? `, zbývá ${t.missing.join(', ')}` : ''}.`
       }</div>
     </div>
+    <p class="small-text muted board-hint">Klepnutím na šachovnici zadáš výsledek.</p>
     <ol class="boards">${rows.join('')}</ol>
-    <p class="small-text muted">Klepnutím na šachovnici zadáš výsledek. <span class="dot w"></span> bílé,
-    <span class="dot b"></span> černé: domácí hrají bílými na lichých šachovnicích. K je kontumace a počítá se jako plný bod.</p>
+    <p class="small-text muted"><span class="dot w"></span> bílé, <span class="dot b"></span> černé: domácí hrají bílými
+    na lichých šachovnicích. K je kontumace a počítá se jako plný bod. Čísla u hráčů: ${ratings.map((r) => esc(r.label)).join(' / ')}.</p>
     <div class="actions">
       <button class="btn secondary" data-act="go" data-tab="sestavy" type="button">← Zpět</button>
       ${feature('fullscreen') ? '<button class="btn secondary" data-act="fullscreen" data-mode="prubeh" type="button">⛶ Celá obrazovka</button>' : ''}
@@ -786,11 +815,18 @@ function viewZaver() {
   const refList = store.recentReferees().map((n) => `<option value="${esc(n)}">`).join('');
   const role = (v, l) => `<option value="${v}" ${S.referee.role === v ? 'selected' : ''}>${l}</option>`;
   const mySig = !!profile().me.sig;
-  const sigBox = (key, title, name) => `<div class="sig"><div class="cap">${title}${name ? `: ${esc(name)}` : ''}</div>
-      <canvas data-sig="${key}" aria-label="Podpis: ${esc(title)}"></canvas>
+  // V kroku je jen náhled podpisu, kreslí se v samostatném okně: plátna v kroku by na telefonu
+  // zabírala celou šířku a stránka by se přes ně nedala posouvat (tah prstem by kreslil).
+  const sigBox = (key, title, name) => {
+    const sig = S.sig?.[key];
+    return `<div class="sig"><div class="cap">${title}${name ? `: ${esc(name)}` : ''}</div>
+      <button type="button" class="sig-view ${sig ? 'has' : ''}" data-act="signOpen" data-key="${key}" data-title="${esc(title)}" data-name="${esc(name ?? '')}">${
+        sig ? `<img src="${esc(sig)}" alt="Podpis: ${esc(title)}">` : `<span>✍ ${uiMode() === 'desktop' ? 'Klikni' : 'Klepni'} a podepiš se</span>`
+      }</button>
       <div class="row end">${
         mySig ? `<button class="btn small secondary" type="button" data-act="insertSig" data-key="${key}">✍ Vložit můj podpis</button>` : ''
-      }<button class="btn small ghost" type="button" data-act="clearSig" data-key="${key}">Smazat podpis</button></div></div>`;
+      }${sig ? `<button class="btn small ghost" type="button" data-act="clearSig" data-key="${key}">Smazat podpis</button>` : ''}</div></div>`;
+  };
   return `<div class="cols">
     <div class="col">
     <div class="card">
@@ -972,7 +1008,7 @@ function viewVystup() {
   if (!canvasReadable()) issues.unshift({ level: 'error', text: CANVAS_BLOCKED });
   if (outputStyle() === 'sscr' && S.referee.name?.trim() && !S.referee.email?.trim())
     issues.push({ level: 'warn', text: 'Svazový formulář chce i e-mail rozhodčího.', tab: 'zaver' });
-  const tabName = Object.fromEntries(TABS);
+  const tabName = Object.fromEntries(TABS.map(([id, label]) => [id, label]));
   const item = (i) =>
     `<li class="${i.level}"><span>${esc(i.text)}</span>${
       i.tab ? `<button class="fix" type="button" data-act="go" data-tab="${i.tab}">${esc(tabName[i.tab])} →</button>` : ''
@@ -984,12 +1020,17 @@ function viewVystup() {
   const list = issues.length
     ? `${group('error', 'Nutné opravit')}${group('warn', 'Doporučujeme doplnit')}`
     : '<ul class="issues"><li class="okmsg">Zápis je v pořádku a podle soutěžního řádu úplný.</li></ul>';
+  // Na telefonu pod sebou: vzhled, kontrola, náhled, stažení, loga, e-mail, dokončení (pořadí v CSS),
+  // aby člověk zápis viděl dřív, než ho stáhne. Na širokém displeji je náhled vpravo.
   return `<div class="vystup">
     <div class="vystup-side">
-    ${styleCard()}
-    <div class="card">
+    <div class="vy-style">${styleCard()}</div>
+    <div class="card vy-check">
       <h2>Kontrola zápisu</h2>
       ${list}
+    </div>
+    <div class="card vy-get">
+      <h2>Stáhnout zápis</h2>
       <div class="actions" style="margin-top:0">
         <button class="btn" type="button" data-act="pdf">Stáhnout PDF</button>
         ${feature('png') ? '<button class="btn" type="button" data-act="png">Stáhnout obrázek (PNG)</button>' : ''}
@@ -997,8 +1038,8 @@ function viewVystup() {
         ${feature('share') ? '<button class="btn secondary" type="button" data-act="share" id="btnShare">Sdílet</button>' : ''}
       </div>
     </div>
-    ${feature('logos') && outputStyle() === 'app' ? logosCard() : ''}
-    ${feature('mail') ? mailCard() : ''}
+    ${feature('logos') && outputStyle() === 'app' ? `<div class="vy-logos">${logosCard()}</div>` : ''}
+    ${feature('mail') ? `<div class="vy-mail">${mailCard()}</div>` : ''}
     <div class="card vystup-done">
       <h2>Dokončení</h2>
       <p class="muted small-text">Uloží zápis do archivu v tomto zařízení (potřebné uchovat nejméně 6 měsíců, čl. 2.4.6) a otevře nový zápis.</p>
@@ -1298,7 +1339,7 @@ let lastStep = 'zapas';
 // ---------- vykreslení ----------
 function renderSteps() {
   const items = TABS.map(
-    ([id, label], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n">${i + 1}</span>${label}</button>`,
+    ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span></button>`,
   ).join('');
   stepsEl.innerHTML = items;
   $$('#appMenu [data-menu]').forEach((b) => b.classList.toggle('cur', b.dataset.menu === tab));
@@ -1497,7 +1538,36 @@ function qrCanvas(text, cssSize) {
 }
 
 function closeModal() {
-  $('.modal')?.remove();
+  const m = $('.modal');
+  if (!m) return;
+  m.remove();
+  if (m.classList.contains('sign-modal')) renderView(); // náhled podpisu v kroku
+}
+
+/** Podpis v samostatném okně; každý tah se ukládá hned (stejně jako dřív v kroku). */
+function openSignPad(key, title, name) {
+  closeModal();
+  const m = document.createElement('div');
+  m.className = 'modal sign-modal';
+  m.innerHTML = `<div class="modal-box" role="dialog" aria-modal="true" aria-label="Podpis: ${esc(title)}">
+      <h2>${esc(title)}${name ? `: ${esc(name)}` : ''}</h2>
+      <p class="muted small-text">Podepiš se ${uiMode() === 'desktop' ? 'myší nebo perem tabletu' : 'prstem nebo perem'} do rámečku.</p>
+      <canvas data-sig="${key}" aria-label="Podpis: ${esc(title)}"></canvas>
+      <div class="actions">
+        <button class="btn ghost" type="button" data-clear>Smazat</button>
+        <button class="btn" type="button" data-close>Hotovo</button>
+      </div>
+    </div>`;
+  m.addEventListener('click', (e) => {
+    if (e.target.closest('[data-close]')) closeModal();
+    if (e.target.closest('[data-clear]')) {
+      setSig(key, '');
+      const c = $('canvas', m);
+      c.getContext('2d').clearRect(0, 0, c.width, c.height);
+    }
+  });
+  document.body.append(m);
+  initPad($('canvas', m), key);
 }
 
 async function showQr() {
@@ -1621,6 +1691,7 @@ function prubehHtml() {
       <div class="tname a">${esc(S.away.team || 'Hosté')}</div>
     </div>
     <div class="pr-note">${t.missing.length ? `Hraje se, rozhodnuto ${b - t.missing.length} z ${b}` : 'Konečný stav'}</div>
+    <div class="pr-legend" aria-hidden="true"><span>šach.</span><span>poř.</span><span></span><span></span><span></span><span>poř.</span><span class="r">šach.</span></div>
     <ol class="pr-boards">${rows.join('')}</ol>
   </div>`;
 }
@@ -2059,13 +2130,11 @@ view.addEventListener('click', (e) => {
       return;
     }
     case 'clearSig': {
-      const key = el.dataset.key;
-      setSig(key, '');
-      const c = $(`canvas[data-sig="${key}"]`);
-      c.getContext('2d').clearRect(0, 0, c.width, c.height);
-      if (key === 'me') renderView();
-      return;
+      setSig(el.dataset.key, '');
+      return renderView();
     }
+    case 'signOpen':
+      return openSignPad(el.dataset.key, el.dataset.title, el.dataset.name);
     case 'insertSig': {
       // můj podpis z profilu do zápisu; jen na klepnutí, nikdy sám
       const key = el.dataset.key;
