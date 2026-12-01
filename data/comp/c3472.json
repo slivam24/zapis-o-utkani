@@ -11,7 +11,7 @@
  "teams": [
   {
    "name": "ŠK JOLY Lysá nad Labem G",
-   "cz": 218432,
+   "cz": 218498,
    "captain": "Lažánek Jan",
    "players": [
     {
@@ -53,7 +53,7 @@
      ],
      "rtg": null,
      "nat": 1489,
-     "fide": 1590
+     "fide": 1584
     },
     {
      "no": 5,
@@ -64,7 +64,7 @@
      ],
      "rtg": null,
      "nat": 1496,
-     "fide": 1631
+     "fide": 1583
     },
     {
      "no": 6,
@@ -73,7 +73,7 @@
      "types": [],
      "rtg": null,
      "nat": 1401,
-     "fide": 1583
+     "fide": 1490
     },
     {
      "no": 7,
@@ -82,7 +82,7 @@
      "types": [],
      "rtg": null,
      "nat": 1437,
-     "fide": 1527
+     "fide": 1495
     },
     {
      "no": 8,
@@ -91,7 +91,7 @@
      "types": [],
      "rtg": null,
      "nat": 1340,
-     "fide": 1476
+     "fide": 1480
     },
     {
      "no": 9,
@@ -147,7 +147,7 @@
      "types": [],
      "rtg": null,
      "nat": 1314,
-     "fide": 1485
+     "fide": 1506
     },
     {
      "no": 15,
@@ -183,7 +183,7 @@
      "types": [],
      "rtg": null,
      "nat": 1229,
-     "fide": 1435
+     "fide": 1456
     },
     {
      "no": 19,
@@ -207,8 +207,123 @@
    "venue": "Náměstí Bedřicha Hrozného 1737 Lysá nad Labem 289 22"
   },
   {
+   "name": "TJ AŠ Mladá Boleslav B",
+   "cz": 218501,
+   "captain": "Šelder Stanislav",
+   "players": [
+    {
+     "no": 1,
+     "id": 58019,
+     "name": "Weber Karel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1736,
+     "fide": 1885
+    },
+    {
+     "no": 2,
+     "id": 13459,
+     "name": "Komárek Michal",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1631,
+     "fide": 1889
+    },
+    {
+     "no": 3,
+     "id": 41818,
+     "name": "Šelder Stanislav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1613,
+     "fide": 1794
+    },
+    {
+     "no": 4,
+     "id": 43534,
+     "name": "Fek Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1441,
+     "fide": 1644
+    },
+    {
+     "no": 5,
+     "id": 55111,
+     "name": "Dlasková Eliška",
+     "types": [],
+     "rtg": null,
+     "nat": 1464,
+     "fide": 1639
+    },
+    {
+     "no": 6,
+     "id": 56183,
+     "name": "Čančík Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1411,
+     "fide": 1550
+    },
+    {
+     "no": 7,
+     "id": 40907,
+     "name": "Harcuba Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1360,
+     "fide": 1524
+    },
+    {
+     "no": 8,
+     "id": 45724,
+     "name": "Loquens Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1477,
+     "fide": 1765
+    },
+    {
+     "no": 9,
+     "id": 43533,
+     "name": "Horna Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": 1204,
+     "fide": 1630
+    },
+    {
+     "no": 10,
+     "id": 12204,
+     "name": "Hataj Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1211,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 59801,
+     "name": "Čančík Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1121,
+     "fide": null
+    }
+   ],
+   "venue": "Škoda Muzeum, sál Kolowrat, tř. Václava Klementa 294, Mladá Boleslav"
+  },
+  {
    "name": "TJ AŠ Mladá Boleslav C",
-   "cz": 218425,
+   "cz": 218491,
    "captain": "Musil Marek",
    "players": [
     {
@@ -218,7 +333,7 @@
      "types": [],
      "rtg": null,
      "nat": 1556,
-     "fide": 1643
+     "fide": 1677
     },
     {
      "no": 2,
@@ -319,7 +434,7 @@
   },
   {
    "name": "Rožďalovice",
-   "cz": 218426,
+   "cz": 218492,
    "captain": "Buryan Petr",
    "players": [
     {
@@ -331,7 +446,7 @@
      ],
      "rtg": null,
      "nat": 2002,
-     "fide": 1958
+     "fide": 1955
     },
     {
      "no": 2,
@@ -418,7 +533,7 @@
   },
   {
    "name": "ŠK Spartak Čelákovice C",
-   "cz": 218428,
+   "cz": 218494,
    "captain": "Janda Peter",
    "players": [
     {
@@ -439,7 +554,7 @@
      "types": [],
      "rtg": null,
      "nat": 1483,
-     "fide": 1628
+     "fide": 1555
     },
     {
      "no": 3,
@@ -448,7 +563,7 @@
      "types": [],
      "rtg": null,
      "nat": 1390,
-     "fide": null
+     "fide": 1590
     },
     {
      "no": 4,
@@ -468,7 +583,7 @@
      "types": [],
      "rtg": null,
      "nat": 1144,
-     "fide": 1544
+     "fide": 1556
     },
     {
      "no": 6,
@@ -477,7 +592,7 @@
      "types": [],
      "rtg": null,
      "nat": 1316,
-     "fide": 1527
+     "fide": 1490
     },
     {
      "no": 7,
@@ -486,7 +601,7 @@
      "types": [],
      "rtg": null,
      "nat": 1251,
-     "fide": 1481
+     "fide": 1456
     },
     {
      "no": 8,
@@ -602,123 +717,8 @@
    "venue": "Masarykova 585/16, Čelákovice - přezůvky nutné"
   },
   {
-   "name": "TJ AŠ Mladá Boleslav B",
-   "cz": 218435,
-   "captain": "Šelder Stanislav",
-   "players": [
-    {
-     "no": 1,
-     "id": 58019,
-     "name": "Weber Karel",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1736,
-     "fide": 1885
-    },
-    {
-     "no": 2,
-     "id": 13459,
-     "name": "Komárek Michal",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1631,
-     "fide": 1889
-    },
-    {
-     "no": 3,
-     "id": 41818,
-     "name": "Šelder Stanislav",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1613,
-     "fide": 1794
-    },
-    {
-     "no": 4,
-     "id": 43534,
-     "name": "Fek Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1441,
-     "fide": 1644
-    },
-    {
-     "no": 5,
-     "id": 55111,
-     "name": "Dlasková Eliška",
-     "types": [],
-     "rtg": null,
-     "nat": 1464,
-     "fide": 1639
-    },
-    {
-     "no": 6,
-     "id": 56183,
-     "name": "Čančík Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1411,
-     "fide": 1550
-    },
-    {
-     "no": 7,
-     "id": 40907,
-     "name": "Harcuba Jan",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1360,
-     "fide": 1524
-    },
-    {
-     "no": 8,
-     "id": 45724,
-     "name": "Loquens Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1477,
-     "fide": 1765
-    },
-    {
-     "no": 9,
-     "id": 43533,
-     "name": "Horna Kryštof",
-     "types": [],
-     "rtg": null,
-     "nat": 1204,
-     "fide": 1630
-    },
-    {
-     "no": 10,
-     "id": 12204,
-     "name": "Hataj Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1211,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 59801,
-     "name": "Čančík Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1121,
-     "fide": null
-    }
-   ],
-   "venue": "Škoda Muzeum, sál Kolowrat, tř. Václava Klementa 294, Mladá Boleslav"
-  },
-  {
    "name": "DDM Sokol Nymburk C",
-   "cz": 218427,
+   "cz": 218493,
    "captain": "Všetečka Jiří",
    "players": [
     {
@@ -742,7 +742,7 @@
      ],
      "rtg": null,
      "nat": 1588,
-     "fide": 1626
+     "fide": 1617
     },
     {
      "no": 3,
@@ -855,7 +855,7 @@
   },
   {
    "name": "Polabí B",
-   "cz": 218431,
+   "cz": 218497,
    "captain": "",
    "players": [
     {
@@ -971,7 +971,7 @@
   },
   {
    "name": "ŠACHY PRO RADOST!! - MISTŘI",
-   "cz": 218433,
+   "cz": 218499,
    "captain": "Fadrný Dalibor",
    "players": [
     {
@@ -983,7 +983,7 @@
      ],
      "rtg": null,
      "nat": 1814,
-     "fide": 1895
+     "fide": 1893
     },
     {
      "no": 2,
@@ -1005,7 +1005,7 @@
      ],
      "rtg": null,
      "nat": 1392,
-     "fide": 1597
+     "fide": 1612
     },
     {
      "no": 4,
@@ -1137,7 +1137,7 @@
   },
   {
    "name": "Šachklub města Dobrovice F",
-   "cz": 218430,
+   "cz": 218496,
    "captain": "Zimmermann Ladislav",
    "players": [
     {
@@ -1181,7 +1181,7 @@
      ],
      "rtg": null,
      "nat": 1360,
-     "fide": 1583
+     "fide": 1570
     },
     {
      "no": 5,
@@ -1289,7 +1289,7 @@
   },
   {
    "name": "Sokol Pečky C",
-   "cz": 218434,
+   "cz": 218500,
    "captain": "Kubíček Miloš",
    "players": [
     {
@@ -1301,7 +1301,7 @@
      ],
      "rtg": null,
      "nat": 1517,
-     "fide": 1609
+     "fide": 1625
     },
     {
      "no": 2,
@@ -1312,7 +1312,7 @@
      ],
      "rtg": null,
      "nat": 1733,
-     "fide": 1894
+     "fide": 1905
     },
     {
      "no": 3,
@@ -1478,7 +1478,7 @@
   },
   {
    "name": "ŠK Bakov nad Jizerou D",
-   "cz": 218424,
+   "cz": 218490,
    "captain": "Švejdar Pavel",
    "players": [
     {
@@ -1634,7 +1634,7 @@
   },
   {
    "name": "Šachklub města Dobrovice G",
-   "cz": 218429,
+   "cz": 218495,
    "captain": "Rastočný Josef",
    "players": [
     {
@@ -1678,7 +1678,7 @@
      ],
      "rtg": null,
      "nat": 1417,
-     "fide": 1662
+     "fide": 1673
     },
     {
      "no": 5,
@@ -1690,7 +1690,7 @@
      ],
      "rtg": null,
      "nat": 1270,
-     "fide": 1533
+     "fide": 1527
     },
     {
      "no": 6,
