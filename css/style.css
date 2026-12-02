@@ -66,6 +66,16 @@ p { margin: .3rem 0 .7rem; }
 .data-status { font-size: .78rem; opacity: .85; }
 .top .btn.ghost { color: #fff; border-color: rgba(255,255,255,.45); }
 .top .btn.ghost.active { background: rgba(255,255,255,.18); }
+/* obrysové ikony (js/icons.js): barva a velikost podle textu, mezera před popiskem */
+.ic {
+  display: inline-block; width: 1.15em; height: 1.15em; vertical-align: -.2em; flex: 0 0 auto; margin-right: .45em;
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.fs-nav .ic { margin-right: 0; }
+.fs-nav .lbl { margin-left: .45em; }
+.ui-pop .ic { width: 1.2em; height: 1.2em; margin-right: .6em; color: var(--muted); }
+.ui-pop button.cur .ic { color: inherit; }
+.sig-view .ic { width: 1.3em; height: 1.3em; }
 .icon-btn {
   font: inherit; font-size: 1rem; line-height: 1; border: 0; background: transparent; color: inherit;
   min-width: 44px; min-height: 44px; border-radius: 8px; cursor: pointer; display: inline-flex;
@@ -161,6 +171,9 @@ input:focus, select:focus, textarea:focus, button:focus-visible { outline: 2px s
   text-align: left; font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--ink);
   border-radius: 10px; padding: .7rem .9rem; cursor: pointer; min-height: 44px;
 }
+.manual-teams { margin-top: .9rem; padding-top: .3rem; border-top: 1px solid var(--line); }
+.manual-teams > summary { color: var(--muted); font-size: .92rem; padding: .55rem 0; }
+.manual-teams[open] > summary { color: var(--ink); }
 .match-btn.active { border-color: var(--accent); background: var(--sel); font-weight: 700; }
 
 /* soupiska */

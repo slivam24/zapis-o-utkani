@@ -15,6 +15,7 @@ import { encodeLink, decodeLink, hasLink } from './link.js';
 import qrcode from './vendor/qrcode.js';
 import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp } from './catalog.js';
 import * as P from './profile.js';
+import { icon } from './icons.js';
 
 const REPO = 'slivam24/zapis-o-utkani';
 
@@ -26,6 +27,8 @@ const esc = (s) =>
 
 const view = $('#view');
 const stepsEl = $('#steps');
+// ikony v pevné části stránky (menu v hlavičce)
+document.querySelectorAll('[data-icon]').forEach((el) => (el.outerHTML = icon(el.dataset.icon)));
 
 let DATA = { competitions: [], generated: null };
 let S = store.loadDraft() ?? L.newMatch();
@@ -492,13 +495,15 @@ function viewZapas() {
   // Když je vybraný zápas z rozlosování, výběr družstev je jen záloha pro výjimky a schová se.
   const fromDraw = round?.matches?.some((m) => m.home === S.home.team && m.away === S.away.team);
   const teamFields = `<div class="grid two">${teamField('home', 'Domácí družstvo')}${teamField('away', 'Hostující družstvo')}</div>`;
+  // záloha k rozlosování: v kartě se zápasy hned pod jejich seznamem, ne jako samostatná karta
+  const manualTeams = round?.matches?.length
+    ? `<details class="manual-teams" ${fromDraw || !(S.home.team || S.away.team) ? '' : 'open'}>
+        <summary>Zápas není v rozlosování? Zadat družstva ručně</summary>
+        <div style="margin-top:.5rem">${teamFields}</div>
+      </details>`
+    : '';
   const teamsCard = round?.matches?.length
-    ? `<div class="card">
-        <details ${fromDraw || !(S.home.team || S.away.team) ? '' : 'open'}>
-          <summary>Zadat družstva ručně (zápas není v rozlosování)</summary>
-          <div style="margin-top:.5rem">${teamFields}</div>
-        </details>
-      </div>`
+    ? ''
     : `<div class="card">
         <h2>Družstva</h2>
         ${
@@ -546,6 +551,7 @@ function viewZapas() {
       ${addComp.open && feature('addComp') ? addPanel() : ''}
       ${matchList}
       ${round?.matches?.length ? myTeamRow : ''}
+      ${manualTeams}
     </div>
     </div>
     <div class="col">
@@ -771,7 +777,7 @@ function viewVysledky() {
 
   return `<div class="card board-head">
       ${feature('fullscreen') ? `<button class="btn small secondary fs-btn" data-act="fullscreen" data-mode="prubeh" type="button"
-        title="Průběh utkání na celou obrazovku">⛶ Celá obrazovka</button>` : ''}
+        title="Průběh utkání na celou obrazovku">${icon('expand')}Celá obrazovka</button>` : ''}
       <div class="score-line">
         <div class="tname h">${esc(S.home.team || 'Domácí')}</div>
         <div class="score ${lead}">${score}</div>
@@ -789,7 +795,7 @@ function viewVysledky() {
     na lichých šachovnicích. K je kontumace a počítá se jako plný bod. Čísla u hráčů: ${ratings.map((r) => esc(r.label)).join(' / ')}.</p>
     <div class="actions step-nav">
       <button class="btn secondary back" data-act="go" data-tab="sestavy" type="button" aria-label="Zpět na sestavy">←<span class="lbl"> Zpět</span></button>
-      ${feature('fullscreen') ? '<button class="btn secondary fs-nav" data-act="fullscreen" data-mode="prubeh" type="button" aria-label="Celá obrazovka" title="Průběh utkání na celou obrazovku">⛶<span class="lbl"> Celá obrazovka</span></button>' : ''}
+      ${feature('fullscreen') ? `<button class="btn secondary fs-nav" data-act="fullscreen" data-mode="prubeh" type="button" aria-label="Celá obrazovka" title="Průběh utkání na celou obrazovku">${icon('expand')}<span class="lbl">Celá obrazovka</span></button>` : ''}
       <button class="btn" data-act="go" data-tab="zaver" type="button">Pokračovat na závěr →</button>
     </div>`;
 }
@@ -823,10 +829,10 @@ function viewZaver() {
     const sig = S.sig?.[key];
     return `<div class="sig"><div class="cap">${title}${name ? `: ${esc(name)}` : ''}</div>
       <button type="button" class="sig-view ${sig ? 'has' : ''}" data-act="signOpen" data-key="${key}" data-title="${esc(title)}" data-name="${esc(name ?? '')}">${
-        sig ? `<img src="${esc(sig)}" alt="Podpis: ${esc(title)}">` : `<span>✍ ${uiMode() === 'desktop' ? 'Klikni' : 'Klepni'} a podepiš se</span>`
+        sig ? `<img src="${esc(sig)}" alt="Podpis: ${esc(title)}">` : `<span>${icon('pen')}${uiMode() === 'desktop' ? 'Klikni' : 'Klepni'} a podepiš se</span>`
       }</button>
       <div class="row end">${
-        mySig ? `<button class="btn small secondary" type="button" data-act="insertSig" data-key="${key}">✍ Vložit můj podpis</button>` : ''
+        mySig ? `<button class="btn small secondary" type="button" data-act="insertSig" data-key="${key}">${icon('pen')}Vložit můj podpis</button>` : ''
       }${sig ? `<button class="btn small ghost" type="button" data-act="clearSig" data-key="${key}">Smazat podpis</button>` : ''}</div></div>`;
   };
   return `<div class="cols">
@@ -873,9 +879,9 @@ function viewZaver() {
                 <div><b>Podepsat na telefonu</b>
                 <span class="muted small-text">Myší se podepisuje špatně. Ukaž QR kód, načti ho telefonem a zápis se v něm otevře.
                 Podepíšete ho prstem a z telefonu ho odešlete.</span></div>
-                <button class="btn" type="button" data-act="qrSign">📱 Podepsat na telefonu</button>
+                <button class="btn" type="button" data-act="qrSign">${icon('phone')}Podepsat na telefonu</button>
               </div>`
-            : `<div class="row" style="margin:.2rem 0 .6rem"><button class="btn small secondary" type="button" data-act="qrSign">📱 Podepsat na jiném zařízení (QR kód)</button></div>`
+            : `<div class="row" style="margin:.2rem 0 .6rem"><button class="btn small secondary" type="button" data-act="qrSign">${icon('phone')}Podepsat na jiném zařízení (QR kód)</button></div>`
           : ''
       }
       <div class="sigs">
@@ -1045,7 +1051,7 @@ function viewVystup() {
     <div class="card vystup-preview">
       <div class="row" style="justify-content:space-between">
         <h2 style="margin:0">Náhled</h2>
-        ${feature('fullscreen') ? '<button class="btn small secondary" type="button" data-act="fullscreen" data-mode="zapis">⛶ Celá obrazovka</button>' : ''}
+        ${feature('fullscreen') ? `<button class="btn small secondary" type="button" data-act="fullscreen" data-mode="zapis">${icon('expand')}Celá obrazovka</button>` : ''}
       </div>
       <div class="preview ${feature('fullscreen') ? 'zoomable' : ''}" id="preview" ${feature('fullscreen') ? 'data-act="fullscreen" data-mode="zapis" title="Klepnutím zobrazíš na celou obrazovku"' : ''}>
         <p class="muted">Vykresluji…</p></div>
@@ -1153,15 +1159,15 @@ function viewNastaveni() {
     <h3 style="margin-top:.8rem">Zobrazení</h3>
     <div class="set-radios">
       ${uiOpt('auto', `Automaticky <span class="muted">(teď ${esc(UI_NAMES[detectUi()])})</span>`)}
-      ${uiOpt('desktop', '🖥 Počítač')}
-      ${uiOpt('touch', '📱 Tablet a mobil')}
+      ${uiOpt('desktop', 'Počítač')}
+      ${uiOpt('touch', 'Tablet a mobil')}
     </div>
   </div>
   <div class="card">
     <h3>Soutěže</h3>
     <p class="muted small-text">Moje kraje, oblíbené soutěže a moje družstva jsou v profilu.</p>
     <div class="actions" style="margin-top:.4rem">
-      <button class="btn secondary" type="button" data-act="go" data-tab="profil">👤 Můj profil</button>
+      <button class="btn secondary" type="button" data-act="go" data-tab="profil">${icon('user')}Můj profil</button>
     </div>
   </div>
   <div class="card">
