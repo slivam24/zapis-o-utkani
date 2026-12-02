@@ -5,6 +5,16 @@
 
 export const CHANGES = [
   {
+    date: '2026-12-02',
+    items: [
+      '<b>Hotové kroky mají fajfku:</b> v liště nahoře je u kroku zelené ✓, když v něm nic nechybí, takže je hned vidět, kde ještě něco doplnit.',
+      'Na telefonu je tlačítko <b>Pokračovat</b> pořád dole na dosah palce, není potřeba posouvat na konec stránky.',
+      '<b>Sestavy na telefonu:</b> Elo je pod jménem hráče, jména se vejdou na jeden řádek a soupiska je kratší.',
+      'Soupisku a šachovnice jde ovládat i klávesnicí (Tab, Enter nebo mezerník).',
+      'U log ve Výstupu je na telefonu vidět celý název družstva.',
+    ],
+  },
+  {
     date: '2026-12-01',
     items: [
       '<b>Podpis v samostatném okně:</b> v kroku Závěr a podpisy klepneš na rámeček a podepíšeš se v okně, které se otevře. Stránka se na telefonu už nezasekává o podpisová pole a nevzniknou v nich čáry navíc.',

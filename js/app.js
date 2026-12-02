@@ -200,6 +200,7 @@ async function prefetchMyRegion() {
 function save() {
   S.updatedAt = new Date().toISOString();
   showSaveWarning(!store.saveDraft(S));
+  markSteps();
 }
 
 /**
@@ -562,7 +563,7 @@ function viewZapas() {
     </div>
     </div>
     </div>
-    <div class="actions"><button class="btn" data-act="go" data-tab="sestavy" type="button">Pokračovat na sestavy →</button></div>`;
+    <div class="actions step-nav"><button class="btn" data-act="go" data-tab="sestavy" type="button">Pokračovat na sestavy →</button></div>`;
 }
 
 function sideCounters(side) {
@@ -599,8 +600,9 @@ function rosterCard(side, label) {
       .map((p) => {
         const on = lineup.some((x) => x.no === p.no);
         const off = !on && full;
-        return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}">
-          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-label="${esc(p.name)}">
+        return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}"
+          role="checkbox" aria-checked="${on}" ${off ? 'aria-disabled="true"' : ''} tabindex="0">
+          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-hidden="true">
           <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${typeBadges(p.types)}</div>
           <div class="r">${esc(L.ratingSummary(p) || '–')}</div>
         </div>`;
@@ -710,7 +712,7 @@ function showLokResults(side, query) {
 
 function viewSestavy() {
   return `<div class="cols"><div class="col">${rosterCard('home', 'Domácí')}</div><div class="col">${rosterCard('away', 'Hosté')}</div></div>
-    <div class="actions">
+    <div class="actions step-nav">
       <button class="btn secondary" data-act="go" data-tab="zapas" type="button">← Zpět</button>
       <button class="btn" data-act="go" data-tab="vysledky" type="button">Pokračovat na výsledky →</button>
     </div>`;
@@ -785,9 +787,9 @@ function viewVysledky() {
     <ol class="boards">${rows.join('')}</ol>
     <p class="small-text muted"><span class="dot w"></span> bílé, <span class="dot b"></span> černé: domácí hrají bílými
     na lichých šachovnicích. K je kontumace a počítá se jako plný bod. Čísla u hráčů: ${ratings.map((r) => esc(r.label)).join(' / ')}.</p>
-    <div class="actions">
-      <button class="btn secondary" data-act="go" data-tab="sestavy" type="button">← Zpět</button>
-      ${feature('fullscreen') ? '<button class="btn secondary" data-act="fullscreen" data-mode="prubeh" type="button">⛶ Celá obrazovka</button>' : ''}
+    <div class="actions step-nav">
+      <button class="btn secondary back" data-act="go" data-tab="sestavy" type="button" aria-label="Zpět na sestavy">←<span class="lbl"> Zpět</span></button>
+      ${feature('fullscreen') ? '<button class="btn secondary fs-nav" data-act="fullscreen" data-mode="prubeh" type="button" aria-label="Celá obrazovka" title="Průběh utkání na celou obrazovku">⛶<span class="lbl"> Celá obrazovka</span></button>' : ''}
       <button class="btn" data-act="go" data-tab="zaver" type="button">Pokračovat na závěr →</button>
     </div>`;
 }
@@ -882,7 +884,7 @@ function viewZaver() {
         ${sigBox('away', 'Kapitán hostujícího družstva', S.away.captain)}
       </div>
     </div>
-    <div class="actions">
+    <div class="actions step-nav">
       <button class="btn secondary" data-act="go" data-tab="vysledky" type="button">← Zpět</button>
       <button class="btn" data-act="go" data-tab="vystup" type="button">Pokračovat na výstup →</button>
     </div>`;
@@ -1339,11 +1341,36 @@ let lastStep = 'zapas';
 // ---------- vykreslení ----------
 function renderSteps() {
   const items = TABS.map(
-    ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span></button>`,
+    ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n" data-n="${i + 1}">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span><span class="sr-only done-sr"></span></button>`,
   ).join('');
   stepsEl.innerHTML = items;
+  markSteps();
   $$('#appMenu [data-menu]').forEach((b) => b.classList.toggle('cur', b.dataset.menu === tab));
   stepsEl.querySelector('.active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+/**
+ * Krok bez chyb (podle kontroly zápisu) dostane v liště fajfku, ale jen když jsou hotové i kroky před ním:
+ * bez sestav jsou všechny šachovnice kontumované a výsledky by jinak vypadaly hotově. Výstup se neoznačuje.
+ */
+function markSteps() {
+  let issues;
+  try {
+    issues = L.validate(S, comp());
+  } catch {
+    return;
+  }
+  let prevDone = true;
+  for (const btn of stepsEl.querySelectorAll('button[data-tab]')) {
+    const id = btn.dataset.tab;
+    const done = prevDone && id !== 'vystup' && !issues.some((i) => i.level === 'error' && i.tab === id);
+    prevDone = done;
+    btn.classList.toggle('done', done);
+    const n = btn.querySelector('.n');
+    if (n) n.textContent = done ? '✓' : n.dataset.n;
+    const sr = btn.querySelector('.done-sr');
+    if (sr) sr.textContent = done ? ' (hotovo)' : '';
+  }
 }
 
 function renderView({ keepScroll = true } = {}) {
@@ -1777,6 +1804,19 @@ document.addEventListener('webkitfullscreenchange', onFsChange);
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && overlayMode) closeOverlay();
   if (e.key === 'Escape') closeModal();
+});
+// Řádky soupisky a šachovnice nejsou tlačítka, ale ovládají se stejně: Enter nebo mezerník.
+// Po překreslení zůstane zaměřený tentýž řádek, ať se dá pokračovat klávesnicí.
+view.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const el = e.target;
+  if (!(el instanceof HTMLElement) || !el.matches('[data-act][role=button], [data-act][role=checkbox]')) return;
+  e.preventDefault();
+  if (el.getAttribute('aria-disabled') === 'true') return;
+  const { act, side, no, b } = el.dataset;
+  el.click();
+  const sel = `[data-act="${act}"]${side ? `[data-side="${side}"]` : ''}${no ? `[data-no="${no}"]` : ''}${b ? `[data-b="${b}"]` : ''}`;
+  $(sel, view)?.focus({ preventScroll: true });
 });
 // telefon s už otevřenou aplikací: načtení QR kódu změní jen část adresy za #
 window.addEventListener('hashchange', async () => {
