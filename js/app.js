@@ -12,7 +12,6 @@ import { buildPgn, pgnGames } from './pgn.js';
 import { loadLok, searchLok } from './lok.js';
 import { VERSION, newerThan } from './changelog.js';
 import { encodeLink, decodeLink, hasLink } from './link.js';
-import qrcode from './vendor/qrcode.js';
 import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp, searchCompetitions } from './catalog.js';
 import * as P from './profile.js';
 import { icon } from './icons.js';
@@ -667,7 +666,7 @@ function rosterCard(side, label) {
         const off = !on && full;
         return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}"
           role="checkbox" aria-checked="${on}" ${off ? 'aria-disabled="true"' : ''} tabindex="0">
-          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-hidden="true">
+          <span class="cb" aria-hidden="true"></span>
           <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${typeBadges(p.types)}</div>
           <div class="r">${esc(L.ratingSummary(p) || '–')}</div>
         </div>`;
@@ -1738,8 +1737,15 @@ function openSignPad(key, title, name) {
   initPad($('canvas', m), key);
 }
 
+// Knihovna na QR kód (57 kB) je potřeba jen pro podpis na telefonu: načte se až tady, ne při startu.
+let qrcode = null;
 async function showQr() {
   if (typeof CompressionStream === 'undefined') return toast('Tento prohlížeč QR kód nevytvoří, zkus jiný.');
+  try {
+    qrcode ??= (await import('./vendor/qrcode.js')).default;
+  } catch {
+    return toast('QR kód se nepodařilo načíst. Zkus to znovu s internetem.');
+  }
   const issues = L.validate(S, comp()).filter((i) => i.level === 'error' && i.tab !== 'zaver');
   const base = `${location.origin}${location.pathname}`;
   // soutěž ze sdílených dat jde krátce (telefon má stejné soupisky), jinak celý zápis
