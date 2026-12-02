@@ -12,6 +12,7 @@ export const CHANGES = [
       '<b>Sestavy na telefonu:</b> Elo je pod jménem hráče, jména se vejdou na jeden řádek a soupiska je kratší.',
       'Soupisku a šachovnice jde ovládat i klávesnicí (Tab, Enter nebo mezerník).',
       'U log ve Výstupu je na telefonu vidět celý název družstva.',
+      '<b>Výsledky bez sestav:</b> když ještě nejsou vybrané sestavy, krok Výsledky to napíše a nabídne přechod na Sestavy, místo osmi neobsazených šachovnic a „konečné remízy“.',
       'Jednotné ikony v menu, u podpisů a u celé obrazovky místo barevných emoji, které vypadaly na každém zařízení jinak.',
       '<b>Zápas:</b> ruční zadání družstev (když zápas není v rozlosování) je pod seznamem zápasů, ne jako samostatná karta.',
       '<b>Kontrola zápisu</b> ve Výstupu je rozdělená podle kroků: u každého kroku je, co v něm chybí (nejdřív to, co je nutné opravit), a jedno tlačítko Opravit. Nahoře je souhrn a chybějící podpisy a kapitáni jsou v jednom řádku.',

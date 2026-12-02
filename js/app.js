@@ -724,10 +724,26 @@ function viewSestavy() {
     </div>`;
 }
 
+/**
+ * Bez sestav obou družstev není co vyhodnocovat: všechny šachovnice by byly kontumované 0K : 0K
+ * a vyšla by „konečná remíza“. Jedna prázdná sestava je naopak skutečný výsledek (družstvo nepřijelo).
+ */
+const noLineups = () => !S.home.lineup.length && !S.away.lineup.length;
+
 function viewVysledky() {
   const b = boards();
   const home = L.sortedLineup(S.home.lineup);
   const away = L.sortedLineup(S.away.lineup);
+  if (noLineups())
+    return `<div class="card empty-state">
+      <h2>Nejdřív vyber sestavy</h2>
+      <p class="muted">Výsledky se zadávají k hráčům v sestavách. Zatím není vybraný žádný hráč domácích ani hostů.
+      Když jedno družstvo nepřijelo, vyber sestavu jen tomu druhému a šachovnice se doplní jako kontumace.</p>
+      <div class="actions" style="margin-top:.4rem"><button class="btn" data-act="go" data-tab="sestavy" type="button">Vybrat sestavy</button></div>
+    </div>
+    <div class="actions step-nav">
+      <button class="btn secondary" data-act="go" data-tab="zaver" type="button">Přeskočit na závěr →</button>
+    </div>`;
   const t = L.totals(S, b);
   const done = b - t.missing.length;
   const finished = t.missing.length === 0;
@@ -1745,10 +1761,12 @@ function prubehHtml() {
     <div class="pr-meta">${esc(comp_?.short ?? '')}${S.round ? ` · ${esc(S.round)}. kolo` : ''}${S.date ? ` · ${esc(L.fmtDate(S.date))}` : ''}</div>
     <div class="pr-head">
       <div class="tname">${esc(S.home.team || 'Domácí')}</div>
-      <div class="score ${lead}">${L.fmtPoints(t.home)} : ${L.fmtPoints(t.away)}</div>
+      <div class="score ${noLineups() ? 'draw' : lead}">${noLineups() ? '– : –' : `${L.fmtPoints(t.home)} : ${L.fmtPoints(t.away)}`}</div>
       <div class="tname a">${esc(S.away.team || 'Hosté')}</div>
     </div>
-    <div class="pr-note">${t.missing.length ? `Hraje se, rozhodnuto ${b - t.missing.length} z ${b}` : 'Konečný stav'}</div>
+    <div class="pr-note">${
+      noLineups() ? 'Sestavy ještě nejsou vybrané' : t.missing.length ? `Hraje se, rozhodnuto ${b - t.missing.length} z ${b}` : 'Konečný stav'
+    }</div>
     <div class="pr-legend" aria-hidden="true"><span>šach.</span><span>poř.</span><span></span><span></span><span></span><span>poř.</span><span class="r">šach.</span></div>
     <ol class="pr-boards">${rows.join('')}</ol>
   </div>`;
