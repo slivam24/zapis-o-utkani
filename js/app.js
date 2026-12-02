@@ -15,6 +15,7 @@ import { encodeLink, decodeLink, hasLink } from './link.js';
 import qrcode from './vendor/qrcode.js';
 import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp } from './catalog.js';
 import * as P from './profile.js';
+import { icon } from './icons.js';
 
 const REPO = 'slivam24/zapis-o-utkani';
 
@@ -26,6 +27,8 @@ const esc = (s) =>
 
 const view = $('#view');
 const stepsEl = $('#steps');
+// ikony v pevné části stránky (menu v hlavičce)
+document.querySelectorAll('[data-icon]').forEach((el) => (el.outerHTML = icon(el.dataset.icon)));
 
 let DATA = { competitions: [], generated: null };
 let S = store.loadDraft() ?? L.newMatch();
@@ -200,6 +203,7 @@ async function prefetchMyRegion() {
 function save() {
   S.updatedAt = new Date().toISOString();
   showSaveWarning(!store.saveDraft(S));
+  markSteps();
 }
 
 /**
@@ -491,13 +495,15 @@ function viewZapas() {
   // Když je vybraný zápas z rozlosování, výběr družstev je jen záloha pro výjimky a schová se.
   const fromDraw = round?.matches?.some((m) => m.home === S.home.team && m.away === S.away.team);
   const teamFields = `<div class="grid two">${teamField('home', 'Domácí družstvo')}${teamField('away', 'Hostující družstvo')}</div>`;
+  // záloha k rozlosování: v kartě se zápasy hned pod jejich seznamem, ne jako samostatná karta
+  const manualTeams = round?.matches?.length
+    ? `<details class="manual-teams" ${fromDraw || !(S.home.team || S.away.team) ? '' : 'open'}>
+        <summary>Zápas není v rozlosování? Zadat družstva ručně</summary>
+        <div style="margin-top:.5rem">${teamFields}</div>
+      </details>`
+    : '';
   const teamsCard = round?.matches?.length
-    ? `<div class="card">
-        <details ${fromDraw || !(S.home.team || S.away.team) ? '' : 'open'}>
-          <summary>Zadat družstva ručně (zápas není v rozlosování)</summary>
-          <div style="margin-top:.5rem">${teamFields}</div>
-        </details>
-      </div>`
+    ? ''
     : `<div class="card">
         <h2>Družstva</h2>
         ${
@@ -545,6 +551,7 @@ function viewZapas() {
       ${addComp.open && feature('addComp') ? addPanel() : ''}
       ${matchList}
       ${round?.matches?.length ? myTeamRow : ''}
+      ${manualTeams}
     </div>
     </div>
     <div class="col">
@@ -562,7 +569,7 @@ function viewZapas() {
     </div>
     </div>
     </div>
-    <div class="actions"><button class="btn" data-act="go" data-tab="sestavy" type="button">Pokračovat na sestavy →</button></div>`;
+    <div class="actions step-nav"><button class="btn" data-act="go" data-tab="sestavy" type="button">Pokračovat na sestavy →</button></div>`;
 }
 
 function sideCounters(side) {
@@ -599,8 +606,9 @@ function rosterCard(side, label) {
       .map((p) => {
         const on = lineup.some((x) => x.no === p.no);
         const off = !on && full;
-        return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}">
-          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-label="${esc(p.name)}">
+        return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}"
+          role="checkbox" aria-checked="${on}" ${off ? 'aria-disabled="true"' : ''} tabindex="0">
+          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-hidden="true">
           <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${typeBadges(p.types)}</div>
           <div class="r">${esc(L.ratingSummary(p) || '–')}</div>
         </div>`;
@@ -710,7 +718,7 @@ function showLokResults(side, query) {
 
 function viewSestavy() {
   return `<div class="cols"><div class="col">${rosterCard('home', 'Domácí')}</div><div class="col">${rosterCard('away', 'Hosté')}</div></div>
-    <div class="actions">
+    <div class="actions step-nav">
       <button class="btn secondary" data-act="go" data-tab="zapas" type="button">← Zpět</button>
       <button class="btn" data-act="go" data-tab="vysledky" type="button">Pokračovat na výsledky →</button>
     </div>`;
@@ -769,7 +777,7 @@ function viewVysledky() {
 
   return `<div class="card board-head">
       ${feature('fullscreen') ? `<button class="btn small secondary fs-btn" data-act="fullscreen" data-mode="prubeh" type="button"
-        title="Průběh utkání na celou obrazovku">⛶ Celá obrazovka</button>` : ''}
+        title="Průběh utkání na celou obrazovku">${icon('expand')}Celá obrazovka</button>` : ''}
       <div class="score-line">
         <div class="tname h">${esc(S.home.team || 'Domácí')}</div>
         <div class="score ${lead}">${score}</div>
@@ -785,9 +793,9 @@ function viewVysledky() {
     <ol class="boards">${rows.join('')}</ol>
     <p class="small-text muted"><span class="dot w"></span> bílé, <span class="dot b"></span> černé: domácí hrají bílými
     na lichých šachovnicích. K je kontumace a počítá se jako plný bod. Čísla u hráčů: ${ratings.map((r) => esc(r.label)).join(' / ')}.</p>
-    <div class="actions">
-      <button class="btn secondary" data-act="go" data-tab="sestavy" type="button">← Zpět</button>
-      ${feature('fullscreen') ? '<button class="btn secondary" data-act="fullscreen" data-mode="prubeh" type="button">⛶ Celá obrazovka</button>' : ''}
+    <div class="actions step-nav">
+      <button class="btn secondary back" data-act="go" data-tab="sestavy" type="button" aria-label="Zpět na sestavy">←<span class="lbl"> Zpět</span></button>
+      ${feature('fullscreen') ? `<button class="btn secondary fs-nav" data-act="fullscreen" data-mode="prubeh" type="button" aria-label="Celá obrazovka" title="Průběh utkání na celou obrazovku">${icon('expand')}<span class="lbl">Celá obrazovka</span></button>` : ''}
       <button class="btn" data-act="go" data-tab="zaver" type="button">Pokračovat na závěr →</button>
     </div>`;
 }
@@ -821,10 +829,10 @@ function viewZaver() {
     const sig = S.sig?.[key];
     return `<div class="sig"><div class="cap">${title}${name ? `: ${esc(name)}` : ''}</div>
       <button type="button" class="sig-view ${sig ? 'has' : ''}" data-act="signOpen" data-key="${key}" data-title="${esc(title)}" data-name="${esc(name ?? '')}">${
-        sig ? `<img src="${esc(sig)}" alt="Podpis: ${esc(title)}">` : `<span>✍ ${uiMode() === 'desktop' ? 'Klikni' : 'Klepni'} a podepiš se</span>`
+        sig ? `<img src="${esc(sig)}" alt="Podpis: ${esc(title)}">` : `<span>${icon('pen')}${uiMode() === 'desktop' ? 'Klikni' : 'Klepni'} a podepiš se</span>`
       }</button>
       <div class="row end">${
-        mySig ? `<button class="btn small secondary" type="button" data-act="insertSig" data-key="${key}">✍ Vložit můj podpis</button>` : ''
+        mySig ? `<button class="btn small secondary" type="button" data-act="insertSig" data-key="${key}">${icon('pen')}Vložit můj podpis</button>` : ''
       }${sig ? `<button class="btn small ghost" type="button" data-act="clearSig" data-key="${key}">Smazat podpis</button>` : ''}</div></div>`;
   };
   return `<div class="cols">
@@ -871,9 +879,9 @@ function viewZaver() {
                 <div><b>Podepsat na telefonu</b>
                 <span class="muted small-text">Myší se podepisuje špatně. Ukaž QR kód, načti ho telefonem a zápis se v něm otevře.
                 Podepíšete ho prstem a z telefonu ho odešlete.</span></div>
-                <button class="btn" type="button" data-act="qrSign">📱 Podepsat na telefonu</button>
+                <button class="btn" type="button" data-act="qrSign">${icon('phone')}Podepsat na telefonu</button>
               </div>`
-            : `<div class="row" style="margin:.2rem 0 .6rem"><button class="btn small secondary" type="button" data-act="qrSign">📱 Podepsat na jiném zařízení (QR kód)</button></div>`
+            : `<div class="row" style="margin:.2rem 0 .6rem"><button class="btn small secondary" type="button" data-act="qrSign">${icon('phone')}Podepsat na jiném zařízení (QR kód)</button></div>`
           : ''
       }
       <div class="sigs">
@@ -882,7 +890,7 @@ function viewZaver() {
         ${sigBox('away', 'Kapitán hostujícího družstva', S.away.captain)}
       </div>
     </div>
-    <div class="actions">
+    <div class="actions step-nav">
       <button class="btn secondary" data-act="go" data-tab="vysledky" type="button">← Zpět</button>
       <button class="btn" data-act="go" data-tab="vystup" type="button">Pokračovat na výstup →</button>
     </div>`;
@@ -1008,17 +1016,8 @@ function viewVystup() {
   if (!canvasReadable()) issues.unshift({ level: 'error', text: CANVAS_BLOCKED });
   if (outputStyle() === 'sscr' && S.referee.name?.trim() && !S.referee.email?.trim())
     issues.push({ level: 'warn', text: 'Svazový formulář chce i e-mail rozhodčího.', tab: 'zaver' });
-  const tabName = Object.fromEntries(TABS.map(([id, label]) => [id, label]));
-  const item = (i) =>
-    `<li class="${i.level}"><span>${esc(i.text)}</span>${
-      i.tab ? `<button class="fix" type="button" data-act="go" data-tab="${i.tab}">${esc(tabName[i.tab])} →</button>` : ''
-    }</li>`;
-  const group = (level, title) => {
-    const xs = issues.filter((i) => i.level === level);
-    return xs.length ? `<h3 class="issues-h">${title}</h3><ul class="issues">${xs.map(item).join('')}</ul>` : '';
-  };
   const list = issues.length
-    ? `${group('error', 'Nutné opravit')}${group('warn', 'Doporučujeme doplnit')}`
+    ? issueGroups(issues)
     : '<ul class="issues"><li class="okmsg">Zápis je v pořádku a podle soutěžního řádu úplný.</li></ul>';
   // Na telefonu pod sebou: vzhled, kontrola, náhled, stažení, loga, e-mail, dokončení (pořadí v CSS),
   // aby člověk zápis viděl dřív, než ho stáhne. Na širokém displeji je náhled vpravo.
@@ -1052,12 +1051,46 @@ function viewVystup() {
     <div class="card vystup-preview">
       <div class="row" style="justify-content:space-between">
         <h2 style="margin:0">Náhled</h2>
-        ${feature('fullscreen') ? '<button class="btn small secondary" type="button" data-act="fullscreen" data-mode="zapis">⛶ Celá obrazovka</button>' : ''}
+        ${feature('fullscreen') ? `<button class="btn small secondary" type="button" data-act="fullscreen" data-mode="zapis">${icon('expand')}Celá obrazovka</button>` : ''}
       </div>
       <div class="preview ${feature('fullscreen') ? 'zoomable' : ''}" id="preview" ${feature('fullscreen') ? 'data-act="fullscreen" data-mode="zapis" title="Klepnutím zobrazíš na celou obrazovku"' : ''}>
         <p class="muted">Vykresluji…</p></div>
     </div>
   </div>`;
+}
+
+/**
+ * Kontrola zápisu po krocích: v každém kroku nejdřív to, co je nutné opravit, pak doporučení,
+ * a jedno tlačítko do kroku. Nahoře souhrn, kolik čeho je.
+ */
+function issueGroups(issues) {
+  const errors = issues.filter((i) => i.level === 'error').length;
+  const warns = issues.length - errors;
+  const sum = `<div class="counter issues-sum">${errors ? `<span class="chip err">Nutné opravit: ${errors}</span>` : ''}${
+    warns ? `<span class="chip warn">Doporučujeme doplnit: ${warns}</span>` : ''
+  }</div>`;
+  // bez kroku (např. prohlížeč blokuje obrázky) jako první, pak kroky v pořadí zápisu
+  const order = [undefined, ...TABS.map(([id]) => id)];
+  const groups = order
+    .map((tabId) => ({ tabId, xs: issues.filter((i) => (i.tab || undefined) === tabId) }))
+    .filter((g) => g.xs.length);
+  const item = (i) =>
+    `<li class="${i.level}"><span class="ico" aria-hidden="true">${i.level === 'error' ? '!' : '+'}</span><span><span class="sr-only">${
+      i.level === 'error' ? 'Nutné opravit: ' : 'Doporučujeme doplnit: '
+    }</span>${esc(i.text)}</span></li>`;
+  const group = ({ tabId, xs }) => {
+    const idx = TABS.findIndex(([id]) => id === tabId);
+    const label = idx >= 0 ? TABS[idx][1] : 'Ostatní';
+    const sorted = [...xs.filter((i) => i.level === 'error'), ...xs.filter((i) => i.level !== 'error')];
+    return `<section class="igroup ${sorted[0].level === 'error' ? 'has-error' : ''}">
+      <div class="igroup-h">
+        <h3>${idx >= 0 ? `<span class="n">${idx + 1}</span>` : ''}${esc(label)}</h3>
+        ${idx >= 0 ? `<button class="fix" type="button" data-act="go" data-tab="${tabId}" aria-label="Opravit v kroku ${esc(label)}">Opravit →</button>` : ''}
+      </div>
+      <ul class="ilist">${sorted.map(item).join('')}</ul>
+    </section>`;
+  };
+  return `${sum}<div class="igroups">${groups.map(group).join('')}</div>`;
 }
 
 /** Tlačítko zpět na zápis na stránkách z menu. */
@@ -1126,15 +1159,15 @@ function viewNastaveni() {
     <h3 style="margin-top:.8rem">Zobrazení</h3>
     <div class="set-radios">
       ${uiOpt('auto', `Automaticky <span class="muted">(teď ${esc(UI_NAMES[detectUi()])})</span>`)}
-      ${uiOpt('desktop', '🖥 Počítač')}
-      ${uiOpt('touch', '📱 Tablet a mobil')}
+      ${uiOpt('desktop', 'Počítač')}
+      ${uiOpt('touch', 'Tablet a mobil')}
     </div>
   </div>
   <div class="card">
     <h3>Soutěže</h3>
     <p class="muted small-text">Moje kraje, oblíbené soutěže a moje družstva jsou v profilu.</p>
     <div class="actions" style="margin-top:.4rem">
-      <button class="btn secondary" type="button" data-act="go" data-tab="profil">👤 Můj profil</button>
+      <button class="btn secondary" type="button" data-act="go" data-tab="profil">${icon('user')}Můj profil</button>
     </div>
   </div>
   <div class="card">
@@ -1339,11 +1372,36 @@ let lastStep = 'zapas';
 // ---------- vykreslení ----------
 function renderSteps() {
   const items = TABS.map(
-    ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span></button>`,
+    ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n" data-n="${i + 1}">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span><span class="sr-only done-sr"></span></button>`,
   ).join('');
   stepsEl.innerHTML = items;
+  markSteps();
   $$('#appMenu [data-menu]').forEach((b) => b.classList.toggle('cur', b.dataset.menu === tab));
   stepsEl.querySelector('.active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+/**
+ * Krok bez chyb (podle kontroly zápisu) dostane v liště fajfku, ale jen když jsou hotové i kroky před ním:
+ * bez sestav jsou všechny šachovnice kontumované a výsledky by jinak vypadaly hotově. Výstup se neoznačuje.
+ */
+function markSteps() {
+  let issues;
+  try {
+    issues = L.validate(S, comp());
+  } catch {
+    return;
+  }
+  let prevDone = true;
+  for (const btn of stepsEl.querySelectorAll('button[data-tab]')) {
+    const id = btn.dataset.tab;
+    const done = prevDone && id !== 'vystup' && !issues.some((i) => i.level === 'error' && i.tab === id);
+    prevDone = done;
+    btn.classList.toggle('done', done);
+    const n = btn.querySelector('.n');
+    if (n) n.textContent = done ? '✓' : n.dataset.n;
+    const sr = btn.querySelector('.done-sr');
+    if (sr) sr.textContent = done ? ' (hotovo)' : '';
+  }
 }
 
 function renderView({ keepScroll = true } = {}) {
@@ -1777,6 +1835,19 @@ document.addEventListener('webkitfullscreenchange', onFsChange);
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && overlayMode) closeOverlay();
   if (e.key === 'Escape') closeModal();
+});
+// Řádky soupisky a šachovnice nejsou tlačítka, ale ovládají se stejně: Enter nebo mezerník.
+// Po překreslení zůstane zaměřený tentýž řádek, ať se dá pokračovat klávesnicí.
+view.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const el = e.target;
+  if (!(el instanceof HTMLElement) || !el.matches('[data-act][role=button], [data-act][role=checkbox]')) return;
+  e.preventDefault();
+  if (el.getAttribute('aria-disabled') === 'true') return;
+  const { act, side, no, b } = el.dataset;
+  el.click();
+  const sel = `[data-act="${act}"]${side ? `[data-side="${side}"]` : ''}${no ? `[data-no="${no}"]` : ''}${b ? `[data-b="${b}"]` : ''}`;
+  $(sel, view)?.focus({ preventScroll: true });
 });
 // telefon s už otevřenou aplikací: načtení QR kódu změní jen část adresy za #
 window.addEventListener('hashchange', async () => {
