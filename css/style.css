@@ -539,6 +539,12 @@ body.ov-open { overflow: hidden; }
 .set-check { display: flex; align-items: center; gap: .6rem; padding: .4rem .2rem; cursor: pointer; min-height: 40px; }
 .set-check input { width: 20px; height: 20px; flex: 0 0 auto; }
 .prof-list { display: grid; gap: .4rem; }
+.regions > summary { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; min-height: 44px; }
+.regions > summary .chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.regions > summary .chip { background: var(--sel); color: var(--accent); }
+.regions > summary .link-like { color: var(--accent); font-size: .9rem; }
+.regions[open] > summary .link-like { display: none; }
+.regions[open] > summary { margin-bottom: .3rem; }
 .prof-it {
   display: flex; align-items: center; gap: .6rem; border: 1px solid var(--line); border-radius: 10px;
   padding: .4rem .6rem; min-height: 48px;
