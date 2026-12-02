@@ -285,6 +285,7 @@ ol.lineup { list-style: none; margin: 0 0 .6rem; padding: 0; border: 1px solid v
 .dot { display: inline-block; width: .72em; height: .72em; border-radius: 50%; border: 1.5px solid #111827; vertical-align: -.05em; }
 .dot.w { background: #fff; } .dot.b { background: #111827; }
 
+.vy-nav { display: none; }
 .empty-state { text-align: center; padding: 2rem 1.2rem; }
 .empty-state p { max-width: 34rem; margin-left: auto; margin-right: auto; }
 .empty-state .actions { justify-content: center; }
@@ -366,6 +367,14 @@ ol.lineup { list-style: none; margin: 0 0 .6rem; padding: 0; border: 1px solid v
 
 /* loga v zápisu */
 .logos { display: grid; gap: .4rem; }
+.logos-card > summary { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; padding: 0; min-height: 32px; }
+.logos-card > summary h2 { margin: 0; display: inline; }
+.logos-card > summary::before { content: '▸'; color: var(--muted); margin-right: .1rem; }
+.logos-card[open] > summary::before { content: '▾'; }
+.logos-card > summary h2 { margin-right: auto; }
+.logos-card > summary::-webkit-details-marker { display: none; }
+.logos-card > summary { list-style: none; }
+.logos-card[open] > summary { margin-bottom: .5rem; }
 .logo-row {
   display: grid; grid-template-columns: minmax(0, 1fr) 4.5rem 7.2rem; gap: .6rem; align-items: center;
   border: 1px solid var(--line); border-radius: 10px; padding: .45rem .6rem; min-height: 56px;
@@ -726,6 +735,7 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
     background: var(--bg); border-top: 1px solid var(--line); box-shadow: 0 -4px 12px rgba(0, 0, 0, .06);
   }
   :root[data-ui="touch"] .step-nav .btn { white-space: nowrap; }
+  :root[data-ui="touch"] .vy-nav { display: flex; }
   :root[data-ui="touch"] .step-nav .btn:last-child { flex: 1 1 auto; }
   /* tři tlačítka (výsledky): zpět a celá obrazovka jen jako ikony */
   :root[data-ui="touch"] .step-nav .lbl { display: none; }

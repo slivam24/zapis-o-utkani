@@ -998,9 +998,11 @@ function styleCard() {
   </div>`;
 }
 
+let logosOpen = false; // rozbalená loga ve Výstupu (přežije překreslení po zaškrtnutí)
 function logosCard() {
   const flags = L.logoFlags(S);
   const img = logoImages();
+  const onCount = ['svaz', 'kraj', 'home', 'away'].filter((slot) => flags[slot] && img[slot]).length;
   const row = (slot, title, sub, { canUpload = true } = {}) => {
     const has = !!img[slot];
     const on = flags[slot] && has;
@@ -1021,8 +1023,10 @@ function logosCard() {
       }
     </div>`;
   };
-  return `<div class="card">
-    <h2>Loga v zápisu</h2>
+  return `<details class="card logos-card" ${logosOpen ? 'open' : ''}>
+    <summary><h2>Loga v zápisu</h2><span class="muted small-text">${
+      onCount ? `v zápisu ${onCount} ${onCount === 1 ? 'logo' : onCount < 5 ? 'loga' : 'log'}` : 'bez log'
+    }</span></summary>
     <p class="muted small-text">Zaškrtnutá loga se vykreslí do zápisu. Logo krajského svazu a loga družstev si zařízení pamatuje, příště se doplní samo.</p>
     <div class="logos">
       ${row('svaz', 'Šachový svaz ČR', '', { canUpload: false })}
@@ -1030,7 +1034,7 @@ function logosCard() {
       ${row('home', 'Domácí', S.home.team)}
       ${row('away', 'Hosté', S.away.team)}
     </div>
-  </div>`;
+  </details>`;
 }
 
 /** Zmenší nahraný obrázek na nejvýš 400 px a vrátí ho jako data URL (PNG kvůli průhlednosti). */
@@ -1118,6 +1122,11 @@ function viewVystup() {
       <div class="preview ${feature('fullscreen') ? 'zoomable' : ''}" id="preview" ${feature('fullscreen') ? 'data-act="fullscreen" data-mode="zapis" title="Klepnutím zobrazíš na celou obrazovku"' : ''}>
         <p class="muted">Vykresluji…</p></div>
     </div>
+  </div>
+  <div class="actions step-nav vy-nav">
+    <button class="btn secondary back" data-act="go" data-tab="zaver" type="button" aria-label="Zpět na závěr a podpisy">←<span class="lbl"> Zpět</span></button>
+    ${feature('mail') ? '<button class="btn secondary" type="button" data-act="mail">Odeslat</button>' : ''}
+    <button class="btn" type="button" data-act="pdf">Stáhnout PDF</button>
   </div>`;
 }
 
@@ -1902,6 +1911,13 @@ document.addEventListener('keydown', (e) => {
 });
 // Řádky soupisky a šachovnice nejsou tlačítka, ale ovládají se stejně: Enter nebo mezerník.
 // Po překreslení zůstane zaměřený tentýž řádek, ať se dá pokračovat klávesnicí.
+view.addEventListener(
+  'toggle',
+  (e) => {
+    if (e.target.classList?.contains('logos-card')) logosOpen = e.target.open;
+  },
+  true,
+);
 view.addEventListener('keydown', (e) => {
   if (e.key !== 'Enter' && e.key !== ' ') return;
   const el = e.target;
