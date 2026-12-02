@@ -7,6 +7,9 @@ export const CHANGES = [
   {
     date: '2026-12-02',
     items: [
+      '<b>Můj profil:</b> vybrané kraje jsou vidět jako štítky, celý seznam krajů se rozbalí tlačítkem Změnit.',
+      'Na nejmenších telefonech (iPhone SE) se stránka už neposouvá do strany a otevřený výběr výsledku se sám posune nad lištu dole.',
+      'Okno s QR kódem pro podpis na telefonu se vejde celé i na nižší monitor.',
       '<b>Výsledky nezmizí omylem:</b> když změna sestavy posune hráče a smaže tím zadané výsledky, aplikace to napíše a nabídne <b>Vrátit</b>. Vrátit jde i smazaný podpis.',
       '<b>Hledání soutěže:</b> nad výběrem soutěže je pole, kam stačí napsat třeba „kp ii b jm“ nebo „přebor ústecký“.',
       '<b>Výstup na telefonu:</b> tlačítka Stáhnout PDF a Odeslat jsou dole na dosah palce, loga jsou sbalená (rozbalí se klepnutím).',

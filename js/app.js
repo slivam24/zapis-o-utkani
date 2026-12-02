@@ -1569,7 +1569,20 @@ const padObserver =
     ? new ResizeObserver((entries) => entries.forEach((e) => sizePad(e.target, e.target.dataset.sig)))
     : null;
 
+/**
+ * Lišta kroků, karta se skóre (Výsledky) a lišta Pokračovat (telefon) jsou přilepené. Prohlížeč o nich musí
+ * vědět, jinak posun k prvku (fokus z klávesnice, otevřená šachovnice) skončí pod nimi.
+ */
+function updateScrollPadding() {
+  const sticky = (el) => el && getComputedStyle(el).position === 'sticky' ? el.getBoundingClientRect().height : 0;
+  const top = sticky(stepsEl) + sticky($('.board-head', view));
+  const bottom = sticky($('.step-nav', view));
+  document.documentElement.style.scrollPaddingTop = `${Math.ceil(top) + 8}px`;
+  document.documentElement.style.scrollPaddingBottom = `${Math.ceil(bottom) + 8}px`;
+}
+
 function afterRender() {
+  updateScrollPadding();
   padObserver?.disconnect();
   $$('canvas[data-sig]').forEach((c) => {
     initPad(c, c.dataset.sig);
@@ -2010,6 +2023,7 @@ window.addEventListener('resize', () => {
   clearTimeout(fitTimer);
   fitTimer = setTimeout(() => {
     if (overlayMode === 'prubeh') fitPrubeh();
+    updateScrollPadding();
     // záloha pro prohlížeče bez ResizeObserver
     $$('canvas[data-sig]').forEach((c) => sizePad(c, c.dataset.sig));
   }, 100);
@@ -2349,7 +2363,10 @@ view.addEventListener('click', (e) => {
     case 'openBoard': {
       const b = Number(el.dataset.b);
       openBoard = openBoard === b ? null : b;
-      return renderView();
+      renderView();
+      // výběr výsledku u šachovnice dole by byl pod lištou Pokračovat: posunout ho do viditelné části
+      $('.brow.open', view)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      return;
     }
     case 'res': {
       const b = Number(el.dataset.b);

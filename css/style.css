@@ -767,6 +767,7 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
   }
   :root[data-ui="touch"] .step-nav .btn { white-space: nowrap; }
   :root[data-ui="touch"] .vy-nav { display: flex; }
+  :root[data-ui="touch"] .step-nav .btn:last-child { min-width: 0; }
   :root[data-ui="touch"] .step-nav .btn:last-child { flex: 1 1 auto; }
   /* tři tlačítka (výsledky): zpět a celá obrazovka jen jako ikony */
   :root[data-ui="touch"] .step-nav .lbl { display: none; }
@@ -775,6 +776,10 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
   :root[data-ui="touch"] .board-head .fs-btn { display: none; }
   /* lišta dole nesmí zakrýt hlášku */
   :root[data-ui="touch"] #toast { bottom: calc(5rem + env(safe-area-inset-bottom)); }
+}
+/* nejužší telefony (iPhone SE, 320 px): hlavní tlačítko v liště dole smí na dva řádky, jinak by stránka ujížděla do strany */
+@media (max-width: 360px) {
+  :root[data-ui="touch"] .step-nav .btn:last-child { white-space: normal; line-height: 1.2; }
 }
 @media print {
   .top, .steps, #toast, .actions, .overlay { display: none; }
