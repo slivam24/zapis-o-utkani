@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tierOf, standardShort, regionFromText, isFinished, groupCompetitions, compareComps, hasRosters, regionCompCount } from '../js/catalog.js';
+import { tierOf, standardShort, regionFromText, isFinished, groupCompetitions, compareComps, hasRosters, regionCompCount, searchCompetitions } from '../js/catalog.js';
 
 const c = (name, extra = {}) => ({ id: name, name, ...extra });
 
@@ -163,4 +163,23 @@ test('nabídka: soutěže bez soupisek dole ve vlastní skupině, kraj bez sout�
   assert.ok(hasRosters({ teamCount: 3 }) && hasRosters({}) && !hasRosters({ teamCount: 0 }) && !hasRosters({ teams: [] }));
   assert.equal(regionCompCount(comps, 'UKSS'), 3);
   assert.equal(regionCompCount([...comps, c('Moje', { local: true, region: 'PSS' })], 'PSS'), 0);
+});
+
+test('hledání soutěže: zkratka, název a kraj bez diakritiky', () => {
+  const comps = [
+    c('Krajský přebor', { id: 'kp-jm', region: 'JmSS' }),
+    c('Krajský přebor II. třídy', { id: 'kp2b-jm', group: 'B', region: 'JmSS' }),
+    c('Krajský přebor II. třídy', { id: 'kp2b-u', group: 'B', region: 'UKSS' }),
+    c('šachy.cz Extraliga', { id: 'ex', region: 'CR' }),
+  ];
+  const ids = (q) => searchCompetitions(comps, q).map((x) => x.id);
+  assert.deepEqual(ids('kp ii b jm'), ['kp2b-jm']);
+  assert.deepEqual(ids('KP II B ÚKŠS'), ['kp2b-u']);
+  assert.deepEqual(ids('jihomoravsky'), ['kp-jm', 'kp2b-jm']);
+  assert.deepEqual(ids('extra'), ['ex']);
+  assert.deepEqual(ids('celostatni'), ['ex']);
+  assert.deepEqual(ids('prebor zzz'), []);
+  assert.deepEqual(ids('   '), []);
+  // celé slovo má přednost před začátkem slova
+  assert.equal(ids('kp')[0], 'kp-jm');
 });

@@ -13,7 +13,7 @@ import { loadLok, searchLok } from './lok.js';
 import { VERSION, newerThan } from './changelog.js';
 import { encodeLink, decodeLink, hasLink } from './link.js';
 import qrcode from './vendor/qrcode.js';
-import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp } from './catalog.js';
+import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp, searchCompetitions } from './catalog.js';
 import * as P from './profile.js';
 import { icon } from './icons.js';
 
@@ -574,6 +574,11 @@ function viewZapas() {
           ? `<ul class="issues"><li class="${compLoadError ? 'error' : 'info'}"><span>${esc(compLoadError || 'Načítám soupisky a rozlosování…')}</span></li></ul>`
           : ''
       }
+      <div class="comp-search">
+        <input type="search" data-comp-search autocomplete="off" enterkeyhint="search" aria-label="Hledat soutěž"
+          placeholder="Hledat soutěž, např. KP II B Jm" aria-controls="compHits">
+        <div class="comp-hits" id="compHits" aria-live="polite"></div>
+      </div>
       <div class="grid two">
         <label class="field"><span>Soutěž</span><select data-chg="comp">${compOpts}</select></label>
         ${roundField}
@@ -725,6 +730,27 @@ function rosterCard(side, label) {
         : ''
     }
   </div>`;
+}
+
+// ---------- hledání soutěže ----------
+let compHits = [];
+function showCompHits(query) {
+  const box = $('#compHits');
+  if (!box) return;
+  compHits = searchCompetitions(DATA.competitions, query);
+  const region = (x) => REGIONS.find((r) => r.code === x.region && r.code !== 'CR')?.abbr ?? '';
+  box.innerHTML = !query.trim()
+    ? ''
+    : compHits.length
+      ? `<ul class="lok-list">${compHits
+          .map(
+            (x) => `<li><button type="button" data-act="pickComp" data-id="${esc(x.id)}">
+              <b>${esc(standardShort(x) || x.short || x.name)}</b>
+              <span class="muted small-text">${esc(`${x.name}${x.group ? ` ${x.group}` : ''}`)}${region(x) ? ` · ${esc(region(x))}` : ' · celostátní'}</span>
+            </button></li>`,
+          )
+          .join('')}</ul>`
+      : '<p class="muted small-text">Žádná soutěž neodpovídá. Zkus zkratku (KP II), název nebo kraj.</p>';
 }
 
 // ---------- hledání hráče v LOK ----------
@@ -1919,6 +1945,12 @@ view.addEventListener(
   true,
 );
 view.addEventListener('keydown', (e) => {
+  // Enter v hledání soutěže vybere první nalezenou
+  if (e.key === 'Enter' && e.target instanceof HTMLElement && 'compSearch' in e.target.dataset) {
+    e.preventDefault();
+    $('#compHits [data-act="pickComp"]')?.click();
+    return;
+  }
   if (e.key !== 'Enter' && e.key !== ' ') return;
   const el = e.target;
   if (!(el instanceof HTMLElement) || !el.matches('[data-act][role=button], [data-act][role=checkbox]')) return;
@@ -2259,6 +2291,18 @@ view.addEventListener('click', (e) => {
       const res = $(`[data-lok-res="${side}"]`);
       if (res) res.innerHTML = `<p class="lok-chosen">Vybráno: <b>${esc(p.name)}</b> (LOK ${p.id}). Doplň pořadí na soupisce a typ hráče a přidej ho do sestavy.</p>`;
       $(`[data-m="no"]`, box)?.focus();
+      return;
+    }
+    case 'pickComp': {
+      if (el.dataset.id !== S.compId) {
+        resetCompetition(el.dataset.id);
+        compFailed = null;
+        save();
+      }
+      compHits = [];
+      renderView();
+      // kola se u nestažené soutěže teprve načítají: kurzor zatím na výběr soutěže
+      ($('select[data-chg="round"]') ?? $('select[data-chg="comp"]'))?.focus();
       return;
     }
     case 'openBoard': {
@@ -2632,6 +2676,7 @@ view.addEventListener('input', (e) => {
     if (el.dataset.add === 'url') syncUrlUi();
     return;
   }
+  if ('compSearch' in el.dataset) return showCompHits(el.value);
   if (el.dataset.lok) {
     clearTimeout(lokTimer);
     lokTimer = setTimeout(() => showLokResults(el.dataset.lok, el.value), 120);
