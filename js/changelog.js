@@ -7,6 +7,11 @@ export const CHANGES = [
   {
     date: '2026-12-02',
     items: [
+      '<b>Výsledky nezmizí omylem:</b> když změna sestavy posune hráče a smaže tím zadané výsledky, aplikace to napíše a nabídne <b>Vrátit</b>. Vrátit jde i smazaný podpis.',
+      '<b>Hledání soutěže:</b> nad výběrem soutěže je pole, kam stačí napsat třeba „kp ii b jm“ nebo „přebor ústecký“.',
+      '<b>Výstup na telefonu:</b> tlačítka Stáhnout PDF a Odeslat jsou dole na dosah palce, loga jsou sbalená (rozbalí se klepnutím).',
+      'Nižší hlavička na telefonu, víc místa pro zápis. Krok, kterým už jsi prošel a něco v něm chybí, má v liště červený vykřičník.',
+      'Rychlejší první spuštění na mobilních datech a lepší kontrast šedého a zeleného textu.',
       '<b>Hotové kroky mají fajfku:</b> v liště nahoře je u kroku zelené ✓, když v něm nic nechybí, takže je hned vidět, kde ještě něco doplnit.',
       'Na telefonu je tlačítko <b>Pokračovat</b> pořád dole na dosah palce, není potřeba posouvat na konec stránky.',
       '<b>Sestavy na telefonu:</b> Elo je pod jménem hráče, jména se vejdou na jeden řádek a soupiska je kratší.',

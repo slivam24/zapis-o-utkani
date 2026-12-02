@@ -184,6 +184,33 @@ export function compareComps(a, b) {
   );
 }
 
+/**
+ * Hledání soutěže podle zkratky, názvu, skupiny a kraje, bez diakritiky a velikosti písmen.
+ * Každé slovo dotazu musí být začátkem některého slova soutěže („kp ii b jm“ najde KP II B Jihomoravského
+ * kraje, „prebor ust“ krajské přebory Ústeckého). Celá slova mají přednost před začátky, pak pořadí soutěží.
+ */
+export function searchCompetitions(comps, query, { limit = 8 } = {}) {
+  const tokens = fold(query).split(/[^a-z0-9]+/).filter(Boolean);
+  if (!tokens.length) return [];
+  const hits = [];
+  for (const c of comps) {
+    const r = regionByCode(c.region);
+    const text = [standardShort(c), c.short, c.name, c.group, r?.abbr, r && r.code !== 'CR' ? r.name : 'celostatni']
+      .filter(Boolean)
+      .join(' ');
+    const words = fold(text).split(/[^a-z0-9]+/).filter(Boolean);
+    let score = 0;
+    const all = tokens.every((t) => {
+      if (words.includes(t)) return (score += 2);
+      if (words.some((w) => w.startsWith(t))) return (score += 1);
+      return false;
+    });
+    if (all) hits.push({ c, score });
+  }
+  hits.sort((a, b) => b.score - a.score || compareComps(a.c, b.c));
+  return hits.slice(0, limit).map((h) => h.c);
+}
+
 /** Má soutěž ve sdílených datech soupisky? Seznam nese počet družstev, stažená soutěž přímo družstva. */
 export const hasRosters = (comp) => (Array.isArray(comp?.teams) ? comp.teams.length : comp?.teamCount ?? 1) > 0;
 

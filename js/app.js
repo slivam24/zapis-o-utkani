@@ -12,8 +12,7 @@ import { buildPgn, pgnGames } from './pgn.js';
 import { loadLok, searchLok } from './lok.js';
 import { VERSION, newerThan } from './changelog.js';
 import { encodeLink, decodeLink, hasLink } from './link.js';
-import qrcode from './vendor/qrcode.js';
-import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp } from './catalog.js';
+import { REGIONS, groupCompetitions, standardShort, regionCompCount, isFinished as isFinishedComp, searchCompetitions } from './catalog.js';
 import * as P from './profile.js';
 import { icon } from './icons.js';
 
@@ -49,6 +48,7 @@ function rememberTab(id) {
   }
 }
 let tab = 'zapas';
+let maxStep = 0; // nejdál navštívený krok zápisu: kroky před ním s chybou se v liště označí
 // stav panelu Přidat soutěž
 let openBoard = null; // která šachovnice má otevřený výběr výsledku
 let editRow = null; // hráč v sestavě, kterému se upravuje jméno nebo Elo ('home:3')
@@ -242,13 +242,66 @@ function retrySave() {
   if ($('.store-bar')) save();
 }
 
+/** Stav soupisek v hlavičce. Na úzkém telefonu se text zkrátí, celý je v popisku. */
+function showDataStatus() {
+  const el = $('#dataStatus');
+  el.textContent = dataSummary(DATA);
+  el.title = el.textContent;
+}
+
 let toastTimer;
-function toast(msg) {
+/** Krátká hláška dole. S akcí (např. Vrátit) má tlačítko a vydrží déle, ať se na něj dá klepnout. */
+function toast(msg, { action, onAction } = {}) {
   const t = $('#toast');
   t.textContent = msg;
+  if (action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'toast-act';
+    b.textContent = action;
+    b.addEventListener('click', () => {
+      clearTimeout(toastTimer);
+      t.classList.remove('show', 'has-act');
+      onAction();
+    });
+    t.append(b);
+  }
+  t.classList.toggle('has-act', !!action);
   t.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+  toastTimer = setTimeout(() => t.classList.remove('show', 'has-act'), action ? 8000 : 2800);
+}
+
+/**
+ * Výsledek patří dvojici hráčů na šachovnici. Když se změnou sestavy hráči posunou (odebrání hráče,
+ * přidání hráče s nižším pořadím), zadané výsledky na dotčených šachovnicích zmizí. Tady se to pozná
+ * a nabídne se Vrátit, ať o výsledky během utkání nikdo nepřijde omylem.
+ */
+function resultsSnapshot() {
+  const codes = {};
+  for (let b = 1; b <= boards(); b++) if (S.results?.[b]) codes[b] = L.boardResult(S, b);
+  return { codes, home: [...S.home.lineup], away: [...S.away.lineup], results: structuredClone(S.results ?? {}) };
+}
+function warnLostResults(snap) {
+  const lost = Object.keys(snap.codes)
+    .map(Number)
+    .filter((b) => snap.codes[b] && L.boardResult(S, b) !== snap.codes[b]);
+  if (!lost.length) return;
+  const msg =
+    lost.length === 1
+      ? `Změnou sestavy zmizel výsledek na ${lost[0]}. šachovnici.`
+      : `Změnou sestavy zmizely výsledky na šachovnicích ${lost.join(', ')}.`;
+  toast(msg, {
+    action: 'Vrátit',
+    onAction: () => {
+      S.home.lineup = snap.home;
+      S.away.lineup = snap.away;
+      S.results = snap.results;
+      save();
+      renderView();
+      toast('Sestava i výsledky jsou zpátky.');
+    },
+  });
 }
 
 function setPath(obj, path, value) {
@@ -528,6 +581,11 @@ function viewZapas() {
           ? `<ul class="issues"><li class="${compLoadError ? 'error' : 'info'}"><span>${esc(compLoadError || 'Načítám soupisky a rozlosování…')}</span></li></ul>`
           : ''
       }
+      <div class="comp-search">
+        <input type="search" data-comp-search autocomplete="off" enterkeyhint="search" aria-label="Hledat soutěž"
+          placeholder="Hledat soutěž, např. KP II B Jm" aria-controls="compHits">
+        <div class="comp-hits" id="compHits" aria-live="polite"></div>
+      </div>
       <div class="grid two">
         <label class="field"><span>Soutěž</span><select data-chg="comp">${compOpts}</select></label>
         ${roundField}
@@ -608,7 +666,7 @@ function rosterCard(side, label) {
         const off = !on && full;
         return `<div class="pl ${on ? 'sel' : ''} ${off ? 'off' : ''}" data-act="toggle" data-side="${side}" data-no="${p.no}"
           role="checkbox" aria-checked="${on}" ${off ? 'aria-disabled="true"' : ''} tabindex="0">
-          <input type="checkbox" ${on ? 'checked' : ''} ${off ? 'disabled' : ''} tabindex="-1" aria-hidden="true">
+          <span class="cb" aria-hidden="true"></span>
           <div class="nm"><span class="no">${p.no}.</span> ${esc(p.name)}${typeBadges(p.types)}</div>
           <div class="r">${esc(L.ratingSummary(p) || '–')}</div>
         </div>`;
@@ -679,6 +737,27 @@ function rosterCard(side, label) {
         : ''
     }
   </div>`;
+}
+
+// ---------- hledání soutěže ----------
+let compHits = [];
+function showCompHits(query) {
+  const box = $('#compHits');
+  if (!box) return;
+  compHits = searchCompetitions(DATA.competitions, query);
+  const region = (x) => REGIONS.find((r) => r.code === x.region && r.code !== 'CR')?.abbr ?? '';
+  box.innerHTML = !query.trim()
+    ? ''
+    : compHits.length
+      ? `<ul class="lok-list">${compHits
+          .map(
+            (x) => `<li><button type="button" data-act="pickComp" data-id="${esc(x.id)}">
+              <b>${esc(standardShort(x) || x.short || x.name)}</b>
+              <span class="muted small-text">${esc(`${x.name}${x.group ? ` ${x.group}` : ''}`)}${region(x) ? ` · ${esc(region(x))}` : ' · celostátní'}</span>
+            </button></li>`,
+          )
+          .join('')}</ul>`
+      : '<p class="muted small-text">Žádná soutěž neodpovídá. Zkus zkratku (KP II), název nebo kraj.</p>';
 }
 
 // ---------- hledání hráče v LOK ----------
@@ -952,9 +1031,11 @@ function styleCard() {
   </div>`;
 }
 
+let logosOpen = false; // rozbalená loga ve Výstupu (přežije překreslení po zaškrtnutí)
 function logosCard() {
   const flags = L.logoFlags(S);
   const img = logoImages();
+  const onCount = ['svaz', 'kraj', 'home', 'away'].filter((slot) => flags[slot] && img[slot]).length;
   const row = (slot, title, sub, { canUpload = true } = {}) => {
     const has = !!img[slot];
     const on = flags[slot] && has;
@@ -975,8 +1056,10 @@ function logosCard() {
       }
     </div>`;
   };
-  return `<div class="card">
-    <h2>Loga v zápisu</h2>
+  return `<details class="card logos-card" ${logosOpen ? 'open' : ''}>
+    <summary><h2>Loga v zápisu</h2><span class="muted small-text">${
+      onCount ? `v zápisu ${onCount} ${onCount === 1 ? 'logo' : onCount < 5 ? 'loga' : 'log'}` : 'bez log'
+    }</span></summary>
     <p class="muted small-text">Zaškrtnutá loga se vykreslí do zápisu. Logo krajského svazu a loga družstev si zařízení pamatuje, příště se doplní samo.</p>
     <div class="logos">
       ${row('svaz', 'Šachový svaz ČR', '', { canUpload: false })}
@@ -984,7 +1067,7 @@ function logosCard() {
       ${row('home', 'Domácí', S.home.team)}
       ${row('away', 'Hosté', S.away.team)}
     </div>
-  </div>`;
+  </details>`;
 }
 
 /** Zmenší nahraný obrázek na nejvýš 400 px a vrátí ho jako data URL (PNG kvůli průhlednosti). */
@@ -1072,6 +1155,11 @@ function viewVystup() {
       <div class="preview ${feature('fullscreen') ? 'zoomable' : ''}" id="preview" ${feature('fullscreen') ? 'data-act="fullscreen" data-mode="zapis" title="Klepnutím zobrazíš na celou obrazovku"' : ''}>
         <p class="muted">Vykresluji…</p></div>
     </div>
+  </div>
+  <div class="actions step-nav vy-nav">
+    <button class="btn secondary back" data-act="go" data-tab="zaver" type="button" aria-label="Zpět na závěr a podpisy">←<span class="lbl"> Zpět</span></button>
+    ${feature('mail') ? '<button class="btn secondary" type="button" data-act="mail">Odeslat</button>' : ''}
+    <button class="btn" type="button" data-act="pdf">Stáhnout PDF</button>
   </div>`;
 }
 
@@ -1387,6 +1475,7 @@ let lastStep = 'zapas';
 
 // ---------- vykreslení ----------
 function renderSteps() {
+  maxStep = Math.max(maxStep, TABS.findIndex(([id]) => id === tab));
   const items = TABS.map(
     ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n" data-n="${i + 1}">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span><span class="sr-only done-sr"></span></button>`,
   ).join('');
@@ -1408,16 +1497,20 @@ function markSteps() {
     return;
   }
   let prevDone = true;
-  for (const btn of stepsEl.querySelectorAll('button[data-tab]')) {
+  [...stepsEl.querySelectorAll('button[data-tab]')].forEach((btn, idx) => {
     const id = btn.dataset.tab;
-    const done = prevDone && id !== 'vystup' && !issues.some((i) => i.level === 'error' && i.tab === id);
+    const hasError = issues.some((i) => i.level === 'error' && i.tab === id);
+    const done = prevDone && id !== 'vystup' && !hasError;
     prevDone = done;
+    // krok, kterým už člověk prošel a zůstala v něm chyba: červené číslo, ať se na něj nezapomene
+    const missed = hasError && idx < maxStep && id !== tab;
     btn.classList.toggle('done', done);
+    btn.classList.toggle('missed', missed);
     const n = btn.querySelector('.n');
-    if (n) n.textContent = done ? '✓' : n.dataset.n;
+    if (n) n.textContent = done ? '✓' : missed ? '!' : n.dataset.n;
     const sr = btn.querySelector('.done-sr');
-    if (sr) sr.textContent = done ? ' (hotovo)' : '';
-  }
+    if (sr) sr.textContent = done ? ' (hotovo)' : missed ? ' (něco chybí)' : '';
+  });
 }
 
 function renderView({ keepScroll = true } = {}) {
@@ -1644,8 +1737,15 @@ function openSignPad(key, title, name) {
   initPad($('canvas', m), key);
 }
 
+// Knihovna na QR kód (57 kB) je potřeba jen pro podpis na telefonu: načte se až tady, ne při startu.
+let qrcode = null;
 async function showQr() {
   if (typeof CompressionStream === 'undefined') return toast('Tento prohlížeč QR kód nevytvoří, zkus jiný.');
+  try {
+    qrcode ??= (await import('./vendor/qrcode.js')).default;
+  } catch {
+    return toast('QR kód se nepodařilo načíst. Zkus to znovu s internetem.');
+  }
   const issues = L.validate(S, comp()).filter((i) => i.level === 'error' && i.tab !== 'zaver');
   const base = `${location.origin}${location.pathname}`;
   // soutěž ze sdílených dat jde krátce (telefon má stejné soupisky), jinak celý zápis
@@ -1699,7 +1799,7 @@ async function openFromLink() {
     // soupisky se liší: nejdřív zkusit stáhnout aktuální, pak teprve ohlásit chybu
     try {
       DATA = await refreshData();
-      $('#dataStatus').textContent = dataSummary(DATA);
+      showDataStatus();
       m = await decodeLink(hash, { competitions: DATA.competitions, prepare: (id) => ensureComp(DATA, id, { fresh: true }) });
     } catch (e2) {
       alert(e2.code === 'roster' || !e2.message ? e.message : e2.message);
@@ -1735,6 +1835,9 @@ function prubehHtml() {
   const away = L.sortedLineup(S.away.lineup);
   const t = L.totals(S, b);
   const lead = t.home > t.away ? 'home' : t.away > t.home ? 'away' : 'draw';
+  // na telefonu se Elo píše krátce jako v kroku Výsledky ('1930 / 1894'), plný popis se nevejde
+  const ratings = L.ratingColumns([...home, ...away]);
+  const short = (p) => ratings.map((r) => p[r.key] || '–').join(' / ');
   const rows = [];
   for (let i = 1; i <= b; i++) {
     const code = L.boardResult(S, i);
@@ -1745,7 +1848,9 @@ function prubehHtml() {
       return `<span class="pl-side ${side}"><span class="nm"><span class="dot ${w ? 'w' : 'b'}"></span><span class="t${
         p ? '' : ' muted'
       }">${p ? esc(p.name) : 'neobsazeno'}</span></span>${
-        elo ? `<span class="sub">${esc(/^\d+$/.test(elo) ? `Elo ${elo}` : elo)}</span>` : ''
+        elo
+          ? `<span class="sub"><span class="long">${esc(/^\d+$/.test(elo) ? `Elo ${elo}` : elo)}</span><span class="short">${esc(short(p))}</span></span>`
+          : ''
       }</span>`;
     };
     const rno = (p) => `<span class="rno" ${p ? 'title="Pořadí na soupisce"' : ''}>${p ? esc(p.no) : ''}</span>`;
@@ -1856,7 +1961,20 @@ document.addEventListener('keydown', (e) => {
 });
 // Řádky soupisky a šachovnice nejsou tlačítka, ale ovládají se stejně: Enter nebo mezerník.
 // Po překreslení zůstane zaměřený tentýž řádek, ať se dá pokračovat klávesnicí.
+view.addEventListener(
+  'toggle',
+  (e) => {
+    if (e.target.classList?.contains('logos-card')) logosOpen = e.target.open;
+  },
+  true,
+);
 view.addEventListener('keydown', (e) => {
+  // Enter v hledání soutěže vybere první nalezenou
+  if (e.key === 'Enter' && e.target instanceof HTMLElement && 'compSearch' in e.target.dataset) {
+    e.preventDefault();
+    $('#compHits [data-act="pickComp"]')?.click();
+    return;
+  }
   if (e.key !== 'Enter' && e.key !== ' ') return;
   const el = e.target;
   if (!(el instanceof HTMLElement) || !el.matches('[data-act][role=button], [data-act][role=checkbox]')) return;
@@ -2075,6 +2193,7 @@ async function sendMail() {
 }
 
 function newMatch() {
+  maxStep = 0;
   S = L.newMatch();
   S.logos = P.defaultLogoFlags(profile());
   S.compId = DATA.competitions[0]?.id ?? '';
@@ -2090,6 +2209,11 @@ view.addEventListener('click', (e) => {
   if (!el) return;
   const a = el.dataset.act;
   const side = el.dataset.side;
+  // změny sestavy: po dokončení obsluhy zkontrolovat, jestli nezmizely výsledky
+  if (a === 'toggle' || a === 'rm' || a === 'addManual') {
+    const snap = resultsSnapshot();
+    queueMicrotask(() => warnLostResults(snap));
+  }
   switch (a) {
     case 'go':
       return goTo(el.dataset.tab);
@@ -2194,6 +2318,18 @@ view.addEventListener('click', (e) => {
       $(`[data-m="no"]`, box)?.focus();
       return;
     }
+    case 'pickComp': {
+      if (el.dataset.id !== S.compId) {
+        resetCompetition(el.dataset.id);
+        compFailed = null;
+        save();
+      }
+      compHits = [];
+      renderView();
+      // kola se u nestažené soutěže teprve načítají: kurzor zatím na výběr soutěže
+      ($('select[data-chg="round"]') ?? $('select[data-chg="comp"]'))?.focus();
+      return;
+    }
     case 'openBoard': {
       const b = Number(el.dataset.b);
       openBoard = openBoard === b ? null : b;
@@ -2219,8 +2355,19 @@ view.addEventListener('click', (e) => {
       return;
     }
     case 'clearSig': {
-      setSig(el.dataset.key, '');
-      return renderView();
+      const key = el.dataset.key;
+      const old = S.sig?.[key];
+      setSig(key, '');
+      renderView();
+      if (old)
+        toast('Podpis je smazaný.', {
+          action: 'Vrátit',
+          onAction: () => {
+            setSig(key, old);
+            renderView();
+          },
+        });
+      return;
     }
     case 'signOpen':
       return openSignPad(el.dataset.key, el.dataset.title, el.dataset.name);
@@ -2374,7 +2521,7 @@ view.addEventListener('click', (e) => {
       DATA = reloadUserComps();
       if (S.compId === id) resetCompetition(DATA.competitions[0]?.id ?? '');
       save();
-      $('#dataStatus').textContent = dataSummary(DATA);
+      showDataStatus();
       toast('Soutěž odebraná.');
       return renderView();
     }
@@ -2408,7 +2555,7 @@ async function attachRounds(files) {
   S.compId = updated.id;
   S.round = '';
   save();
-  $('#dataStatus').textContent = dataSummary(DATA);
+  showDataStatus();
   return { comp: updated, rounds: rounds.length };
 }
 
@@ -2444,7 +2591,7 @@ async function loadNewCompetition(files) {
     S.away = { team: '', lineup: [], captain: '' };
     S.results = {};
     save();
-    $('#dataStatus').textContent = dataSummary(DATA);
+    showDataStatus();
     const players = comp.teams.reduce((n, t) => n + t.players.length, 0);
     addComp = {
       ...addComp,
@@ -2554,6 +2701,7 @@ view.addEventListener('input', (e) => {
     if (el.dataset.add === 'url') syncUrlUi();
     return;
   }
+  if ('compSearch' in el.dataset) return showCompHits(el.value);
   if (el.dataset.lok) {
     clearTimeout(lokTimer);
     lokTimer = setTimeout(() => showLokResults(el.dataset.lok, el.value), 120);
@@ -2712,7 +2860,7 @@ $('#btnRefresh').addEventListener('click', async (e) => {
     DATA = await refreshData();
     compFailed = null;
     await loadCompData(S.compId, { fresh: true });
-    $('#dataStatus').textContent = dataSummary(DATA);
+    showDataStatus();
     toast(compLoadError || 'Soupisky jsou aktuální.');
     renderView();
     prefetchMyRegion();
@@ -2813,7 +2961,7 @@ async function init() {
   await openFromLink();
   // výchozí soutěž jen pro nový zápis; zápis z archivu nebo z QR kódu si nese vlastní údaje o soutěži
   if (!DATA.competitions.some((c) => c.id === S.compId) && !S.compInfo) S.compId = DATA.competitions[0]?.id ?? '';
-  $('#dataStatus').textContent = dataSummary(DATA);
+  showDataStatus();
   renderAll({ keepScroll: false });
   checkNews();
   prefetchMyRegion();

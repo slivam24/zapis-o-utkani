@@ -10,6 +10,28 @@
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Moduly a seznam soutěží se stahují hned se stránkou, ne až postupně podle importů (rychlejší start na mobilu).
+       Seznam modulů hlídá test v tests/preload.test.mjs. -->
+  <link rel="preload" href="data/index.json" as="fetch" crossorigin>
+  <link rel="modulepreload" href="js/app.js">
+  <link rel="modulepreload" href="js/archive.js">
+  <link rel="modulepreload" href="js/catalog.js">
+  <link rel="modulepreload" href="js/changelog.js">
+  <link rel="modulepreload" href="js/data.js">
+  <link rel="modulepreload" href="js/icons.js">
+  <link rel="modulepreload" href="js/link.js">
+  <link rel="modulepreload" href="js/logic.js">
+  <link rel="modulepreload" href="js/lok.js">
+  <link rel="modulepreload" href="js/pages.js">
+  <link rel="modulepreload" href="js/parse.js">
+  <link rel="modulepreload" href="js/pdf.js">
+  <link rel="modulepreload" href="js/pgn.js">
+  <link rel="modulepreload" href="js/profile.js">
+  <link rel="modulepreload" href="js/render-sscr.js">
+  <link rel="modulepreload" href="js/render.js">
+  <link rel="modulepreload" href="js/sources.js">
+  <link rel="modulepreload" href="js/store.js">
+  <link rel="modulepreload" href="js/xlsx.js">
 </head>
 <body>
   <header class="top">
