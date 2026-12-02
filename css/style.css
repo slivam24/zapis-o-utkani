@@ -104,6 +104,7 @@ p { margin: .3rem 0 .7rem; }
 /* krok bez chyb: zelená fajfka místo čísla */
 .steps button.done .n { background: var(--ok-bg); color: var(--ok); font-weight: 800; }
 .steps button.done.active .n { background: var(--ok); color: #fff; }
+.steps button.missed .n { background: var(--err); color: #fff; font-weight: 800; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
   clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
@@ -692,11 +693,13 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
 @media (max-width: 520px) {
   .ui-menu .ui-label { display: none; }
   /* hlavička na telefonu ve dvou řádcích: název a tlačítka, pod tím stav soupisek */
-  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; row-gap: .1rem; }
-  .brand-wrap { display: contents; }
+  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: .2rem; row-gap: 0; }
+  .brand-wrap, .data-line { display: contents; }
   .brand { grid-column: 1; grid-row: 1; white-space: nowrap; }
-  .top-right { grid-column: 2; grid-row: 1; gap: .3rem; }
-  .data-line { grid-column: 1 / -1; grid-row: 2; }
+  .data-status { grid-column: 1; grid-row: 2; font-size: .72rem; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #btnRefresh { grid-column: 2; grid-row: 1 / 3; }
+  .top-right { grid-column: 3; grid-row: 1 / 3; gap: .3rem; }
+  .top { padding-top: calc(.35rem + env(safe-area-inset-top)); padding-bottom: .35rem; }
   .top .btn.small { padding: .3rem .55rem; }
   .ui-menu summary { padding: .3rem .5rem; }
   #btnNew .long { display: none; }

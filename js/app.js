@@ -49,6 +49,7 @@ function rememberTab(id) {
   }
 }
 let tab = 'zapas';
+let maxStep = 0; // nejdál navštívený krok zápisu: kroky před ním s chybou se v liště označí
 // stav panelu Přidat soutěž
 let openBoard = null; // která šachovnice má otevřený výběr výsledku
 let editRow = null; // hráč v sestavě, kterému se upravuje jméno nebo Elo ('home:3')
@@ -240,6 +241,13 @@ function askPersistentStorage() {
 /** Po uvolnění místa (smazání z archivu) zkusit rozpracovaný zápis uložit znovu. */
 function retrySave() {
   if ($('.store-bar')) save();
+}
+
+/** Stav soupisek v hlavičce. Na úzkém telefonu se text zkrátí, celý je v popisku. */
+function showDataStatus() {
+  const el = $('#dataStatus');
+  el.textContent = dataSummary(DATA);
+  el.title = el.textContent;
 }
 
 let toastTimer;
@@ -1468,6 +1476,7 @@ let lastStep = 'zapas';
 
 // ---------- vykreslení ----------
 function renderSteps() {
+  maxStep = Math.max(maxStep, TABS.findIndex(([id]) => id === tab));
   const items = TABS.map(
     ([id, label, short], i) => `<button type="button" data-act="go" data-tab="${id}" class="${tab === id ? 'active' : ''}" ${tab === id ? 'aria-current="step"' : ''}><span class="n" data-n="${i + 1}">${i + 1}</span><span class="l">${label}</span><span class="s">${short}</span><span class="sr-only done-sr"></span></button>`,
   ).join('');
@@ -1489,16 +1498,20 @@ function markSteps() {
     return;
   }
   let prevDone = true;
-  for (const btn of stepsEl.querySelectorAll('button[data-tab]')) {
+  [...stepsEl.querySelectorAll('button[data-tab]')].forEach((btn, idx) => {
     const id = btn.dataset.tab;
-    const done = prevDone && id !== 'vystup' && !issues.some((i) => i.level === 'error' && i.tab === id);
+    const hasError = issues.some((i) => i.level === 'error' && i.tab === id);
+    const done = prevDone && id !== 'vystup' && !hasError;
     prevDone = done;
+    // krok, kterým už člověk prošel a zůstala v něm chyba: červené číslo, ať se na něj nezapomene
+    const missed = hasError && idx < maxStep && id !== tab;
     btn.classList.toggle('done', done);
+    btn.classList.toggle('missed', missed);
     const n = btn.querySelector('.n');
-    if (n) n.textContent = done ? '✓' : n.dataset.n;
+    if (n) n.textContent = done ? '✓' : missed ? '!' : n.dataset.n;
     const sr = btn.querySelector('.done-sr');
-    if (sr) sr.textContent = done ? ' (hotovo)' : '';
-  }
+    if (sr) sr.textContent = done ? ' (hotovo)' : missed ? ' (něco chybí)' : '';
+  });
 }
 
 function renderView({ keepScroll = true } = {}) {
@@ -1780,7 +1793,7 @@ async function openFromLink() {
     // soupisky se liší: nejdřív zkusit stáhnout aktuální, pak teprve ohlásit chybu
     try {
       DATA = await refreshData();
-      $('#dataStatus').textContent = dataSummary(DATA);
+      showDataStatus();
       m = await decodeLink(hash, { competitions: DATA.competitions, prepare: (id) => ensureComp(DATA, id, { fresh: true }) });
     } catch (e2) {
       alert(e2.code === 'roster' || !e2.message ? e.message : e2.message);
@@ -2169,6 +2182,7 @@ async function sendMail() {
 }
 
 function newMatch() {
+  maxStep = 0;
   S = L.newMatch();
   S.logos = P.defaultLogoFlags(profile());
   S.compId = DATA.competitions[0]?.id ?? '';
@@ -2496,7 +2510,7 @@ view.addEventListener('click', (e) => {
       DATA = reloadUserComps();
       if (S.compId === id) resetCompetition(DATA.competitions[0]?.id ?? '');
       save();
-      $('#dataStatus').textContent = dataSummary(DATA);
+      showDataStatus();
       toast('Soutěž odebraná.');
       return renderView();
     }
@@ -2530,7 +2544,7 @@ async function attachRounds(files) {
   S.compId = updated.id;
   S.round = '';
   save();
-  $('#dataStatus').textContent = dataSummary(DATA);
+  showDataStatus();
   return { comp: updated, rounds: rounds.length };
 }
 
@@ -2566,7 +2580,7 @@ async function loadNewCompetition(files) {
     S.away = { team: '', lineup: [], captain: '' };
     S.results = {};
     save();
-    $('#dataStatus').textContent = dataSummary(DATA);
+    showDataStatus();
     const players = comp.teams.reduce((n, t) => n + t.players.length, 0);
     addComp = {
       ...addComp,
@@ -2835,7 +2849,7 @@ $('#btnRefresh').addEventListener('click', async (e) => {
     DATA = await refreshData();
     compFailed = null;
     await loadCompData(S.compId, { fresh: true });
-    $('#dataStatus').textContent = dataSummary(DATA);
+    showDataStatus();
     toast(compLoadError || 'Soupisky jsou aktuální.');
     renderView();
     prefetchMyRegion();
@@ -2936,7 +2950,7 @@ async function init() {
   await openFromLink();
   // výchozí soutěž jen pro nový zápis; zápis z archivu nebo z QR kódu si nese vlastní údaje o soutěži
   if (!DATA.competitions.some((c) => c.id === S.compId) && !S.compInfo) S.compId = DATA.competitions[0]?.id ?? '';
-  $('#dataStatus').textContent = dataSummary(DATA);
+  showDataStatus();
   renderAll({ keepScroll: false });
   checkNews();
   prefetchMyRegion();
