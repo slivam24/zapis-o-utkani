@@ -459,6 +459,7 @@ body.ov-open { overflow: hidden; }
 .pr-boards .pl-side { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .6em; min-width: 0; }
 .pr-boards .pl-side.a { flex-direction: row-reverse; text-align: right; }
 .pr-boards .pl-side .nm { flex: 0 1 auto; }
+.pr-boards .sub .short { display: none; }
 .pr-boards .nm { display: flex; align-items: center; gap: .45rem; min-width: 0; font-weight: 700; }
 .pr-boards .pl-side.a .nm { flex-direction: row-reverse; }
 .pr-boards .nm .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -493,6 +494,14 @@ body.ov-open { overflow: hidden; }
   .pr-boards .dot { margin-top: .3em; }
   .pr-boards .nm .t { white-space: normal; overflow-wrap: break-word; }
   .pr-boards .rchip { min-width: 3.6em; font-size: .9em; }
+  /* Elo pod jménem se na úzkém sloupci zalomí; se zalamováním flexboxu by širší řádek přetekl
+     doprava i se jménem hostů přes číslo pořadí */
+  .pr.stacked .pl-side { flex-wrap: nowrap; }
+  .pr-boards .sub { white-space: normal; max-width: 100%; }
+  .pr-boards .sub .long { display: none; }
+  .pr-boards .sub .short { display: inline; }
+  .pr.stacked .sub { padding-left: 0; }
+  .pr.stacked .pl-side.a .sub { padding-right: 0; }
 }
 
 /* přepínač zobrazení v hlavičce */

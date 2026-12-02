@@ -1835,6 +1835,9 @@ function prubehHtml() {
   const away = L.sortedLineup(S.away.lineup);
   const t = L.totals(S, b);
   const lead = t.home > t.away ? 'home' : t.away > t.home ? 'away' : 'draw';
+  // na telefonu se Elo píše krátce jako v kroku Výsledky ('1930 / 1894'), plný popis se nevejde
+  const ratings = L.ratingColumns([...home, ...away]);
+  const short = (p) => ratings.map((r) => p[r.key] || '–').join(' / ');
   const rows = [];
   for (let i = 1; i <= b; i++) {
     const code = L.boardResult(S, i);
@@ -1845,7 +1848,9 @@ function prubehHtml() {
       return `<span class="pl-side ${side}"><span class="nm"><span class="dot ${w ? 'w' : 'b'}"></span><span class="t${
         p ? '' : ' muted'
       }">${p ? esc(p.name) : 'neobsazeno'}</span></span>${
-        elo ? `<span class="sub">${esc(/^\d+$/.test(elo) ? `Elo ${elo}` : elo)}</span>` : ''
+        elo
+          ? `<span class="sub"><span class="long">${esc(/^\d+$/.test(elo) ? `Elo ${elo}` : elo)}</span><span class="short">${esc(short(p))}</span></span>`
+          : ''
       }</span>`;
     };
     const rno = (p) => `<span class="rno" ${p ? 'title="Pořadí na soupisce"' : ''}>${p ? esc(p.no) : ''}</span>`;
