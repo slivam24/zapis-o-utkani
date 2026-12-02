@@ -656,10 +656,18 @@ body.ov-open { overflow: hidden; }
 
 #toast {
   position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translate(-50%, 20px);
-  background: #111827; color: #fff; padding: .7rem 1.1rem; border-radius: 999px; opacity: 0; pointer-events: none;
-  transition: .25s; max-width: 90vw; z-index: 20; font-weight: 600;
+  background: #111827; color: #fff; padding: .7rem 1.1rem; border-radius: 16px; opacity: 0; pointer-events: none;
+  /* šířka podle textu, ne podle poloviny obrazovky (left: 50% by delší hlášku stáhlo do úzkého sloupce) */
+  transition: .25s; width: max-content; max-width: min(calc(100vw - 2rem), 32rem); z-index: 20; font-weight: 600;
 }
 #toast.show { opacity: 1; transform: translate(-50%, 0); }
+#toast.has-act { pointer-events: auto; display: flex; align-items: center; gap: .9rem; padding-right: .6rem; }
+#toast.has-act:not(.show) { pointer-events: none; }
+.toast-act {
+  flex: 0 0 auto; font: inherit; font-weight: 800; color: #93c5fd; background: rgba(255, 255, 255, .1); border: 0;
+  border-radius: 999px; padding: .35rem .9rem; min-height: 40px; cursor: pointer;
+}
+.toast-act:hover { background: rgba(255, 255, 255, .2); }
 details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
 
 @media (prefers-color-scheme: dark) {

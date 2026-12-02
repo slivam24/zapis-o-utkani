@@ -243,12 +243,58 @@ function retrySave() {
 }
 
 let toastTimer;
-function toast(msg) {
+/** Krátká hláška dole. S akcí (např. Vrátit) má tlačítko a vydrží déle, ať se na něj dá klepnout. */
+function toast(msg, { action, onAction } = {}) {
   const t = $('#toast');
   t.textContent = msg;
+  if (action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'toast-act';
+    b.textContent = action;
+    b.addEventListener('click', () => {
+      clearTimeout(toastTimer);
+      t.classList.remove('show', 'has-act');
+      onAction();
+    });
+    t.append(b);
+  }
+  t.classList.toggle('has-act', !!action);
   t.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+  toastTimer = setTimeout(() => t.classList.remove('show', 'has-act'), action ? 8000 : 2800);
+}
+
+/**
+ * Výsledek patří dvojici hráčů na šachovnici. Když se změnou sestavy hráči posunou (odebrání hráče,
+ * přidání hráče s nižším pořadím), zadané výsledky na dotčených šachovnicích zmizí. Tady se to pozná
+ * a nabídne se Vrátit, ať o výsledky během utkání nikdo nepřijde omylem.
+ */
+function resultsSnapshot() {
+  const codes = {};
+  for (let b = 1; b <= boards(); b++) if (S.results?.[b]) codes[b] = L.boardResult(S, b);
+  return { codes, home: [...S.home.lineup], away: [...S.away.lineup], results: structuredClone(S.results ?? {}) };
+}
+function warnLostResults(snap) {
+  const lost = Object.keys(snap.codes)
+    .map(Number)
+    .filter((b) => snap.codes[b] && L.boardResult(S, b) !== snap.codes[b]);
+  if (!lost.length) return;
+  const msg =
+    lost.length === 1
+      ? `Změnou sestavy zmizel výsledek na ${lost[0]}. šachovnici.`
+      : `Změnou sestavy zmizely výsledky na šachovnicích ${lost.join(', ')}.`;
+  toast(msg, {
+    action: 'Vrátit',
+    onAction: () => {
+      S.home.lineup = snap.home;
+      S.away.lineup = snap.away;
+      S.results = snap.results;
+      save();
+      renderView();
+      toast('Sestava i výsledky jsou zpátky.');
+    },
+  });
 }
 
 function setPath(obj, path, value) {
@@ -2090,6 +2136,11 @@ view.addEventListener('click', (e) => {
   if (!el) return;
   const a = el.dataset.act;
   const side = el.dataset.side;
+  // změny sestavy: po dokončení obsluhy zkontrolovat, jestli nezmizely výsledky
+  if (a === 'toggle' || a === 'rm' || a === 'addManual') {
+    const snap = resultsSnapshot();
+    queueMicrotask(() => warnLostResults(snap));
+  }
   switch (a) {
     case 'go':
       return goTo(el.dataset.tab);
@@ -2219,8 +2270,19 @@ view.addEventListener('click', (e) => {
       return;
     }
     case 'clearSig': {
-      setSig(el.dataset.key, '');
-      return renderView();
+      const key = el.dataset.key;
+      const old = S.sig?.[key];
+      setSig(key, '');
+      renderView();
+      if (old)
+        toast('Podpis je smazaný.', {
+          action: 'Vrátit',
+          onAction: () => {
+            setSig(key, old);
+            renderView();
+          },
+        });
+      return;
     }
     case 'signOpen':
       return openSignPad(el.dataset.key, el.dataset.title, el.dataset.name);
