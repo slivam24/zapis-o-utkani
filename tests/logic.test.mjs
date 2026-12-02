@@ -132,6 +132,22 @@ test('kompletní zápis bez chyb', () => {
   assert.deepEqual(validate(s, { boards: 8 }, { forFinal: true }), []);
 });
 
+test('kontrola: chybějící podpisy a kapitáni v jednom řádku', () => {
+  const s = match([1, 2, 3, 4, 5, 6, 7, 8], [1, 2, 3, 4, 5, 6, 7, 8]);
+  for (let b = 1; b <= 8; b++) setBoardResult(s, b, 'D');
+  s.home.captain = '';
+  s.away.captain = '';
+  s.sig = { ref: 'x' };
+  const texts = validate(s, { boards: 8 }, { forFinal: true }).map((i) => i.text);
+  assert.ok(texts.includes('Chybí jméno kapitána domácích a hostů.'), texts.join(' | '));
+  assert.ok(texts.includes('Chybí podpis kapitána domácích a kapitána hostů.'), texts.join(' | '));
+  s.sig = {};
+  s.away.captain = 'Novák Jan';
+  const t2 = validate(s, { boards: 8 }, { forFinal: true }).map((i) => i.text);
+  assert.ok(t2.includes('Chybí jméno kapitána domácích.'));
+  assert.ok(t2.includes('Chybí podpis kapitána domácích, rozhodčího a kapitána hostů.'));
+});
+
 test('výchozí kapitán: hráč typu K, jinak hlavička soupisky', () => {
   assert.equal(defaultCaptain({ captain: 'Jan Novák', players: [p(1, ['K'], 'Novak, Jan')] }), 'Novak, Jan');
   assert.equal(defaultCaptain({ captain: 'Michael Pospíchal', players: [p(1)] }), 'Michael Pospíchal');

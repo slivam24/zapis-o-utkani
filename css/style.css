@@ -279,7 +279,34 @@ ol.lineup { list-style: none; margin: 0 0 .6rem; padding: 0; border: 1px solid v
   flex: 0 0 auto; font: inherit; font-size: .82rem; font-weight: 700; color: inherit; background: transparent;
   border: 1px solid currentColor; border-radius: 999px; padding: .25rem .6rem; min-height: 32px; cursor: pointer; opacity: .9;
 }
-.issues-h { font-size: .9rem; color: var(--muted); margin: .4rem 0 .4rem; }
+/* kontrola zápisu ve Výstupu: upozornění po krocích */
+.issues-sum { margin: 0 0 .7rem; }
+.igroups { display: grid; gap: .6rem; }
+.igroup { border: 1px solid var(--line); border-left: 4px solid var(--warn); border-radius: 10px; overflow: hidden; }
+.igroup.has-error { border-left-color: var(--err); }
+.igroup-h {
+  display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+  padding: .45rem .5rem .45rem .7rem; background: var(--bg);
+}
+.igroup-h h3 { margin: 0; font-size: .95rem; display: flex; align-items: center; gap: .45rem; }
+.igroup-h .n {
+  flex: 0 0 auto; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--line); color: var(--ink);
+  display: inline-flex; align-items: center; justify-content: center; font-size: .78rem; font-weight: 700;
+}
+.igroup .fix {
+  flex: 0 0 auto; font: inherit; font-size: .85rem; font-weight: 700; color: var(--accent); background: var(--card);
+  border: 1px solid var(--accent); border-radius: 999px; padding: .3rem .8rem; min-height: 40px; cursor: pointer;
+}
+:root[data-ui="desktop"] .igroup .fix { min-height: 30px; padding: .2rem .7rem; }
+.ilist { list-style: none; margin: 0; padding: .45rem .7rem .55rem; display: grid; gap: .35rem; font-size: .92rem; }
+.ilist li { display: flex; align-items: flex-start; gap: .5rem; }
+.ilist .ico {
+  flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin-top: .12rem; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 800; line-height: 1;
+}
+.ilist li.error { color: var(--err); font-weight: 600; }
+.ilist li.error .ico { background: var(--err); color: #fff; }
+.ilist li.warn .ico { background: var(--warn-bg); color: var(--warn); border: 1.5px solid var(--warn); }
 .issues li.error { background: var(--err-bg); color: var(--err); }
 .issues li.warn { background: var(--warn-bg); color: var(--warn); }
 .issues li.okmsg { background: var(--ok-bg); color: var(--ok); font-weight: 600; }

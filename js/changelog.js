@@ -12,6 +12,7 @@ export const CHANGES = [
       '<b>Sestavy na telefonu:</b> Elo je pod jménem hráče, jména se vejdou na jeden řádek a soupiska je kratší.',
       'Soupisku a šachovnice jde ovládat i klávesnicí (Tab, Enter nebo mezerník).',
       'U log ve Výstupu je na telefonu vidět celý název družstva.',
+      '<b>Kontrola zápisu</b> ve Výstupu je rozdělená podle kroků: u každého kroku je, co v něm chybí (nejdřív to, co je nutné opravit), a jedno tlačítko Opravit. Nahoře je souhrn a chybějící podpisy a kapitáni jsou v jednom řádku.',
     ],
   },
   {

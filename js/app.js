@@ -1010,17 +1010,8 @@ function viewVystup() {
   if (!canvasReadable()) issues.unshift({ level: 'error', text: CANVAS_BLOCKED });
   if (outputStyle() === 'sscr' && S.referee.name?.trim() && !S.referee.email?.trim())
     issues.push({ level: 'warn', text: 'Svazový formulář chce i e-mail rozhodčího.', tab: 'zaver' });
-  const tabName = Object.fromEntries(TABS.map(([id, label]) => [id, label]));
-  const item = (i) =>
-    `<li class="${i.level}"><span>${esc(i.text)}</span>${
-      i.tab ? `<button class="fix" type="button" data-act="go" data-tab="${i.tab}">${esc(tabName[i.tab])} →</button>` : ''
-    }</li>`;
-  const group = (level, title) => {
-    const xs = issues.filter((i) => i.level === level);
-    return xs.length ? `<h3 class="issues-h">${title}</h3><ul class="issues">${xs.map(item).join('')}</ul>` : '';
-  };
   const list = issues.length
-    ? `${group('error', 'Nutné opravit')}${group('warn', 'Doporučujeme doplnit')}`
+    ? issueGroups(issues)
     : '<ul class="issues"><li class="okmsg">Zápis je v pořádku a podle soutěžního řádu úplný.</li></ul>';
   // Na telefonu pod sebou: vzhled, kontrola, náhled, stažení, loga, e-mail, dokončení (pořadí v CSS),
   // aby člověk zápis viděl dřív, než ho stáhne. Na širokém displeji je náhled vpravo.
@@ -1060,6 +1051,40 @@ function viewVystup() {
         <p class="muted">Vykresluji…</p></div>
     </div>
   </div>`;
+}
+
+/**
+ * Kontrola zápisu po krocích: v každém kroku nejdřív to, co je nutné opravit, pak doporučení,
+ * a jedno tlačítko do kroku. Nahoře souhrn, kolik čeho je.
+ */
+function issueGroups(issues) {
+  const errors = issues.filter((i) => i.level === 'error').length;
+  const warns = issues.length - errors;
+  const sum = `<div class="counter issues-sum">${errors ? `<span class="chip err">Nutné opravit: ${errors}</span>` : ''}${
+    warns ? `<span class="chip warn">Doporučujeme doplnit: ${warns}</span>` : ''
+  }</div>`;
+  // bez kroku (např. prohlížeč blokuje obrázky) jako první, pak kroky v pořadí zápisu
+  const order = [undefined, ...TABS.map(([id]) => id)];
+  const groups = order
+    .map((tabId) => ({ tabId, xs: issues.filter((i) => (i.tab || undefined) === tabId) }))
+    .filter((g) => g.xs.length);
+  const item = (i) =>
+    `<li class="${i.level}"><span class="ico" aria-hidden="true">${i.level === 'error' ? '!' : '+'}</span><span><span class="sr-only">${
+      i.level === 'error' ? 'Nutné opravit: ' : 'Doporučujeme doplnit: '
+    }</span>${esc(i.text)}</span></li>`;
+  const group = ({ tabId, xs }) => {
+    const idx = TABS.findIndex(([id]) => id === tabId);
+    const label = idx >= 0 ? TABS[idx][1] : 'Ostatní';
+    const sorted = [...xs.filter((i) => i.level === 'error'), ...xs.filter((i) => i.level !== 'error')];
+    return `<section class="igroup ${sorted[0].level === 'error' ? 'has-error' : ''}">
+      <div class="igroup-h">
+        <h3>${idx >= 0 ? `<span class="n">${idx + 1}</span>` : ''}${esc(label)}</h3>
+        ${idx >= 0 ? `<button class="fix" type="button" data-act="go" data-tab="${tabId}" aria-label="Opravit v kroku ${esc(label)}">Opravit →</button>` : ''}
+      </div>
+      <ul class="ilist">${sorted.map(item).join('')}</ul>
+    </section>`;
+  };
+  return `${sum}<div class="igroups">${groups.map(group).join('')}</div>`;
 }
 
 /** Tlačítko zpět na zápis na stránkách z menu. */

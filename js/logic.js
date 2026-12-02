@@ -302,8 +302,12 @@ export function validate(state, comp, { forFinal = false } = {}) {
         `${label}: hostů, volných hráčů a cizinců je ${r}, čl. 3.6.3 povoluje nejvýše ${maxRestricted(boards)}.`,
         'sestavy',
       );
-    if (!state[side].captain?.trim()) add('warn', `${label}: chybí jméno kapitána.`, 'zaver');
   }
+  const noCaptain = [
+    ['home', 'domácích'],
+    ['away', 'hostů'],
+  ].filter(([side]) => !state[side].captain?.trim());
+  if (noCaptain.length) add('warn', `Chybí jméno kapitána ${noCaptain.map(([, x]) => x).join(' a ')}.`, 'zaver');
 
   const t = totals(state, boards);
   if (t.missing.length) add('error', `Chybí výsledek na šachovnicích: ${t.missing.join(', ')}.`, 'vysledky');
@@ -311,9 +315,12 @@ export function validate(state, comp, { forFinal = false } = {}) {
   if (!state.referee?.name?.trim()) add('error', 'Chybí jméno rozhodčího.', 'zaver');
 
   if (forFinal) {
+    // chybějící podpisy v jednom řádku: „Chybí podpis kapitána domácích, rozhodčího a kapitána hostů.“
     const names = { home: 'kapitána domácích', ref: 'rozhodčího', away: 'kapitána hostů' };
-    for (const k of ['home', 'ref', 'away']) {
-      if (!state.sig?.[k]) add('warn', `Chybí podpis ${names[k]}.`, 'zaver');
+    const missing = ['home', 'ref', 'away'].filter((k) => !state.sig?.[k]).map((k) => names[k]);
+    if (missing.length) {
+      const list = missing.length > 1 ? `${missing.slice(0, -1).join(', ')} a ${missing.at(-1)}` : missing[0];
+      add('warn', `Chybí podpis ${list}.`, 'zaver');
     }
   }
   return issues;
