@@ -539,6 +539,12 @@ body.ov-open { overflow: hidden; }
 .set-check { display: flex; align-items: center; gap: .6rem; padding: .4rem .2rem; cursor: pointer; min-height: 40px; }
 .set-check input { width: 20px; height: 20px; flex: 0 0 auto; }
 .prof-list { display: grid; gap: .4rem; }
+.regions > summary { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; min-height: 44px; }
+.regions > summary .chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.regions > summary .chip { background: var(--sel); color: var(--accent); }
+.regions > summary .link-like { color: var(--accent); font-size: .9rem; }
+.regions[open] > summary .link-like { display: none; }
+.regions[open] > summary { margin-bottom: .3rem; }
 .prof-it {
   display: flex; align-items: center; gap: .6rem; border: 1px solid var(--line); border-radius: 10px;
   padding: .4rem .6rem; min-height: 48px;
@@ -761,6 +767,7 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
   }
   :root[data-ui="touch"] .step-nav .btn { white-space: nowrap; }
   :root[data-ui="touch"] .vy-nav { display: flex; }
+  :root[data-ui="touch"] .step-nav .btn:last-child { min-width: 0; }
   :root[data-ui="touch"] .step-nav .btn:last-child { flex: 1 1 auto; }
   /* tři tlačítka (výsledky): zpět a celá obrazovka jen jako ikony */
   :root[data-ui="touch"] .step-nav .lbl { display: none; }
@@ -769,6 +776,10 @@ details summary { cursor: pointer; font-weight: 600; padding: .4rem 0; }
   :root[data-ui="touch"] .board-head .fs-btn { display: none; }
   /* lišta dole nesmí zakrýt hlášku */
   :root[data-ui="touch"] #toast { bottom: calc(5rem + env(safe-area-inset-bottom)); }
+}
+/* nejužší telefony (iPhone SE, 320 px): hlavní tlačítko v liště dole smí na dva řádky, jinak by stránka ujížděla do strany */
+@media (max-width: 360px) {
+  :root[data-ui="touch"] .step-nav .btn:last-child { white-space: normal; line-height: 1.2; }
 }
 @media print {
   .top, .steps, #toast, .actions, .overlay { display: none; }

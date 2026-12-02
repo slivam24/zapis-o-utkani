@@ -1031,7 +1031,8 @@ function styleCard() {
   </div>`;
 }
 
-let logosOpen = false; // rozbalená loga ve Výstupu (přežije překreslení po zaškrtnutí)
+let logosOpen = false;
+let regionsOpen = null; // rozbalený výběr krajů v profilu (null = podle toho, jestli je nějaký vybraný) // rozbalená loga ve Výstupu (přežije překreslení po zaškrtnutí)
 function logosCard() {
   const flags = L.logoFlags(S);
   const img = logoImages();
@@ -1228,7 +1229,7 @@ function viewArchiv() {
     že si zápisy stáhneš do souboru a uložíš si ho, kam chceš (počítač, cloudový disk). Soubor jde kdykoli nahrát zpátky,
     i na jiném zařízení. Zápisy se sloučí bez duplicit.</p>
     <div class="actions" style="margin-top:.4rem">
-      <button class="btn" type="button" data-act="exportArch" ${list.length ? '' : 'disabled'}>Stáhnout zálohu všech zápisů</button>
+      ${list.length ? '<button class="btn" type="button" data-act="exportArch">Stáhnout zálohu všech zápisů</button>' : ''}
       <label class="btn secondary file-btn">Nahrát ze souboru
         <input type="file" accept=".json,application/json" multiple hidden data-act="importArch"></label>
     </div>
@@ -1240,7 +1241,7 @@ function viewArchiv() {
          <button class="fix" type="button" data-act="delOld">Smazat staré</button></li></ul>`
       : ''
   }
-  <div class="card">${list.length ? `<div class="arch">${items}</div>` : '<p class="muted">Zatím tu nejsou žádné uložené zápisy.</p>'}</div>`;
+  <div class="card">${list.length ? `<div class="arch">${items}</div>` : '<p class="muted">Zatím tu nejsou žádné uložené zápisy. Hotový zápis se sem uloží v kroku Výstup tlačítkem <b>Uložit do archivu a začít nový</b>.</p>'}</div>`;
 }
 
 function viewNastaveni() {
@@ -1370,7 +1371,19 @@ function viewProfil() {
     <h3>Moje kraje</h3>
     <p class="muted small-text">Nabídka soutěží ukáže celostátní soutěže a soutěže vybraných krajů. Jejich soupisky si aplikace stáhne předem,
     takže v hrací místnosti funguje i bez internetu. Bez vybraného kraje jsou v nabídce všechny kraje.</p>
-    <div class="set-checks">${regionBoxes}</div>
+    ${(() => {
+      // Seznam 14 krajů je dlouhý: s vybraným krajem je sbalený a vidět jsou jen vybrané.
+      const chosen = REGIONS.filter((r) => prof.regions.includes(r.code));
+      const open = regionsOpen ?? !chosen.length;
+      return `<details class="regions" ${open ? 'open' : ''}>
+        <summary>${
+          chosen.length
+            ? `<span class="chips">${chosen.map((r) => `<span class="chip">${esc(r.name)}</span>`).join('')}</span><span class="link-like">Změnit</span>`
+            : '<span>Vybrat kraje</span>'
+        }</summary>
+        <div class="set-checks">${regionBoxes}</div>
+      </details>`;
+    })()}
     ${regionEmptyNote()}
   </div>
   <div class="card">
@@ -1387,7 +1400,7 @@ function viewProfil() {
     ${teamItems ? `<div class="prof-list">${teamItems}</div>` : '<p class="muted small-text">Zatím žádné.</p>'}
     <div class="row" style="margin-top:.6rem;align-items:flex-end">
       <label class="field" style="flex:1;min-width:12rem"><span>Přidat družstvo</span>
-        <input type="text" id="myTeamName" list="dl-teams" placeholder="Název družstva jako na soupisce" autocomplete="off"></label>
+        <input type="text" id="myTeamName" list="dl-teams" placeholder="Název jako na soupisce" autocomplete="off"></label>
       <button class="btn secondary" type="button" data-act="myTeamAdd">Přidat</button>
     </div>
     <datalist id="dl-teams">${knownTeams().map((n) => `<option value="${esc(n)}">`).join('')}</datalist>
@@ -1542,6 +1555,7 @@ function renderAll(opts) {
 
 function goTo(id) {
   tab = id;
+  regionsOpen = null; // profil se otevře s výběrem krajů sbaleným, když už nějaký kraj je
   if (isStep(id)) {
     lastStep = id;
     rememberTab(id);
@@ -1555,7 +1569,20 @@ const padObserver =
     ? new ResizeObserver((entries) => entries.forEach((e) => sizePad(e.target, e.target.dataset.sig)))
     : null;
 
+/**
+ * Lišta kroků, karta se skóre (Výsledky) a lišta Pokračovat (telefon) jsou přilepené. Prohlížeč o nich musí
+ * vědět, jinak posun k prvku (fokus z klávesnice, otevřená šachovnice) skončí pod nimi.
+ */
+function updateScrollPadding() {
+  const sticky = (el) => el && getComputedStyle(el).position === 'sticky' ? el.getBoundingClientRect().height : 0;
+  const top = sticky(stepsEl) + sticky($('.board-head', view));
+  const bottom = sticky($('.step-nav', view));
+  document.documentElement.style.scrollPaddingTop = `${Math.ceil(top) + 8}px`;
+  document.documentElement.style.scrollPaddingBottom = `${Math.ceil(bottom) + 8}px`;
+}
+
 function afterRender() {
+  updateScrollPadding();
   padObserver?.disconnect();
   $$('canvas[data-sig]').forEach((c) => {
     initPad(c, c.dataset.sig);
@@ -1751,8 +1778,9 @@ async function showQr() {
   // soutěž ze sdílených dat jde krátce (telefon má stejné soupisky), jinak celý zápis
   const shared = DATA.competitions.find((c) => c.id === S.compId && !c.local);
   const url = await encodeLink(S, { comp: shared, boards: boards(), compInfo: compSnapshot() }, base);
-  const size = Math.min(520, window.innerWidth - 64, window.innerHeight - 260);
-  const canvas = qrCanvas(url, Math.max(260, size));
+  // QR kód i s návodem a tlačítkem Zavřít se vejde na obrazovku (u nižšího monitoru menší kód, pořád dobře čitelný)
+  const size = Math.min(440, window.innerWidth - 64, window.innerHeight - 420);
+  const canvas = qrCanvas(url, Math.max(220, size));
   closeModal();
   const m = document.createElement('div');
   m.className = 'modal';
@@ -1965,6 +1993,7 @@ view.addEventListener(
   'toggle',
   (e) => {
     if (e.target.classList?.contains('logos-card')) logosOpen = e.target.open;
+    if (e.target.classList?.contains('regions')) regionsOpen = e.target.open;
   },
   true,
 );
@@ -1994,6 +2023,7 @@ window.addEventListener('resize', () => {
   clearTimeout(fitTimer);
   fitTimer = setTimeout(() => {
     if (overlayMode === 'prubeh') fitPrubeh();
+    updateScrollPadding();
     // záloha pro prohlížeče bez ResizeObserver
     $$('canvas[data-sig]').forEach((c) => sizePad(c, c.dataset.sig));
   }, 100);
@@ -2333,7 +2363,10 @@ view.addEventListener('click', (e) => {
     case 'openBoard': {
       const b = Number(el.dataset.b);
       openBoard = openBoard === b ? null : b;
-      return renderView();
+      renderView();
+      // výběr výsledku u šachovnice dole by byl pod lištou Pokračovat: posunout ho do viditelné části
+      $('.brow.open', view)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      return;
     }
     case 'res': {
       const b = Number(el.dataset.b);
