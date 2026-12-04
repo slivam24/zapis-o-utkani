@@ -1094,20 +1094,38 @@ function saveLogo(slot, dataUrl) {
   return false;
 }
 
+/** Adresáti zápisu: řídicí soutěže (Komu) a oba kapitáni (Kopie), z chess.cz nebo zapamatovaní. */
+function mailTargets() {
+  const c = comp();
+  const leader = c?.leaderMail ?? '';
+  const cap = (side) => {
+    const team = S[side].team ?? '';
+    const fromData = L.teamMail(c, team);
+    return { team, fromData, value: store.ccFor(team, fromData) };
+  };
+  return { leader, to: store.mailFor(S.compId, leader), home: cap('home'), away: cap('away') };
+}
+
 function mailCard() {
-  const to = store.mailFor(S.compId);
+  const m = mailTargets();
+  const caps = m.home.fromData || m.away.fromData;
+  const fromCz = [m.leader && 'vedoucího soutěže', caps && 'kapitánů'].filter(Boolean);
+  const ccField = (side, label) => `<label class="field"><span>Kopie: ${label}${m[side].team ? ` (${esc(m[side].team)})` : ''}</span>
+      <input type="email" id="mailCc-${side}" multiple value="${esc(m[side].value)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>`;
   return `<div class="card">
     <h2>Odeslat e-mailem</h2>
-    <label class="field"><span>Komu (např. řídicí soutěže)</span>
-      <input type="email" id="mailTo" value="${esc(to)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>
+    <label class="field"><span>Komu (řídicí soutěže)</span>
+      <input type="email" id="mailTo" multiple value="${esc(m.to)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>
+    ${ccField('home', 'kapitán domácích')}
+    ${ccField('away', 'kapitán hostů')}
     <div class="actions" style="margin-top:.6rem">
       <button class="btn" type="button" data-act="mail">Odeslat zápis e-mailem</button>
     </div>
     <p class="muted small-text" style="margin-top:.4rem">${
       prefersShare()
-        ? 'Otevře se nabídka sdílení se zápisem v PDF. Vyber poštovní aplikaci, adresu příjemce aplikace zkopíruje, stačí ji vložit.'
-        : 'Zápis se stáhne jako PDF a otevře se poštovní program s vyplněným předmětem a textem. Stažený soubor do e-mailu přilož.'
-    } Adresa se pro tuto soutěž zapamatuje.</p>
+        ? 'Otevře se nabídka sdílení se zápisem v PDF. Vyber poštovní aplikaci, adresy příjemců aplikace zkopíruje, stačí je vložit.'
+        : 'Zápis se stáhne jako PDF a otevře se poštovní program s adresami, předmětem a textem. Stažený soubor do e-mailu přilož.'
+    } ${fromCz.length ? `${fromCz.length > 1 ? 'E-maily' : 'E-mail'} ${fromCz.join(' a ')} ${fromCz.length > 1 ? 'jsou' : 'je'} ze stránek soutěže na chess.cz. ` : ''}Víc adres odděl čárkou. Ručně změněné adresy si aplikace zapamatuje.</p>
   </div>`;
 }
 
@@ -2185,8 +2203,17 @@ function prefersShare() {
 
 async function sendMail() {
   if (!ensureCanvas()) return;
-  const to = ($('#mailTo')?.value ?? '').trim();
-  store.rememberMail(S.compId, to);
+  const m = mailTargets();
+  const to = ($('#mailTo')?.value ?? m.to).trim();
+  const ccOf = (side) => ($(`#mailCc-${side}`)?.value ?? m[side].value).trim();
+  const ccHome = ccOf('home');
+  const ccAway = ccOf('away');
+  // stejná adresa jen jednou (i v Komu), kopie bez adresy z Komu
+  const toList = L.mailList(to);
+  const cc = L.mailList(`${ccHome},${ccAway}`).filter((a) => !toList.some((t) => t.toLowerCase() === a.toLowerCase())).join(', ');
+  store.rememberMail(S.compId, to, m.leader);
+  store.rememberCc(m.home.team, ccHome, m.home.fromData);
+  store.rememberCc(m.away.team, ccAway, m.away.fromData);
   const issues = L.validate(S, comp(), { forFinal: true });
   if (L.hasErrors(issues) && !confirm('Zápis obsahuje chyby (viz Kontrola zápisu). Opravdu ho odeslat?')) return;
   toast('Připravuji zápis…');
@@ -2196,10 +2223,12 @@ async function sendMail() {
   if (prefersShare()) {
     const file = new File([pdf], name, { type: 'application/pdf' });
     if (navigator.canShare({ files: [file] })) {
-      if (to) {
+      // nabídka sdílení adresáty nastavit neumí: všechny adresy jdou do schránky, vloží se do pole Komu
+      const all = L.mailList(`${to},${cc}`).join(', ');
+      if (all) {
         try {
-          await navigator.clipboard.writeText(to);
-          toast('Adresa příjemce je zkopírovaná, vlož ji do e-mailu.');
+          await navigator.clipboard.writeText(all);
+          toast(L.mailList(all).length > 1 ? 'Adresy příjemců jsou zkopírované, vlož je do e-mailu.' : 'Adresa příjemce je zkopírovaná, vlož ji do e-mailu.');
         } catch {
           /* schránka nedostupná, adresu člověk opíše */
         }
@@ -2212,10 +2241,10 @@ async function sendMail() {
       return;
     }
   }
-  // Odkaz mailto přílohu přidat neumí: PDF se stáhne a otevře se e-mail s předmětem a textem.
+  // Odkaz mailto přílohu přidat neumí: PDF se stáhne a otevře se e-mail s adresami, předmětem a textem.
   download(pdf, name);
   const body = L.mailBody(S, comp(), { attached: false, fileName: name });
-  const href = `mailto:${encodeURIComponent(to).replace(/%40/g, '@')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const href = L.mailtoHref({ to, cc, subject, body });
   setTimeout(() => {
     window.location.href = href;
   }, 400);

@@ -235,3 +235,19 @@ test('e-mail: předmět a text se skóre a výsledky šachovnic', async () => {
   assert.match(body, /v příloze/);
   assert.match(mailBody(s, comp, { attached: false, fileName: 'z.pdf' }), /přikládám jako PDF \(z\.pdf\)/);
 });
+
+test('e-mail: kapitáni z chess.cz do kopie a odkaz mailto', async () => {
+  const { teamMail, mailtoHref, mailList } = await import('../js/logic.js');
+  const comp = { teams: [{ name: 'A', mail: 'a@x.cz' }, { name: 'B', mail: 'b@y.cz' }, { name: 'C', mail: '' }] };
+  assert.equal(teamMail(comp, 'A'), 'a@x.cz');
+  assert.equal(teamMail(comp, 'C'), '');
+  assert.equal(teamMail(comp, 'X'), '');
+  assert.equal(teamMail(null, 'A'), '');
+  assert.equal(teamMail(comp, ''), '');
+  assert.deepEqual(mailList(' a@x.cz;b@y.cz,  A@x.cz '), ['a@x.cz', 'b@y.cz']);
+  assert.equal(
+    mailtoHref({ to: 'ved@x.cz', cc: 'a@x.cz, b@y.cz', subject: 'Zápis', body: 'a b' }),
+    'mailto:ved@x.cz?cc=a@x.cz,b@y.cz&subject=Z%C3%A1pis&body=a%20b',
+  );
+  assert.equal(mailtoHref({ to: '', subject: 'S' }), 'mailto:?subject=S&body=');
+});

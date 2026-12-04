@@ -138,7 +138,8 @@ export function helpPage() {
       <li><b>Kontrola zápisu</b> ukáže, co je nutné opravit a co jen doporučujeme doplnit, s odkazem na příslušný krok.</li>
       <li>Klepnutím na náhled se zápis zobrazí na celou obrazovku.</li>
       <li><b>Stáhnout PDF</b>, případně obrázek (PNG), <b>Sdílet</b> nebo <b>Odeslat e-mailem</b>.
-      Adresa příjemce se pamatuje pro každou soutěž.</li>
+      Adresa řídicího soutěže a do kopie adresy kapitánů domácích i hostů se doplní ze stránek soutěže na chess.cz.
+      Ručně změněná adresa se zapamatuje.</li>
       <li><b>Stáhnout partie (PGN)</b> uloží sehrané partie pro šachové programy: hráče, barvy, Elo a výsledky
       (tahy zápis nemá). Domácí hrají bílými na lichých šachovnicích (1. bílé, 2. černé…), texty jsou bez diakritiky
       a uvozovek. Kontumované šachovnice v PGN nejsou, partie bez výsledku má výsledek *.</li>
@@ -216,7 +217,7 @@ export function privacyPage() {
     <ul>
       <li>rozpracovaný zápis a archiv hotových zápisů, včetně podpisů,</li>
       <li>naposledy použití rozhodčí a hrací místnosti (aby se příště nabídly),</li>
-      <li>nahraná loga, adresa pro odeslání zápisu e-mailem a nastavení aplikace,</li>
+      <li>nahraná loga, ručně zadané adresy pro odeslání zápisu e-mailem a nastavení aplikace,</li>
       <li>profil: kraje, oblíbené soutěže, moje družstva, jméno a můj podpis (pokud si ho uložíte).</li>
     </ul>
 
@@ -224,9 +225,10 @@ export function privacyPage() {
     <ul>
       <li>Nikam, dokud zápis sami nepošlete e-mailem nebo nesdílíte. E-mail odchází z vaší pošty.</li>
       <li>Soupisky se stahují z veřejných stránek svazu chess.cz (u několika soutěží z chess-results.com):
-      jména, Elo, typ hráče, jméno kapitána a adresa hrací místnosti družstva.
+      jména, Elo, typ hráče, jméno kapitána a adresa hrací místnosti družstva, e-mail vedoucího soutěže
+      a e-mail kapitána družstva (případně jeho zástupce), jak je oddíly na chess.cz zveřejnily.
       Při hledání hráče mimo soupisku se stáhne veřejná listina LOK (jméno, číslo LOK, oddíl, ročník a Elo).
-      Kontakty kapitánů ani identifikátory FIDE aplikace neukládá.</li>
+      Telefonní čísla ani identifikátory FIDE aplikace neukládá.</li>
       <li>Při podpisu na telefonu je zápis (bez podpisů) přímo v QR kódu a v odkazu, který telefon otevře.
       Část odkazu se zápisem prohlížeč na server neposílá, odkaz ale zůstane v historii prohlížeče telefonu.</li>
       <li>Aplikaci hostuje GitHub Pages. Jako každý web zaznamenává adresy návštěvníků.

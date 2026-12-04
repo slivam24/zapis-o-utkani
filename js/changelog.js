@@ -5,6 +5,12 @@
 
 export const CHANGES = [
   {
+    date: '2026-12-04',
+    items: [
+      '<b>Odeslání e-mailem:</b> adresa řídicího soutěže se doplní sama ze stránky soutěže na chess.cz a do <b>kopie</b> se doplní e-maily kapitánů domácích i hostů (ze stránek družstev na chess.cz). Ručně změněné adresy si aplikace pamatuje.',
+    ],
+  },
+  {
     date: '2026-12-02',
     items: [
       '<b>Můj profil:</b> vybrané kraje jsou vidět jako štítky, celý seznam krajů se rozbalí tlačítkem Změnit.',

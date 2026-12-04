@@ -210,6 +210,30 @@ function matchTitle(state, comp) {
   return parts.join(', ');
 }
 
+/** Adresy z textu (oddělené čárkou, středníkem nebo mezerou), bez prázdných a bez opakování. */
+export function mailList(text) {
+  const seen = new Set();
+  const out = [];
+  for (const a of String(text ?? '').split(/[\s,;]+/)) {
+    const k = a.toLowerCase();
+    if (a && !seen.has(k)) {
+      seen.add(k);
+      out.push(a);
+    }
+  }
+  return out;
+}
+
+/** E-mail kapitána družstva ze stránky družstva na chess.cz (team.mail), '' když není. */
+export const teamMail = (comp, name) => (name && comp?.teams?.find((t) => t.name === name)?.mail) || '';
+
+/** Odkaz mailto: s adresáty, kopií, předmětem a textem. Čárky mezi adresami a zavináče zůstanou čitelné. */
+export function mailtoHref({ to = '', cc = '', subject = '', body = '' }) {
+  const addr = (s) => mailList(s).map((a) => encodeURIComponent(a).replace(/%40/g, '@')).join(',');
+  const q = [cc && mailList(cc).length ? `cc=${addr(cc)}` : '', `subject=${encodeURIComponent(subject)}`, `body=${encodeURIComponent(body)}`];
+  return `mailto:${addr(to)}?${q.filter(Boolean).join('&')}`;
+}
+
 /** Předmět e-mailu se zápisem. */
 export function mailSubject(state, comp) {
   const b = matchBoards(state, comp);
