@@ -111,7 +111,14 @@ zmenší se a zařízení si je pamatuje (loga družstev podle názvu družstva)
 
 Na tabletu a telefonu se otevře nabídka sdílení se zápisem v PDF jako přílohou; adresa příjemce se zkopíruje
 do schránky. Na počítači se PDF stáhne a otevře se poštovní program s vyplněným předmětem a textem
-(odkaz `mailto:` přílohu přidat neumí, soubor se přiloží ručně). Adresa se pamatuje pro každou soutěž zvlášť.
+(odkaz `mailto:` přílohu přidat neumí, soubor se přiloží ručně).
+
+Adresy se doplní samy z dat: **Komu** je e-mail vedoucího soutěže (`leaderMail` u soutěže, z detailu soutěže
+na chess.cz), **Kopie** e-mail kapitána soupeře (`mail` u družstva, ze stránky družstva; když ho kapitán nemá,
+e-mail zástupce / organizačního pracovníka). Soupeř se pozná podle Mých družstev v profilu; když ani jedno
+družstvo moje není, jde kopie oběma kapitánům. Na telefonu se do schránky zkopírují všechny adresy najednou.
+Ručně změněná adresa se pamatuje (Komu pro soutěž, Kopie pro družstvo soupeře), jen když se od chess.cz liší,
+takže změna vedoucího nebo kapitána na chess.cz se projeví sama. Telefonní čísla se z chess.cz neberou.
 Aplikace nic neodesílá přes vlastní server, e-mail jde vždy z pošty uživatele. Hotový zápis jde uložit do archivu v zařízení.
 
 Aplikace funguje i **bez internetu** (po prvním otevření). Internet je potřeba jen pro stažení čerstvých soupisek.
@@ -157,9 +164,11 @@ tedy dva dotazy na soutěž (`scripts/chesscz.mjs`). Má všechny soutěže svaz
 Elo i Elo FIDE. Chess-results je záloha pro soutěže, které na chess.cz nejsou (přidané hlášením nebo v aplikaci),
 a pro případ, že chess.cz zrovna nejde stáhnout: čte se z jeho exportu do Excelu.
 
-**Hrací místnosti.** Adresu hrací místnosti zadává oddíl na chess.cz a ta je jen na stránce družstva
+**Hrací místnosti a e-maily.** E-mail vedoucího soutěže je v detailu soutěže (`soutez/<soutěž>/`, jeden dotaz
+na soutěž navíc). E-mail kapitána je na stránce družstva vedle hrací místnosti a čte se spolu s ní (`parseTeamMail`).
+Telefony se neukládají. Adresu hrací místnosti zadává oddíl na chess.cz a ta je jen na stránce družstva
 (`soutez/druzstvo/<soutěž>/<družstvo>/`), tedy dotaz navíc na každé družstvo. Úloha proto každý týden ověří jen
-čtvrtinu družstev (podle čísla družstva), ostatním nechá adresu z minula; družstvo bez zjištěné adresy se stáhne vždy.
+čtvrtinu družstev (podle čísla družstva), ostatním nechá adresu z minula; družstvo bez zjištěné adresy nebo e-mailu se stáhne vždy (první aktualizace po přidání e-mailů proto projde všechna družstva).
 Za měsíc se tak projdou všechna. chess.cz text zkracuje na 70 znaků, takže se uklidí: bez popisku „Adresa hrací
 místnosti:“, bez poznámek o MHD a pravidlech v místnosti a bez useknutého konce (`cleanVenue` ve `scripts/chesscz.mjs`).
 Všechna družstva najednou: `node scripts/fetch_data.mjs --all-venues`.

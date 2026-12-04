@@ -54,6 +54,7 @@ const snap = () => ({
   settings: { features: { png: false }, retention: 24, region: 'JmSS' },
   ui: 'touch',
   mail: { c3388: 'ridici@example.cz', _last: 'ridici@example.cz' },
+  cc: { 'ŠK Louny': 'kapitan@example.cz', '': 'x@example.cz' },
   referees: ['Petr Svoboda'],
   venues: { 'ŠK Louny': 'Sokolovna' },
   userComps: [{ id: 't123', name: 'Vlastní', teams: [], rounds: [] }, { id: '../zlo', teams: [] }],
@@ -86,6 +87,7 @@ test('profil: import vezme oblíbené a nastavení ze souboru, loga a historii s
     settings: { features: { mail: false } },
     ui: 'auto',
     mail: { c1: 'a@example.cz' },
+    cc: { 'TJ Most': 'most@example.cz' },
     referees: ['Karel'],
     venues: { 'TJ Most': 'Klubovna' },
     userComps: [{ id: 't9', teams: [], name: 'Moje' }],
@@ -101,6 +103,7 @@ test('profil: import vezme oblíbené a nastavení ze souboru, loga a historii s
   assert.deepEqual(m.settings.features, { mail: false, png: false });
   assert.equal(m.ui, 'touch');
   assert.deepEqual(m.mail, { c1: 'a@example.cz', c3388: 'ridici@example.cz', _last: 'ridici@example.cz' });
+  assert.deepEqual(m.cc, { 'TJ Most': 'most@example.cz', 'ŠK Louny': 'kapitan@example.cz' });
   assert.deepEqual(m.referees, ['Petr Svoboda', 'Karel']);
   assert.deepEqual(Object.keys(m.venues).sort(), ['TJ Most', 'ŠK Louny']);
   assert.deepEqual(m.userComps.map((c) => c.id).sort(), ['t123', 't9']);

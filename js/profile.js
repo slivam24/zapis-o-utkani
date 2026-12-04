@@ -76,7 +76,7 @@ export const myMatches = (profile, round) =>
 // ---------- export a import ----------
 //
 // Snímek (snapshot) je všechno, co profil v souboru nese:
-//   { profile, logos: { kraj, teams }, settings, ui, mail, referees, venues, userComps }
+//   { profile, logos: { kraj, teams }, settings, ui, mail, cc, referees, venues, userComps }
 
 const cleanLogos = (l) => {
   const src = isObj(l) ? l : {};
@@ -107,6 +107,14 @@ const cleanMail = (m) =>
       .filter(([k, v]) => k && v),
   );
 
+// kopie kapitánovi soupeře: název družstva → adresy
+const cleanCc = (m) =>
+  Object.fromEntries(
+    Object.entries(isObj(m) ? m : {})
+      .map(([k, v]) => [str(k), str(v, 640)])
+      .filter(([k, v]) => k && v),
+  );
+
 const cleanVenues = (m) =>
   Object.fromEntries(
     Object.entries(isObj(m) ? m : {})
@@ -126,6 +134,7 @@ export function cleanSnapshot(s) {
     settings: cleanSettings(src.settings),
     ui: ['auto', 'desktop', 'touch'].includes(src.ui) ? src.ui : 'auto',
     mail: cleanMail(src.mail),
+    cc: cleanCc(src.cc),
     referees: strList(src.referees).slice(0, 12),
     venues: cleanVenues(src.venues),
     userComps: (Array.isArray(src.userComps) ? src.userComps : []).filter(compOk).map((c) => ({ ...c, local: true })),
@@ -178,6 +187,7 @@ export function mergeSnapshot(current, incoming) {
     settings: { ...cur.settings, ...inc.settings, features: { ...(cur.settings.features ?? {}), ...(inc.settings.features ?? {}) } },
     ui: inc.ui,
     mail: { ...cur.mail, ...inc.mail },
+    cc: { ...cur.cc, ...inc.cc },
     referees: [...new Set([...inc.referees, ...cur.referees])].slice(0, 12),
     venues: { ...cur.venues, ...inc.venues },
     userComps: [...byId.values()],

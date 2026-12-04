@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { toDoc, parseRegionPage, parseLeagues, parseDetail, parseBoards, detectBoards, boardsUrl, parseAllRosters, parseSchedule, fetchCompetition, fetchHtml, rostersUrl, scheduleUrl, parseVenue, cleanVenue, venueDue, teamUrl } from '../scripts/chesscz.mjs';
+import { toDoc, parseRegionPage, parseLeagues, parseDetail, parseBoards, detectBoards, boardsUrl, parseAllRosters, parseSchedule, fetchCompetition, fetchHtml, rostersUrl, scheduleUrl, parseVenue, cleanVenue, venueDue, teamUrl, parseTeamMail, parseLeaderMail, findMail } from '../scripts/chesscz.mjs';
 import { parseKraj, seasonYear, makeEntry, otherSeason } from '../scripts/import_chesscz.mjs';
 import { readData, writeData, indexEntry } from '../scripts/data_store.mjs';
 
@@ -156,6 +156,23 @@ test('import: soutěž jen na chess.cz dostane id podle chess.cz', () => {
 test('chess.cz: hrací místnost ze stránky družstva', () => {
   assert.equal(parseVenue(toDoc(fixture('druzstvo.html'))), 'Pernerova 18, 180 00 Praha 8');
   assert.equal(parseVenue(toDoc('<table><tr><td>Kapitán družstva</td><td>X</td></tr></table>')), '');
+});
+
+test('chess.cz: e-mail kapitána ze stránky družstva, bez telefonu', () => {
+  assert.equal(parseTeamMail(toDoc(fixture('druzstvo.html'))), 'kapitan@example.com');
+  const row = (label, v) => `<tr><td>${label}</td><td>${v}</td></tr>`;
+  // kapitán bez e-mailu: e-mail zástupce
+  const noCap = `<table>${row('Kapitán družstva', 'Jan Novák, 606144420')}${row('Zástupce / Org. pracovník', 'Ivan H, Hrabal.I@Seznam.cz')}</table>`;
+  assert.equal(parseTeamMail(toDoc(noCap)), 'hrabal.i@seznam.cz');
+  assert.equal(parseTeamMail(toDoc(`<table>${row('Kapitán družstva', 'Jan Novák, 606144420')}</table>`)), '');
+  assert.equal(findMail('Pavel Chrz, pavel.chrz@sachyusti.cz, 606144420'), 'pavel.chrz@sachyusti.cz');
+  assert.equal(findMail('nic'), '');
+});
+
+test('chess.cz: e-mail vedoucího soutěže z detailu soutěže', () => {
+  assert.equal(parseLeaderMail(toDoc(fixture('soutez.html'))), 'simonperoutka05@gmail.com');
+  assert.equal(parseLeaderMail(toDoc('<ul><li>Vedoucí: X</li><li>Telefon: 1</li></ul>')), '');
+  assert.equal(parseLeaderMail(toDoc('<ul><li>Email: <a href="mailto:a@b.cz">a@b.cz</a></li></ul>')), '');
 });
 
 test('chess.cz: úklid textu hrací místnosti (chess.cz ho zkracuje na 70 znaků)', () => {

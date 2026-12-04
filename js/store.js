@@ -138,18 +138,36 @@ const KEY_UI = 'zapis.ui.v1';
 export const uiPref = () => read(KEY_UI, 'auto');
 export const setUiPref = (v) => write(KEY_UI, v);
 
-// Adresa, kam se zápisy posílají (řídicí soutěže), zvlášť pro každou soutěž.
+// Adresa, kam se zápisy posílají (řídicí soutěže), zvlášť pro každou soutěž. Přednost má adresa zadaná
+// ručně, pak e-mail vedoucího soutěže z chess.cz (`fromData`), nakonec naposledy použitá adresa.
+// Pamatuje se jen adresa, která se od chess.cz liší, aby se změna vedoucího na chess.cz projevila sama.
 const KEY_MAIL = 'zapis.mail.v1';
-export const mailFor = (compId) => {
+export const mailFor = (compId, fromData = '') => {
   const m = read(KEY_MAIL, {});
-  return m[compId] ?? m._last ?? '';
+  return m[compId] || fromData || m._last || '';
 };
-export function rememberMail(compId, to) {
+export function rememberMail(compId, to, fromData = '') {
   const m = read(KEY_MAIL, {});
   const v = (to ?? '').trim();
-  if (compId) m[compId] = v;
+  if (compId) {
+    if (v && v !== fromData) m[compId] = v;
+    else delete m[compId];
+  }
   if (v) m._last = v;
   write(KEY_MAIL, m);
+}
+
+// Kopie zápisu kapitánovi soupeře, podle družstva soupeře. Stejně jako u řídicího: pamatuje se jen
+// adresa, která se liší od e-mailu kapitána na chess.cz.
+const KEY_CC = 'zapis.cc.v1';
+export const ccFor = (team, fromData = '') => (team && read(KEY_CC, {})[team]) || fromData || '';
+export function rememberCc(team, cc, fromData = '') {
+  if (!team) return;
+  const m = read(KEY_CC, {});
+  const v = (cc ?? '').trim();
+  if (v && v !== fromData) m[team] = v;
+  else delete m[team];
+  write(KEY_CC, m);
 }
 
 // Verze aplikace (datum v seznamu změn), jejíž novinky uživatel už viděl.
@@ -171,6 +189,7 @@ export function readSnapshot() {
     settings: loadSettings(),
     ui: uiPref(),
     mail: read(KEY_MAIL, {}),
+    cc: read(KEY_CC, {}),
     referees: recentReferees(),
     venues: read(KEY_VENUES, {}),
     userComps: loadUserComps(),
@@ -187,6 +206,7 @@ export function writeSnapshot(s) {
     write(KEY_SETTINGS, settings),
     write(KEY_UI, s.ui),
     write(KEY_MAIL, { ...read(KEY_MAIL, {}), ...s.mail }),
+    write(KEY_CC, { ...read(KEY_CC, {}), ...s.cc }),
     write(KEY_REFEREES, s.referees),
     write(KEY_VENUES, s.venues),
     write(KEY_COMPS, s.userComps),

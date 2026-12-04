@@ -210,6 +210,43 @@ function matchTitle(state, comp) {
   return parts.join(', ');
 }
 
+/** Adresy z textu (oddělené čárkou, středníkem nebo mezerou), bez prázdných a bez opakování. */
+export function mailList(text) {
+  const seen = new Set();
+  const out = [];
+  for (const a of String(text ?? '').split(/[\s,;]+/)) {
+    const k = a.toLowerCase();
+    if (a && !seen.has(k)) {
+      seen.add(k);
+      out.push(a);
+    }
+  }
+  return out;
+}
+
+/**
+ * E-mail kapitána do kopie (ze stránky družstva na chess.cz, team.mail). Když je jedno z družstev
+ * v Mých družstvech, jde kopie kapitánovi soupeře, jinak oběma kapitánům.
+ * Vrací { team: družstvo, jehož kapitán to je ('' když oba), cc: 'a@b.cz, c@d.cz' }.
+ */
+export function captainCc(state, comp, myTeams = []) {
+  const mail = (name) => comp?.teams?.find((t) => t.name === name)?.mail ?? '';
+  const home = myTeams.includes(state.home.team);
+  const away = myTeams.includes(state.away.team);
+  const sides = home && !away ? ['away'] : away && !home ? ['home'] : ['home', 'away'];
+  return {
+    team: sides.length === 1 ? state[sides[0]].team ?? '' : '',
+    cc: mailList(sides.map((s) => mail(state[s].team)).join(',')).join(', '),
+  };
+}
+
+/** Odkaz mailto: s adresáty, kopií, předmětem a textem. Čárky mezi adresami a zavináče zůstanou čitelné. */
+export function mailtoHref({ to = '', cc = '', subject = '', body = '' }) {
+  const addr = (s) => mailList(s).map((a) => encodeURIComponent(a).replace(/%40/g, '@')).join(',');
+  const q = [cc && mailList(cc).length ? `cc=${addr(cc)}` : '', `subject=${encodeURIComponent(subject)}`, `body=${encodeURIComponent(body)}`];
+  return `mailto:${addr(to)}?${q.filter(Boolean).join('&')}`;
+}
+
 /** Předmět e-mailu se zápisem. */
 export function mailSubject(state, comp) {
   const b = matchBoards(state, comp);
