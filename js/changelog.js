@@ -7,7 +7,7 @@ export const CHANGES = [
   {
     date: '2026-12-04',
     items: [
-      '<b>Odeslání e-mailem:</b> adresa řídicího soutěže se doplní sama ze stránky soutěže na chess.cz a přibylo pole <b>Kopie</b> s e-mailem kapitána soupeře (ze stránky družstva na chess.cz). Když nemáš v profilu Moje družstvo, jde kopie oběma kapitánům. Ručně změněné adresy si aplikace pamatuje.',
+      '<b>Odeslání e-mailem:</b> adresa řídicího soutěže se doplní sama ze stránky soutěže na chess.cz a do <b>kopie</b> se doplní e-maily kapitánů domácích i hostů (ze stránek družstev na chess.cz). Ručně změněné adresy si aplikace pamatuje.',
     ],
   },
   {

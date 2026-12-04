@@ -224,21 +224,8 @@ export function mailList(text) {
   return out;
 }
 
-/**
- * E-mail kapitána do kopie (ze stránky družstva na chess.cz, team.mail). Když je jedno z družstev
- * v Mých družstvech, jde kopie kapitánovi soupeře, jinak oběma kapitánům.
- * Vrací { team: družstvo, jehož kapitán to je ('' když oba), cc: 'a@b.cz, c@d.cz' }.
- */
-export function captainCc(state, comp, myTeams = []) {
-  const mail = (name) => comp?.teams?.find((t) => t.name === name)?.mail ?? '';
-  const home = myTeams.includes(state.home.team);
-  const away = myTeams.includes(state.away.team);
-  const sides = home && !away ? ['away'] : away && !home ? ['home'] : ['home', 'away'];
-  return {
-    team: sides.length === 1 ? state[sides[0]].team ?? '' : '',
-    cc: mailList(sides.map((s) => mail(state[s].team)).join(',')).join(', '),
-  };
-}
+/** E-mail kapitána družstva ze stránky družstva na chess.cz (team.mail), '' když není. */
+export const teamMail = (comp, name) => (name && comp?.teams?.find((t) => t.name === name)?.mail) || '';
 
 /** Odkaz mailto: s adresáty, kopií, předmětem a textem. Čárky mezi adresami a zavináče zůstanou čitelné. */
 export function mailtoHref({ to = '', cc = '', subject = '', body = '' }) {

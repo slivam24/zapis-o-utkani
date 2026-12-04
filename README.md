@@ -114,10 +114,10 @@ do schránky. Na počítači se PDF stáhne a otevře se poštovní program s vy
 (odkaz `mailto:` přílohu přidat neumí, soubor se přiloží ručně).
 
 Adresy se doplní samy z dat: **Komu** je e-mail vedoucího soutěže (`leaderMail` u soutěže, z detailu soutěže
-na chess.cz), **Kopie** e-mail kapitána soupeře (`mail` u družstva, ze stránky družstva; když ho kapitán nemá,
-e-mail zástupce / organizačního pracovníka). Soupeř se pozná podle Mých družstev v profilu; když ani jedno
-družstvo moje není, jde kopie oběma kapitánům. Na telefonu se do schránky zkopírují všechny adresy najednou.
-Ručně změněná adresa se pamatuje (Komu pro soutěž, Kopie pro družstvo soupeře), jen když se od chess.cz liší,
+na chess.cz), **Kopie** e-maily kapitánů domácích i hostů, každý ve vlastním poli (`mail` u družstva, ze stránky
+družstva; když ho kapitán nemá, e-mail zástupce / organizačního pracovníka). Stejná adresa jde jen jednou.
+Na telefonu se do schránky zkopírují všechny adresy najednou.
+Ručně změněná adresa se pamatuje (Komu pro soutěž, Kopie pro družstvo), jen když se od chess.cz liší,
 takže změna vedoucího nebo kapitána na chess.cz se projeví sama. Telefonní čísla se z chess.cz neberou.
 Aplikace nic neodesílá přes vlastní server, e-mail jde vždy z pošty uživatele. Hotový zápis jde uložit do archivu v zařízení.
 

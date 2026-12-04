@@ -157,7 +157,7 @@ export function rememberMail(compId, to, fromData = '') {
   write(KEY_MAIL, m);
 }
 
-// Kopie zápisu kapitánovi soupeře, podle družstva soupeře. Stejně jako u řídicího: pamatuje se jen
+// Kopie zápisu kapitánům, podle družstva (domácí i hosté zvlášť). Stejně jako u řídicího: pamatuje se jen
 // adresa, která se liší od e-mailu kapitána na chess.cz.
 const KEY_CC = 'zapis.cc.v1';
 export const ccFor = (team, fromData = '') => (team && read(KEY_CC, {})[team]) || fromData || '';

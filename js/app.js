@@ -1094,29 +1094,30 @@ function saveLogo(slot, dataUrl) {
   return false;
 }
 
-/** Adresáti zápisu: řídicí soutěže (Komu) a kapitán soupeře (Kopie), z chess.cz nebo zapamatovaní. */
+/** Adresáti zápisu: řídicí soutěže (Komu) a oba kapitáni (Kopie), z chess.cz nebo zapamatovaní. */
 function mailTargets() {
   const c = comp();
   const leader = c?.leaderMail ?? '';
-  const cap = L.captainCc(S, c, profile().myTeams);
-  return {
-    leader,
-    to: store.mailFor(S.compId, leader),
-    capTeam: cap.team,
-    capMail: cap.cc,
-    cc: cap.team ? store.ccFor(cap.team, cap.cc) : cap.cc,
+  const cap = (side) => {
+    const team = S[side].team ?? '';
+    const fromData = L.teamMail(c, team);
+    return { team, fromData, value: store.ccFor(team, fromData) };
   };
+  return { leader, to: store.mailFor(S.compId, leader), home: cap('home'), away: cap('away') };
 }
 
 function mailCard() {
   const m = mailTargets();
-  const fromCz = [m.leader && 'vedoucího soutěže', m.capMail && (m.capTeam ? 'kapitána soupeře' : 'kapitánů')].filter(Boolean);
+  const caps = m.home.fromData || m.away.fromData;
+  const fromCz = [m.leader && 'vedoucího soutěže', caps && 'kapitánů'].filter(Boolean);
+  const ccField = (side, label) => `<label class="field"><span>Kopie: ${label}${m[side].team ? ` (${esc(m[side].team)})` : ''}</span>
+      <input type="email" id="mailCc-${side}" multiple value="${esc(m[side].value)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>`;
   return `<div class="card">
     <h2>Odeslat e-mailem</h2>
     <label class="field"><span>Komu (řídicí soutěže)</span>
       <input type="email" id="mailTo" multiple value="${esc(m.to)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>
-    <label class="field"><span>Kopie (${m.capTeam ? `kapitán ${esc(m.capTeam)}` : 'kapitáni družstev'})</span>
-      <input type="email" id="mailCc" multiple value="${esc(m.cc)}" placeholder="adresa@example.cz" autocomplete="email" inputmode="email"></label>
+    ${ccField('home', 'kapitán domácích')}
+    ${ccField('away', 'kapitán hostů')}
     <div class="actions" style="margin-top:.6rem">
       <button class="btn" type="button" data-act="mail">Odeslat zápis e-mailem</button>
     </div>
@@ -2204,9 +2205,15 @@ async function sendMail() {
   if (!ensureCanvas()) return;
   const m = mailTargets();
   const to = ($('#mailTo')?.value ?? m.to).trim();
-  const cc = ($('#mailCc')?.value ?? m.cc).trim();
+  const ccOf = (side) => ($(`#mailCc-${side}`)?.value ?? m[side].value).trim();
+  const ccHome = ccOf('home');
+  const ccAway = ccOf('away');
+  // stejná adresa jen jednou (i v Komu), kopie bez adresy z Komu
+  const toList = L.mailList(to);
+  const cc = L.mailList(`${ccHome},${ccAway}`).filter((a) => !toList.some((t) => t.toLowerCase() === a.toLowerCase())).join(', ');
   store.rememberMail(S.compId, to, m.leader);
-  store.rememberCc(m.capTeam, cc, m.capMail);
+  store.rememberCc(m.home.team, ccHome, m.home.fromData);
+  store.rememberCc(m.away.team, ccAway, m.away.fromData);
   const issues = L.validate(S, comp(), { forFinal: true });
   if (L.hasErrors(issues) && !confirm('Zápis obsahuje chyby (viz Kontrola zápisu). Opravdu ho odeslat?')) return;
   toast('Připravuji zápis…');

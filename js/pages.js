@@ -138,8 +138,7 @@ export function helpPage() {
       <li><b>Kontrola zápisu</b> ukáže, co je nutné opravit a co jen doporučujeme doplnit, s odkazem na příslušný krok.</li>
       <li>Klepnutím na náhled se zápis zobrazí na celou obrazovku.</li>
       <li><b>Stáhnout PDF</b>, případně obrázek (PNG), <b>Sdílet</b> nebo <b>Odeslat e-mailem</b>.
-      Adresa řídicího soutěže a kapitána soupeře (do kopie) se doplní ze stránek soutěže na chess.cz;
-      když je zadané Moje družstvo, jde kopie jen kapitánovi soupeře, jinak oběma kapitánům.
+      Adresa řídicího soutěže a do kopie adresy kapitánů domácích i hostů se doplní ze stránek soutěže na chess.cz.
       Ručně změněná adresa se zapamatuje.</li>
       <li><b>Stáhnout partie (PGN)</b> uloží sehrané partie pro šachové programy: hráče, barvy, Elo a výsledky
       (tahy zápis nemá). Domácí hrají bílými na lichých šachovnicích (1. bílé, 2. černé…), texty jsou bez diakritiky

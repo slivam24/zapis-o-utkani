@@ -236,19 +236,14 @@ test('e-mail: předmět a text se skóre a výsledky šachovnic', async () => {
   assert.match(mailBody(s, comp, { attached: false, fileName: 'z.pdf' }), /přikládám jako PDF \(z\.pdf\)/);
 });
 
-test('e-mail: kopie kapitánovi soupeře z chess.cz a odkaz mailto', async () => {
-  const { captainCc, mailtoHref, mailList } = await import('../js/logic.js');
+test('e-mail: kapitáni z chess.cz do kopie a odkaz mailto', async () => {
+  const { teamMail, mailtoHref, mailList } = await import('../js/logic.js');
   const comp = { teams: [{ name: 'A', mail: 'a@x.cz' }, { name: 'B', mail: 'b@y.cz' }, { name: 'C', mail: '' }] };
-  const s = newMatch({ today: '2026-11-02' });
-  s.home.team = 'A';
-  s.away.team = 'B';
-  assert.deepEqual(captainCc(s, comp, ['A']), { team: 'B', cc: 'b@y.cz' });
-  assert.deepEqual(captainCc(s, comp, ['B']), { team: 'A', cc: 'a@x.cz' });
-  // nevím, které družstvo je moje: oba kapitáni
-  assert.deepEqual(captainCc(s, comp, []), { team: '', cc: 'a@x.cz, b@y.cz' });
-  s.away.team = 'C';
-  assert.deepEqual(captainCc(s, comp, ['A']), { team: 'C', cc: '' });
-  assert.deepEqual(captainCc(s, null, []), { team: '', cc: '' });
+  assert.equal(teamMail(comp, 'A'), 'a@x.cz');
+  assert.equal(teamMail(comp, 'C'), '');
+  assert.equal(teamMail(comp, 'X'), '');
+  assert.equal(teamMail(null, 'A'), '');
+  assert.equal(teamMail(comp, ''), '');
   assert.deepEqual(mailList(' a@x.cz;b@y.cz,  A@x.cz '), ['a@x.cz', 'b@y.cz']);
   assert.equal(
     mailtoHref({ to: 'ved@x.cz', cc: 'a@x.cz, b@y.cz', subject: 'Zápis', body: 'a b' }),

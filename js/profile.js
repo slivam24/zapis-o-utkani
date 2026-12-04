@@ -107,7 +107,7 @@ const cleanMail = (m) =>
       .filter(([k, v]) => k && v),
   );
 
-// kopie kapitánovi soupeře: název družstva → adresy
+// kopie kapitánům: název družstva → adresy
 const cleanCc = (m) =>
   Object.fromEntries(
     Object.entries(isObj(m) ? m : {})
