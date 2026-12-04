@@ -9,10 +9,11 @@
  "chesscz": 3399,
  "season": "2026/2027",
  "url": "https://www.chess.cz/soutez/3399/",
+ "leaderMail": "richard.kudla@slavojporuba.cz",
  "teams": [
   {
    "name": "Jezdci Jundrov",
-   "cz": 211124,
+   "cz": 218618,
    "captain": "",
    "players": [
     {
@@ -176,11 +177,12 @@
      "fide": null
     }
    ],
-   "venue": "Na Veslařské 56, Brno-Jundrov"
+   "venue": "Na Veslařské 56, Brno-Jundrov",
+   "mail": "jezdcijundrov@seznam.cz"
   },
   {
    "name": "BŠŠ Frýdek-Místek \"B\"",
-   "cz": 211121,
+   "cz": 218615,
    "captain": "",
    "players": [
     {
@@ -286,7 +288,7 @@
      ],
      "rtg": null,
      "nat": 1316,
-     "fide": 1455
+     "fide": null
     },
     {
      "no": 11,
@@ -339,7 +341,7 @@
      ],
      "rtg": null,
      "nat": 1166,
-     "fide": 1432
+     "fide": null
     },
     {
      "no": 16,
@@ -359,7 +361,7 @@
      "types": [],
      "rtg": null,
      "nat": 1130,
-     "fide": 1429
+     "fide": null
     },
     {
      "no": 18,
@@ -371,7 +373,7 @@
      ],
      "rtg": null,
      "nat": 1365,
-     "fide": 1435
+     "fide": null
     },
     {
      "no": 19,
@@ -398,11 +400,12 @@
      "fide": null
     }
    ],
-   "venue": "SVČ Klíč, Pionýrů 767, Frýdek-Místek"
+   "venue": "SVČ Klíč, Pionýrů 767, Frýdek-Místek",
+   "mail": "rabosfm@seznam.cz"
   },
   {
    "name": "A64 Grygov",
-   "cz": 211127,
+   "cz": 218621,
    "captain": "",
    "players": [
     {
@@ -621,11 +624,12 @@
      "fide": null
     }
    ],
-   "venue": "Přírodovědecká fakulta UP, 17. listopadu, Olomouc"
+   "venue": "Přírodovědecká fakulta UP, 17. listopadu, Olomouc",
+   "mail": "biolci@volny.cz"
   },
   {
    "name": "ŠK Duras Brno \"A\"",
-   "cz": 211128,
+   "cz": 218622,
    "captain": "",
    "players": [
     {
@@ -825,11 +829,12 @@
      "fide": null
     }
    ],
-   "venue": "Vážného 2/19, Brno"
+   "venue": "Vážného 2/19, Brno",
+   "mail": "petrzuziak@seznam.cz"
   },
   {
    "name": "ŠK Slavoj Poruba",
-   "cz": 211129,
+   "cz": 218623,
    "captain": "",
    "players": [
     {
@@ -987,7 +992,7 @@
      ],
      "rtg": null,
      "nat": 1094,
-     "fide": 1400
+     "fide": null
     },
     {
      "no": 16,
@@ -1046,11 +1051,12 @@
      "fide": 1512
     }
    ],
-   "venue": "CVČ Vietnamská 1541, Ostrava-Poruba"
+   "venue": "CVČ Vietnamská 1541, Ostrava-Poruba",
+   "mail": "vaclav.zidek@slavojporuba.cz"
   },
   {
    "name": "Šachy Krnov \"B\"",
-   "cz": 211122,
+   "cz": 218616,
    "captain": "",
    "players": [
     {
@@ -1097,7 +1103,9 @@
      "no": 5,
      "id": 55761,
      "name": "Rybár Vojta",
-     "types": [],
+     "types": [
+      "M"
+     ],
      "rtg": null,
      "nat": 1590,
      "fide": 1670
@@ -1262,11 +1270,12 @@
      "fide": null
     }
    ],
-   "venue": "ZŠ Krnov, Janáčkovo náměstí 1970/17, Krnov"
+   "venue": "ZŠ Krnov, Janáčkovo náměstí 1970/17, Krnov",
+   "mail": "vladimir.pan@email.cz"
   },
   {
    "name": "TJ TŽ Třinec",
-   "cz": 211125,
+   "cz": 218619,
    "captain": "",
    "players": [
     {
@@ -1464,11 +1473,12 @@
      "fide": null
     }
    ],
-   "venue": "Kulturní dům Trisia, nám. Svobody 526, Třinec"
+   "venue": "Kulturní dům Trisia, nám. Svobody 526, Třinec",
+   "mail": "jan.sikora72@gmail.com"
   },
   {
    "name": "Šachy Vyškov",
-   "cz": 211130,
+   "cz": 218624,
    "captain": "",
    "players": [
     {
@@ -1682,11 +1692,12 @@
      "fide": null
     }
    ],
-   "venue": "Nosálkovská 227/121, Vyškov"
+   "venue": "Nosálkovská 227/121, Vyškov",
+   "mail": "jan.kotisa@centrum.cz"
   },
   {
    "name": "ŠK Jeseník",
-   "cz": 211123,
+   "cz": 218617,
    "captain": "",
    "players": [
     {
@@ -1830,11 +1841,12 @@
      "fide": null
     }
    ],
-   "venue": "klubovna ŠK Jeseník, Palackého 13/11, Jeseník"
+   "venue": "klubovna ŠK Jeseník, Palackého 13/11, Jeseník",
+   "mail": "pav.kor@seznam.cz"
   },
   {
    "name": "ŠK Staré Město \"B\"",
-   "cz": 211131,
+   "cz": 218625,
    "captain": "",
    "players": [
     {
@@ -1979,14 +1991,15 @@
      ],
      "rtg": null,
      "nat": 1045,
-     "fide": 1401
+     "fide": null
     }
    ],
-   "venue": "Brněnská 1249, Staré Město"
+   "venue": "Brněnská 1249, Staré Město",
+   "mail": "radek1981@email.cz"
   },
   {
    "name": "ŠK Duras Brno \"B\"",
-   "cz": 211120,
+   "cz": 218614,
    "captain": "",
    "players": [
     {
@@ -2187,11 +2200,12 @@
      "fide": null
     }
    ],
-   "venue": "Vážného 2/19, Brno"
+   "venue": "Vážného 2/19, Brno",
+   "mail": "petrzuziak@seznam.cz"
   },
   {
    "name": "BŠŠ Frýdek-Místek \"C\"",
-   "cz": 211126,
+   "cz": 218620,
    "captain": "",
    "players": [
     {
@@ -2413,7 +2427,8 @@
      "fide": 1472
     }
    ],
-   "venue": "SVČ Klíč, Pionýrů 767, Frýdek-Místek"
+   "venue": "SVČ Klíč, Pionýrů 767, Frýdek-Místek",
+   "mail": "weissmann@chessfm.cz"
   }
  ],
  "rounds": [
