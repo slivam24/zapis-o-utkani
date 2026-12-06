@@ -251,3 +251,13 @@ test('e-mail: kapitáni z chess.cz do kopie a odkaz mailto', async () => {
   );
   assert.equal(mailtoHref({ to: '', subject: 'S' }), 'mailto:?subject=S&body=');
 });
+
+test('plátno: barvy s drobným šumem (Brave) projdou, zablokované plátno ne', async () => {
+  const { nearColor } = await import('../js/logic.js');
+  assert.ok(nearColor([10, 200, 30, 255], [10, 200, 30]));
+  assert.ok(nearColor([11, 199, 31, 254], [10, 200, 30]), 'šum o jednotky z Brave nevadí');
+  assert.ok(!nearColor([255, 255, 255, 255], [10, 200, 30]), 'bílé plátno (blokované čtení)');
+  assert.ok(!nearColor([0, 0, 0, 0], [10, 200, 30]), 'průhledné plátno');
+  assert.ok(!nearColor([93, 12, 177, 255], [250, 20, 140]), 'náhodná data');
+  assert.ok(!nearColor(undefined, [10, 200, 30]));
+});

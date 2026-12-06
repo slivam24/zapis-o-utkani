@@ -5,6 +5,12 @@
 
 export const CHANGES = [
   {
+    date: '2026-12-06',
+    items: [
+      'Oprava: v prohlížeči <b>Brave</b> aplikace hlásila, že nejde uložit obrázek zápisu, a PDF nešlo stáhnout. Drobný šum, který Brave do obrázku přidává kvůli ochraně proti sledování, už nevadí. Když Brave čtení opravdu blokuje, aplikace poradí, jak to v něm povolit.',
+    ],
+  },
+  {
     date: '2026-12-04',
     items: [
       '<b>Odeslání e-mailem:</b> adresa řídicího soutěže se doplní sama ze stránky soutěže na chess.cz a do <b>kopie</b> se doplní e-maily kapitánů domácích i hostů (ze stránek družstev na chess.cz). Ručně změněné adresy si aplikace pamatuje.',

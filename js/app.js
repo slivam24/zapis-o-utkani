@@ -966,7 +966,7 @@ function viewZaver() {
       <p class="muted small-text">${
         uiMode() === 'desktop' ? 'Podepiš myší nebo perem tabletu.' : 'Podepiš prstem nebo perem na displeji.'
       } Správnost zápisu potvrzují oba kapitáni a rozhodčí.</p>
-      ${canvasReadable() ? '' : `<ul class="issues"><li class="error"><span>${esc(CANVAS_BLOCKED)}</span></li></ul>`}
+      ${canvasReadable() ? '' : `<ul class="issues"><li class="error"><span>${esc(canvasBlocked())}</span></li></ul>`}
       ${
         feature('qrSign')
           ? uiMode() === 'desktop'
@@ -1131,7 +1131,7 @@ function mailCard() {
 
 function viewVystup() {
   const issues = L.validate(S, comp(), { forFinal: true });
-  if (!canvasReadable()) issues.unshift({ level: 'error', text: CANVAS_BLOCKED });
+  if (!canvasReadable()) issues.unshift({ level: 'error', text: canvasBlocked() });
   if (outputStyle() === 'sscr' && S.referee.name?.trim() && !S.referee.email?.trim())
     issues.push({ level: 'warn', text: 'Svazový formulář chce i e-mail rozhodčího.', tab: 'zaver' });
   const list = issues.length
@@ -2079,6 +2079,7 @@ async function renderPreview() {
  * Smí aplikace přečíst, co nakreslila? Některé prohlížeče to kvůli ochraně proti sledování blokují
  * nebo obraz pozmění (Firefox s resistFingerprinting, LibreWolf, Tor, rozšíření typu CanvasBlocker).
  * Pak by PDF, obrázek i podpisy vyšly prázdné nebo nesmyslné, proto se to ověřuje předem.
+ * Drobný šum, který přidává Brave se standardní ochranou, nevadí: barvy se porovnávají s tolerancí.
  */
 // Pamatuje se jen úspěch: LibreWolf a Firefox s ochranou proti sledování se na čtení zeptají
 // ikonou v adresním řádku, a když ho uživatel povolí, musí to aplikace poznat bez obnovení stránky.
@@ -2094,23 +2095,28 @@ function canvasReadable() {
     ctx.fillRect(4, 4, 4, 4);
     const a = ctx.getImageData(1, 1, 1, 1).data;
     const b = ctx.getImageData(6, 6, 1, 1).data;
-    canvasCheck =
-      a[0] === 10 && a[1] === 200 && a[2] === 30 && a[3] === 255 && b[0] === 250 && b[1] === 20 && b[2] === 140;
+    canvasCheck = L.nearColor(a, [10, 200, 30]) && L.nearColor(b, [250, 20, 140]);
   } catch {
     canvasCheck = false;
   }
   return canvasCheck;
 }
 
-const CANVAS_BLOCKED =
-  'Prohlížeč nedovoluje aplikaci uložit obrázek zápisu (ochrana proti sledování, blokování „canvas“), ' +
-  'PDF by vyšlo prázdné. V LibreWolfu a ve Firefoxu s ochranou proti sledování se v adresním řádku ' +
-  'objeví ikona obrázku: klikni na ni a čtení obrazových dat pro tuto stránku povol, pak akci opakuj. ' +
-  'Jinak vypni rozšíření, které „canvas“ blokuje, nebo zápis vytvoř v jiném prohlížeči (Firefox, Chrome, Edge, Safari).';
+/** Rada, když prohlížeč čtení obrázku blokuje. Brave má vlastní (štíty u ikony lva). */
+const canvasBlocked = () =>
+  navigator.brave
+    ? 'Brave nedovoluje aplikaci uložit obrázek zápisu (ochrana proti sledování), PDF by vyšlo prázdné. ' +
+      'Klepni na ikonu lva v adresním řádku a pro tuto stránku vypni štíty (Shields), nebo v nich přepni ' +
+      'blokování otisků (fingerprinting) z „Přísné“ na „Standardní“. Pak stránku obnov a akci opakuj.'
+    : 'Prohlížeč nedovoluje aplikaci uložit obrázek zápisu (ochrana proti sledování, blokování „canvas“), ' +
+      'PDF by vyšlo prázdné. V LibreWolfu a ve Firefoxu s ochranou proti sledování se v adresním řádku ' +
+      'objeví ikona obrázku: klikni na ni a čtení obrazových dat pro tuto stránku povol, pak akci opakuj. ' +
+      'V Brave klepni na ikonu lva a vypni pro tuto stránku štíty (Shields). Jinak vypni rozšíření, ' +
+      'které „canvas“ blokuje, nebo zápis vytvoř v jiném prohlížeči (Firefox, Chrome, Edge, Safari).';
 
 function ensureCanvas() {
   if (canvasReadable()) return true;
-  alert(CANVAS_BLOCKED);
+  alert(canvasBlocked());
   return false;
 }
 

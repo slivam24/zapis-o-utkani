@@ -83,6 +83,16 @@ export function fmtDate(iso) {
   return `${Number(m[3])}. ${Number(m[2])}. ${m[1]}`;
 }
 
+/**
+ * Je barva přečtená z plátna (RGBA) blízko očekávané? Brave se standardní ochranou proti sledování
+ * do čtení přimíchá neviditelný šum (o jednotky), proto se nečeká přesná shoda. Zablokované plátno
+ * (bílé, průhledné nebo náhodné) se netrefí ani přibližně.
+ */
+export function nearColor(px, [r, g, b], tol = 16) {
+  if (!px || px.length < 4) return false;
+  return Math.abs(px[0] - r) <= tol && Math.abs(px[1] - g) <= tol && Math.abs(px[2] - b) <= tol && px[3] >= 255 - tol;
+}
+
 export function fmtRating(n) {
   return Number.isFinite(n) && n > 0 ? String(n) : '';
 }
