@@ -271,7 +271,7 @@ jde upravit čtení v `scripts/chesscz.mjs` (chess.cz) nebo `js/parse.js` (chess
 
 ```bash
 npm install                 # jen linkedom, pro parsování HTML v Node
-npm test                    # 138 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
+npm test                    # 145 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
 npm run serve               # lokální spuštění: http://localhost:8080
 ```
 
@@ -291,6 +291,6 @@ protože právě parser je na celém řešení to nejkřehčí a dvě verze by s
   ukládá zvlášť jako neoznačené Elo. V zápisu se vypisují jen kolonky, které v datech opravdu jsou:
   při jediném načteném Elu je tedy jedna kolonka `Elo` a žádná prázdná navíc. Má-li stránka oddělené
   sloupce `RtgN` a `RtgI`, objeví se kolonky `FIDE` a `Nár.`.
-- Zápis v PDF je obrázek stránky A4 uložený bezeztrátově (text v něm nejde vyhledávat ani kopírovat). Funguje tak bez internetu a s diakritikou. Prohlížeč, který kvůli ochraně proti sledování blokuje čtení obrázku („canvas“), aplikace pozná a vysvětlí, co dělat.
+- Zápis v PDF je obrázek stránky A4 uložený bezeztrátově (text v něm nejde vyhledávat ani kopírovat). Funguje tak bez internetu a s diakritikou. Prohlížeč, který kvůli ochraně proti sledování blokuje čtení obrázku („canvas“), aplikace pozná a vysvětlí, co dělat (i pro Brave). Drobný šum, který do čtení přidává Brave se standardní ochranou, nevadí.
 - Než začnete elektronický zápis používat ostře, ověřte u řídicího orgánu soutěže (ÚKŠS), že ho přijímá, viz čl. 2.4.6
   (způsob a formu zasílání zápisu určují pravidla soutěže).
