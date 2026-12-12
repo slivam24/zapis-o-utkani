@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Šachy TJ Sokol Rovečné",
-   "cz": 216543,
+   "cz": 218960,
    "captain": "",
    "players": [
     {
@@ -147,7 +147,7 @@
   },
   {
    "name": "Sokol Rudice B",
-   "cz": 216547,
+   "cz": 218964,
    "captain": "",
    "players": [
     {
@@ -259,7 +259,7 @@
   },
   {
    "name": "ŠK Letovice C",
-   "cz": 216548,
+   "cz": 218965,
    "captain": "",
    "players": [
     {
@@ -368,7 +368,7 @@
   },
   {
    "name": "ASK Blansko B",
-   "cz": 216544,
+   "cz": 218961,
    "captain": "",
    "players": [
     {
@@ -519,8 +519,80 @@
    "mail": "jansaida@seznam.cz"
   },
   {
+   "name": "TJ Sokol Vanovice",
+   "cz": 218962,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 14092,
+     "name": "Hrabal Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1602,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 4114,
+     "name": "Zapletal Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1551,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 38216,
+     "name": "Klement Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1328,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 28450,
+     "name": "Čejka Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1296,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 54345,
+     "name": "Vondál Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1102,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 21575,
+     "name": "Kubín František",
+     "types": [],
+     "rtg": null,
+     "nat": 1218,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 51416,
+     "name": "Špidla Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1091,
+     "fide": null
+    }
+   ],
+   "venue": "Vanovice 202 (KD zadní vchod)",
+   "mail": "ceka35@seznam.cz"
+  },
+  {
    "name": "ŠK Kunštát B",
-   "cz": 216546,
+   "cz": 218963,
    "captain": "",
    "players": [
     {
@@ -653,78 +725,6 @@
    ],
    "venue": "nám.Kr.Jiřího 106,Kunštát (MÚ-velká zas.)",
    "mail": "avilolevap@seznam.cz"
-  },
-  {
-   "name": "TJ Sokol Vanovice",
-   "cz": 216545,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 14092,
-     "name": "Hrabal Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1602,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 4114,
-     "name": "Zapletal Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1551,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 38216,
-     "name": "Klement Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1328,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 28450,
-     "name": "Čejka Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1296,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 54345,
-     "name": "Vondál Filip",
-     "types": [],
-     "rtg": null,
-     "nat": 1102,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 21575,
-     "name": "Kubín František",
-     "types": [],
-     "rtg": null,
-     "nat": 1218,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 51416,
-     "name": "Špidla Vít",
-     "types": [],
-     "rtg": null,
-     "nat": 1091,
-     "fide": null
-    }
-   ],
-   "venue": "Vanovice 202 (KD zadní vchod)",
-   "mail": "ceka35@seznam.cz"
   }
  ],
  "rounds": [

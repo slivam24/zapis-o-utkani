@@ -1089,9 +1089,107 @@
       "short": "KP ml.",
       "name": "Krajský přebor st. žáků",
       "group": "",
-      "boards": 8,
+      "boards": 6,
       "region": "SSLK",
       "chesscz": 3495,
+      "season": "2026/2027"
+    },
+    {
+      "id": "c3496",
+      "short": "KP",
+      "name": "PŠS KP (Přebor)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3496,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3497",
+      "short": "PŠS KS 1.1 (1. třída)",
+      "name": "PŠS KS 1.1 (1. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3497,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3498",
+      "short": "PŠS KS 1.2 (1. třída)",
+      "name": "PŠS KS 1.2 (1. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3498,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3499",
+      "short": "PŠS KS 2.1 (2. třída)",
+      "name": "PŠS KS 2.1 (2. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3499,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3500",
+      "short": "PŠS KS 2.2 (2. třída)",
+      "name": "PŠS KS 2.2 (2. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3500,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3501",
+      "short": "PŠS KS 3.1 (3. třída)",
+      "name": "PŠS KS 3.1 (3. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3501,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3502",
+      "short": "PŠS KS 3.2 (3. třída)",
+      "name": "PŠS KS 3.2 (3. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3502,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3503",
+      "short": "PŠS KS 3.3 (3. třída)",
+      "name": "PŠS KS 3.3 (3. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3503,
+      "season": "2026/2027",
+      "boardsUnverified": true
+    },
+    {
+      "id": "c3504",
+      "short": "PŠS KS 3.4 (3. třída)",
+      "name": "PŠS KS 3.4 (3. třída)",
+      "group": "",
+      "boards": 8,
+      "region": "PSS",
+      "chesscz": 3504,
       "season": "2026/2027",
       "boardsUnverified": true
     }

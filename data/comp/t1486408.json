@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "TJ Sokol Plzeň Letná A",
-   "cz": 211323,
+   "cz": 219223,
    "captain": "",
    "players": [
     {
@@ -179,8 +179,336 @@
    "mail": "vladimir.krivka@seznam.cz"
   },
   {
+   "name": "TJ Bohemians Praha A",
+   "cz": 219227,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 53419,
+     "name": "Jakubše Tamae Severína",
+     "types": [
+      "D"
+     ],
+     "rtg": null,
+     "nat": 1924,
+     "fide": 2067
+    },
+    {
+     "no": 2,
+     "id": 47796,
+     "name": "Pásek Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1790,
+     "fide": 1867
+    },
+    {
+     "no": 3,
+     "id": 53450,
+     "name": "Lutskiy Mikhail",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1918,
+     "fide": 2038
+    },
+    {
+     "no": 4,
+     "id": 45191,
+     "name": "Rössler Erik",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1762,
+     "fide": 1915
+    },
+    {
+     "no": 5,
+     "id": 53099,
+     "name": "Černý Rodan",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1715,
+     "fide": 1887
+    },
+    {
+     "no": 6,
+     "id": 59995,
+     "name": "Mora Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1701,
+     "fide": 1757
+    },
+    {
+     "no": 7,
+     "id": 45623,
+     "name": "Tichý Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1838,
+     "fide": 1914
+    },
+    {
+     "no": 8,
+     "id": 53872,
+     "name": "Černý Ren",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1619,
+     "fide": 1774
+    },
+    {
+     "no": 9,
+     "id": 59173,
+     "name": "Baltynov Madi",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1586,
+     "fide": 1706
+    },
+    {
+     "no": 10,
+     "id": 49442,
+     "name": "Chon Jeremy",
+     "types": [],
+     "rtg": null,
+     "nat": 1672,
+     "fide": 1820
+    },
+    {
+     "no": 11,
+     "id": 56770,
+     "name": "Kroužek Jindřich František",
+     "types": [],
+     "rtg": null,
+     "nat": 1727,
+     "fide": 1827
+    },
+    {
+     "no": 12,
+     "id": 57964,
+     "name": "Koutný Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1413,
+     "fide": 1646
+    },
+    {
+     "no": 13,
+     "id": 50125,
+     "name": "Novák Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": 1458,
+     "fide": 1742
+    },
+    {
+     "no": 14,
+     "id": 55780,
+     "name": "Shamma Louis Shaheen",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1189,
+     "fide": 1500
+    },
+    {
+     "no": 15,
+     "id": 51621,
+     "name": "Gao Tianle",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1144,
+     "fide": 1513
+    },
+    {
+     "no": 16,
+     "id": 57543,
+     "name": "Daskin Erdinc",
+     "types": [],
+     "rtg": null,
+     "nat": 1330,
+     "fide": 1578
+    },
+    {
+     "no": 17,
+     "id": 60855,
+     "name": "Stránik Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 57374,
+     "name": "Urbanovský Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": 1413,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 50231,
+     "name": "Šereda Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1056,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 48554,
+     "name": "Dolanský Dominik",
+     "types": [],
+     "rtg": null,
+     "nat": 1028,
+     "fide": 1434
+    }
+   ],
+   "venue": "Hala Bohemians, Slovenská 2, Praha 10",
+   "mail": "ondra2001@volny.cz"
+  },
+  {
+   "name": "ŠK Aurora A",
+   "cz": 219224,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 55167,
+     "name": "Filindash Nikita",
+     "types": [
+      "H",
+      "M"
+     ],
+     "rtg": null,
+     "nat": 2280,
+     "fide": 2246
+    },
+    {
+     "no": 2,
+     "id": 53792,
+     "name": "Pogorelskiy Boris",
+     "types": [],
+     "rtg": null,
+     "nat": 2176,
+     "fide": 2207
+    },
+    {
+     "no": 3,
+     "id": 55402,
+     "name": "Migalko Dmitriy",
+     "types": [],
+     "rtg": null,
+     "nat": 2087,
+     "fide": 2082
+    },
+    {
+     "no": 4,
+     "id": 46919,
+     "name": "Chernyy Andrey",
+     "types": [],
+     "rtg": null,
+     "nat": 2018,
+     "fide": 2105
+    },
+    {
+     "no": 5,
+     "id": 53009,
+     "name": "Markina Sofiia",
+     "types": [
+      "D"
+     ],
+     "rtg": null,
+     "nat": 1867,
+     "fide": 1972
+    },
+    {
+     "no": 6,
+     "id": 55611,
+     "name": "Menkov Ivan",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1855,
+     "fide": 1860
+    },
+    {
+     "no": 7,
+     "id": 53736,
+     "name": "Porter William",
+     "types": [],
+     "rtg": null,
+     "nat": 1432,
+     "fide": 1591
+    },
+    {
+     "no": 8,
+     "id": 58879,
+     "name": "Šarifullin Erik",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1375,
+     "fide": 1663
+    },
+    {
+     "no": 9,
+     "id": 62391,
+     "name": "Fokina Yeva",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1211,
+     "fide": 1500
+    },
+    {
+     "no": 10,
+     "id": 63517,
+     "name": "Marchenko Anastasia",
+     "types": [
+      "D"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 59852,
+     "name": "Bessonov Nikolai",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1454,
+     "fide": 1453
+    }
+   ],
+   "venue": "EA Hotel Populus, U Staré cihelny 2182",
+   "mail": "dresden2007@centrum.cz"
+  },
+  {
    "name": "Šachový klub 64 Plzeň A",
-   "cz": 211322,
+   "cz": 219222,
    "captain": "",
    "players": [
     {
@@ -388,336 +716,8 @@
    "mail": "mara.janous@seznam.cz"
   },
   {
-   "name": "TJ Bohemians Praha A",
-   "cz": 211327,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 53419,
-     "name": "Jakubše Tamae Severína",
-     "types": [
-      "D"
-     ],
-     "rtg": null,
-     "nat": 1924,
-     "fide": 2067
-    },
-    {
-     "no": 2,
-     "id": 47796,
-     "name": "Pásek Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1790,
-     "fide": 1867
-    },
-    {
-     "no": 3,
-     "id": 53450,
-     "name": "Lutskiy Mikhail",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1918,
-     "fide": 2038
-    },
-    {
-     "no": 4,
-     "id": 45191,
-     "name": "Rössler Erik",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1762,
-     "fide": 1915
-    },
-    {
-     "no": 5,
-     "id": 53099,
-     "name": "Černý Rodan",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1715,
-     "fide": 1887
-    },
-    {
-     "no": 6,
-     "id": 59995,
-     "name": "Mora Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": 1701,
-     "fide": 1757
-    },
-    {
-     "no": 7,
-     "id": 45623,
-     "name": "Tichý Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1838,
-     "fide": 1914
-    },
-    {
-     "no": 8,
-     "id": 53872,
-     "name": "Černý Ren",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1619,
-     "fide": 1774
-    },
-    {
-     "no": 9,
-     "id": 59173,
-     "name": "Baltynov Madi",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1586,
-     "fide": 1706
-    },
-    {
-     "no": 10,
-     "id": 49442,
-     "name": "Chon Jeremy",
-     "types": [],
-     "rtg": null,
-     "nat": 1672,
-     "fide": 1820
-    },
-    {
-     "no": 11,
-     "id": 56770,
-     "name": "Kroužek Jindřich František",
-     "types": [],
-     "rtg": null,
-     "nat": 1727,
-     "fide": 1827
-    },
-    {
-     "no": 12,
-     "id": 57964,
-     "name": "Koutný Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1413,
-     "fide": 1646
-    },
-    {
-     "no": 13,
-     "id": 50125,
-     "name": "Novák Kryštof",
-     "types": [],
-     "rtg": null,
-     "nat": 1458,
-     "fide": 1742
-    },
-    {
-     "no": 14,
-     "id": 55780,
-     "name": "Shamma Louis Shaheen",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1189,
-     "fide": 1500
-    },
-    {
-     "no": 15,
-     "id": 51621,
-     "name": "Gao Tianle",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1144,
-     "fide": 1513
-    },
-    {
-     "no": 16,
-     "id": 57543,
-     "name": "Daskin Erdinc",
-     "types": [],
-     "rtg": null,
-     "nat": 1330,
-     "fide": 1578
-    },
-    {
-     "no": 17,
-     "id": 60855,
-     "name": "Stránik Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 57374,
-     "name": "Urbanovský Jáchym",
-     "types": [],
-     "rtg": null,
-     "nat": 1413,
-     "fide": null
-    },
-    {
-     "no": 19,
-     "id": 50231,
-     "name": "Šereda Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1056,
-     "fide": null
-    },
-    {
-     "no": 20,
-     "id": 48554,
-     "name": "Dolanský Dominik",
-     "types": [],
-     "rtg": null,
-     "nat": 1028,
-     "fide": 1434
-    }
-   ],
-   "venue": "Hala Bohemians, Slovenská 2, Praha 10",
-   "mail": "ondra2001@volny.cz"
-  },
-  {
-   "name": "ŠK Aurora A",
-   "cz": 211324,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 55167,
-     "name": "Filindash Nikita",
-     "types": [
-      "H",
-      "M"
-     ],
-     "rtg": null,
-     "nat": 2280,
-     "fide": 2246
-    },
-    {
-     "no": 2,
-     "id": 53792,
-     "name": "Pogorelskiy Boris",
-     "types": [],
-     "rtg": null,
-     "nat": 2176,
-     "fide": 2207
-    },
-    {
-     "no": 3,
-     "id": 55402,
-     "name": "Migalko Dmitriy",
-     "types": [],
-     "rtg": null,
-     "nat": 2087,
-     "fide": 2082
-    },
-    {
-     "no": 4,
-     "id": 46919,
-     "name": "Chernyy Andrey",
-     "types": [],
-     "rtg": null,
-     "nat": 2018,
-     "fide": 2105
-    },
-    {
-     "no": 5,
-     "id": 53009,
-     "name": "Markina Sofiia",
-     "types": [
-      "D"
-     ],
-     "rtg": null,
-     "nat": 1867,
-     "fide": 1972
-    },
-    {
-     "no": 6,
-     "id": 55611,
-     "name": "Menkov Ivan",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1855,
-     "fide": 1860
-    },
-    {
-     "no": 7,
-     "id": 53736,
-     "name": "Porter William",
-     "types": [],
-     "rtg": null,
-     "nat": 1432,
-     "fide": 1591
-    },
-    {
-     "no": 8,
-     "id": 58879,
-     "name": "Šarifullin Erik",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1375,
-     "fide": 1663
-    },
-    {
-     "no": 9,
-     "id": 62391,
-     "name": "Fokina Yeva",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1211,
-     "fide": 1500
-    },
-    {
-     "no": 10,
-     "id": 63517,
-     "name": "Marchenko Anastasia",
-     "types": [
-      "D"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 59852,
-     "name": "Bessonov Nikolai",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1454,
-     "fide": 1453
-    }
-   ],
-   "venue": "EA Hotel Populus, U Staré cihelny 2182",
-   "mail": "dresden2007@centrum.cz"
-  },
-  {
    "name": "ŠK Aurora B",
-   "cz": 211325,
+   "cz": 219225,
    "captain": "",
    "players": [
     {
@@ -838,177 +838,8 @@
    "mail": "dresden2007@centrum.cz"
   },
   {
-   "name": "ŠK Duras DDM Ústí nad Labem A",
-   "cz": 211329,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 49382,
-     "name": "Mikulka Martin Michael",
-     "types": [],
-     "rtg": null,
-     "nat": 2126,
-     "fide": 2179
-    },
-    {
-     "no": 2,
-     "id": 45700,
-     "name": "Veverka Vladimír",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2052,
-     "fide": 2070
-    },
-    {
-     "no": 3,
-     "id": 57128,
-     "name": "Kříž Denis",
-     "types": [],
-     "rtg": null,
-     "nat": 1939,
-     "fide": 2033
-    },
-    {
-     "no": 4,
-     "id": 53323,
-     "name": "Zischka Vít",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1873,
-     "fide": 1852
-    },
-    {
-     "no": 5,
-     "id": 56923,
-     "name": "Krsek Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1777,
-     "fide": 1952
-    },
-    {
-     "no": 6,
-     "id": 55357,
-     "name": "Poliakov Ivan",
-     "types": [],
-     "rtg": null,
-     "nat": 1795,
-     "fide": 1907
-    },
-    {
-     "no": 7,
-     "id": 56850,
-     "name": "Zikranets Bohdan",
-     "types": [],
-     "rtg": null,
-     "nat": 1483,
-     "fide": 1734
-    },
-    {
-     "no": 8,
-     "id": 53434,
-     "name": "Řeháček Jan",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1623,
-     "fide": 1675
-    },
-    {
-     "no": 9,
-     "id": 58598,
-     "name": "Brecik Šimon",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1155,
-     "fide": 1555
-    },
-    {
-     "no": 10,
-     "id": 50473,
-     "name": "Stibor Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1627,
-     "fide": 1806
-    },
-    {
-     "no": 11,
-     "id": 56920,
-     "name": "Litoš Ondřej",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1797,
-     "fide": 1723
-    },
-    {
-     "no": 12,
-     "id": 53675,
-     "name": "Jeřábek Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 1480,
-     "fide": 1635
-    },
-    {
-     "no": 13,
-     "id": 53435,
-     "name": "Krucký Kryštof",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": 1491
-    },
-    {
-     "no": 14,
-     "id": 61190,
-     "name": "Franěk Prokop",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1019,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 60395,
-     "name": "Honchar Denys",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1327,
-     "fide": 1609
-    },
-    {
-     "no": 16,
-     "id": 63047,
-     "name": "Kulhavý Vojtěch",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "DDM, Velká Hradební 19, Ústí n. L",
-   "mail": "g4brejnik@seznam.cz"
-  },
-  {
    "name": "100 let Kobylisy",
-   "cz": 211328,
+   "cz": 219228,
    "captain": "",
    "players": [
     {
@@ -1216,8 +1047,177 @@
    "mail": "k.slovak@centrum.cz"
   },
   {
+   "name": "ŠK Duras DDM Ústí nad Labem A",
+   "cz": 219229,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 49382,
+     "name": "Mikulka Martin Michael",
+     "types": [],
+     "rtg": null,
+     "nat": 2126,
+     "fide": 2179
+    },
+    {
+     "no": 2,
+     "id": 45700,
+     "name": "Veverka Vladimír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2052,
+     "fide": 2070
+    },
+    {
+     "no": 3,
+     "id": 57128,
+     "name": "Kříž Denis",
+     "types": [],
+     "rtg": null,
+     "nat": 1939,
+     "fide": 2033
+    },
+    {
+     "no": 4,
+     "id": 53323,
+     "name": "Zischka Vít",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1873,
+     "fide": 1852
+    },
+    {
+     "no": 5,
+     "id": 56923,
+     "name": "Krsek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1777,
+     "fide": 1952
+    },
+    {
+     "no": 6,
+     "id": 55357,
+     "name": "Poliakov Ivan",
+     "types": [],
+     "rtg": null,
+     "nat": 1795,
+     "fide": 1907
+    },
+    {
+     "no": 7,
+     "id": 56850,
+     "name": "Zikranets Bohdan",
+     "types": [],
+     "rtg": null,
+     "nat": 1483,
+     "fide": 1734
+    },
+    {
+     "no": 8,
+     "id": 53434,
+     "name": "Řeháček Jan",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1623,
+     "fide": 1675
+    },
+    {
+     "no": 9,
+     "id": 58598,
+     "name": "Brecik Šimon",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1155,
+     "fide": 1555
+    },
+    {
+     "no": 10,
+     "id": 50473,
+     "name": "Stibor Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1627,
+     "fide": 1806
+    },
+    {
+     "no": 11,
+     "id": 56920,
+     "name": "Litoš Ondřej",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1797,
+     "fide": 1723
+    },
+    {
+     "no": 12,
+     "id": 53675,
+     "name": "Jeřábek Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1480,
+     "fide": 1635
+    },
+    {
+     "no": 13,
+     "id": 53435,
+     "name": "Krucký Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1491
+    },
+    {
+     "no": 14,
+     "id": 61190,
+     "name": "Franěk Prokop",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1019,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 60395,
+     "name": "Honchar Denys",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1327,
+     "fide": 1609
+    },
+    {
+     "no": 16,
+     "id": 63047,
+     "name": "Kulhavý Vojtěch",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "DDM, Velká Hradební 19, Ústí n. L",
+   "mail": "g4brejnik@seznam.cz"
+  },
+  {
    "name": "ŠŠ Vávra a Černoušek Unichess A",
-   "cz": 211326,
+   "cz": 219226,
    "captain": "",
    "players": [
     {

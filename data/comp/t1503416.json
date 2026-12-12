@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "TJ Sokol Dobrá C",
-   "cz": 216412,
+   "cz": 219219,
    "captain": "",
    "players": [
     {
@@ -135,8 +135,191 @@
    "mail": "tomasfilip1510@gmail.com"
   },
   {
+   "name": "TJ Bystřice",
+   "cz": 219212,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 14594,
+     "name": "Rusz Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1692,
+     "fide": 1787
+    },
+    {
+     "no": 2,
+     "id": 1507,
+     "name": "Heczko Rostislav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1857,
+     "fide": 1949
+    },
+    {
+     "no": 3,
+     "id": 8498,
+     "name": "Kwasek Andrzej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1776,
+     "fide": 1865
+    },
+    {
+     "no": 4,
+     "id": 1979,
+     "name": "Kukuczka Milan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1777,
+     "fide": 1869
+    },
+    {
+     "no": 5,
+     "id": 15610,
+     "name": "Kotas Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1719,
+     "fide": 1840
+    },
+    {
+     "no": 6,
+     "id": 28895,
+     "name": "Hudziec Bronislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1731,
+     "fide": 1830
+    },
+    {
+     "no": 7,
+     "id": 45014,
+     "name": "Filipczyk Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1367,
+     "fide": 1592
+    },
+    {
+     "no": 8,
+     "id": 32636,
+     "name": "Kluz Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1556,
+     "fide": 1700
+    }
+   ],
+   "venue": "Požární zbrojnice Bystřice 936",
+   "mail": "1szachista@gmail.com"
+  },
+  {
+   "name": "TJ Sokol Lhotka",
+   "cz": 219214,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 428,
+     "name": "Pán Vladimír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1919,
+     "fide": 1941
+    },
+    {
+     "no": 2,
+     "id": 545,
+     "name": "Vlášek Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1889,
+     "fide": 1932
+    },
+    {
+     "no": 3,
+     "id": 8492,
+     "name": "Prokop Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1795,
+     "fide": 1892
+    },
+    {
+     "no": 4,
+     "id": 45188,
+     "name": "Zeman Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1786,
+     "fide": 1866
+    },
+    {
+     "no": 5,
+     "id": 45395,
+     "name": "Genšerovský Milan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1663,
+     "fide": 1789
+    },
+    {
+     "no": 6,
+     "id": 16144,
+     "name": "Smolík Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1618,
+     "fide": 1777
+    },
+    {
+     "no": 7,
+     "id": 48039,
+     "name": "Ošťádal Vratislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1490,
+     "fide": 1629
+    },
+    {
+     "no": 8,
+     "id": 54516,
+     "name": "Pečínka Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1348,
+     "fide": 1551
+    },
+    {
+     "no": 9,
+     "id": 8494,
+     "name": "Prašivka Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1634,
+     "fide": null
+    }
+   ],
+   "venue": "Komunitní centrum Pod Ořechem, Lhotka 76",
+   "mail": "vlasek@aftermining.cz"
+  },
+  {
    "name": "TJ Sokol Dobrá D",
-   "cz": 216411,
+   "cz": 219218,
    "captain": "",
    "players": [
     {
@@ -272,7 +455,7 @@
   },
   {
    "name": "TJ TŽ Třinec E",
-   "cz": 216406,
+   "cz": 219213,
    "captain": "",
    "players": [
     {
@@ -410,191 +593,122 @@
    "mail": "arnost.boff@seznam.cz"
   },
   {
-   "name": "TJ Sokol Lhotka",
-   "cz": 216407,
+   "name": "TJ Sokol Metylovice",
+   "cz": 219220,
    "captain": "",
    "players": [
     {
      "no": 1,
-     "id": 428,
-     "name": "Pán Vladimír",
+     "id": 738,
+     "name": "Vysoglad Petr",
      "types": [
       "H"
      ],
      "rtg": null,
-     "nat": 1919,
-     "fide": 1941
+     "nat": 1841,
+     "fide": 1924
     },
     {
      "no": 2,
-     "id": 545,
-     "name": "Vlášek Roman",
+     "id": 47830,
+     "name": "Daniš Lumír",
      "types": [],
      "rtg": null,
-     "nat": 1889,
-     "fide": 1932
+     "nat": 1648,
+     "fide": 1762
     },
     {
      "no": 3,
-     "id": 8492,
-     "name": "Prokop Milan",
+     "id": 48569,
+     "name": "Žwak Stanislav",
      "types": [],
      "rtg": null,
-     "nat": 1795,
-     "fide": 1892
+     "nat": 1593,
+     "fide": 1737
     },
     {
      "no": 4,
-     "id": 45188,
-     "name": "Zeman Stanislav",
+     "id": 47936,
+     "name": "Babušek Libor",
      "types": [],
      "rtg": null,
-     "nat": 1786,
-     "fide": 1866
+     "nat": 1381,
+     "fide": 1613
     },
     {
      "no": 5,
-     "id": 45395,
-     "name": "Genšerovský Milan",
-     "types": [
-      "H"
-     ],
+     "id": 10603,
+     "name": "Lavrišin Jan",
+     "types": [],
      "rtg": null,
-     "nat": 1663,
-     "fide": 1789
+     "nat": 1391,
+     "fide": 1552
     },
     {
      "no": 6,
-     "id": 16144,
-     "name": "Smolík Josef",
+     "id": 53087,
+     "name": "Javorek Petr",
      "types": [],
      "rtg": null,
-     "nat": 1618,
-     "fide": 1777
+     "nat": 1116,
+     "fide": 1506
     },
     {
      "no": 7,
-     "id": 48039,
-     "name": "Ošťádal Vratislav",
+     "id": 55364,
+     "name": "Babinec Rostislav",
      "types": [],
      "rtg": null,
-     "nat": 1490,
-     "fide": 1629
+     "nat": 1397,
+     "fide": 1557
     },
     {
      "no": 8,
-     "id": 54516,
-     "name": "Pečínka Lukáš",
-     "types": [
-      "H"
-     ],
+     "id": 51483,
+     "name": "Šálek Miroslav",
+     "types": [],
      "rtg": null,
-     "nat": 1348,
-     "fide": 1551
+     "nat": 1254,
+     "fide": 1419
     },
     {
      "no": 9,
-     "id": 8494,
-     "name": "Prašivka Jan",
+     "id": 57463,
+     "name": "Stuchlý Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1233,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63778,
+     "name": "Pokorný Martin",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 47252,
+     "name": "Hajdušek Milan",
      "types": [],
      "rtg": null,
-     "nat": 1634,
+     "nat": null,
      "fide": null
     }
    ],
-   "venue": "Komunitní centrum Pod Ořechem, Lhotka 76",
-   "mail": "vlasek@aftermining.cz"
-  },
-  {
-   "name": "TJ Bystřice",
-   "cz": 216405,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 14594,
-     "name": "Rusz Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1692,
-     "fide": 1787
-    },
-    {
-     "no": 2,
-     "id": 1507,
-     "name": "Heczko Rostislav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1857,
-     "fide": 1949
-    },
-    {
-     "no": 3,
-     "id": 8498,
-     "name": "Kwasek Andrzej",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1776,
-     "fide": 1865
-    },
-    {
-     "no": 4,
-     "id": 1979,
-     "name": "Kukuczka Milan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1777,
-     "fide": 1869
-    },
-    {
-     "no": 5,
-     "id": 15610,
-     "name": "Kotas Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1719,
-     "fide": 1840
-    },
-    {
-     "no": 6,
-     "id": 28895,
-     "name": "Hudziec Bronislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1731,
-     "fide": 1830
-    },
-    {
-     "no": 7,
-     "id": 45014,
-     "name": "Filipczyk Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1367,
-     "fide": 1592
-    },
-    {
-     "no": 8,
-     "id": 32636,
-     "name": "Kluz Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1556,
-     "fide": 1700
-    }
-   ],
-   "venue": "Požární zbrojnice Bystřice 936",
-   "mail": "1szachista@gmail.com"
+   "venue": "Sokolovna Metylovice 111",
+   "mail": "blackboxes@centrum.cz"
   },
   {
    "name": "BŠŠ Frýdek-Místek F",
-   "cz": 216409,
+   "cz": 219216,
    "captain": "",
    "players": [
     {
@@ -784,8 +898,136 @@
    "mail": "zaruba@chessfm.cz"
   },
   {
+   "name": "TJ Dobratice",
+   "cz": 219221,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 2544,
+     "name": "Čubok Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1698,
+     "fide": 1765
+    },
+    {
+     "no": 2,
+     "id": 40641,
+     "name": "Chroboček Dušan",
+     "types": [],
+     "rtg": null,
+     "nat": 1567,
+     "fide": 1749
+    },
+    {
+     "no": 3,
+     "id": 61524,
+     "name": "Nytra Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1357,
+     "fide": 1505
+    },
+    {
+     "no": 4,
+     "id": 54248,
+     "name": "Fizerová Veronika",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1179,
+     "fide": 1579
+    },
+    {
+     "no": 5,
+     "id": 32212,
+     "name": "Rychlík Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1663,
+     "fide": 1767
+    },
+    {
+     "no": 6,
+     "id": 25007,
+     "name": "Golasovský Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1536,
+     "fide": 1715
+    },
+    {
+     "no": 7,
+     "id": 20962,
+     "name": "Vašut Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1442,
+     "fide": 1588
+    },
+    {
+     "no": 8,
+     "id": 39156,
+     "name": "Rucki Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1780,
+     "fide": 1754
+    },
+    {
+     "no": 9,
+     "id": 23331,
+     "name": "Kacíř Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1535,
+     "fide": 1740
+    },
+    {
+     "no": 10,
+     "id": 8279,
+     "name": "Klus Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1412,
+     "fide": 1612
+    },
+    {
+     "no": 11,
+     "id": 43647,
+     "name": "Gongol Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 13002,
+     "name": "Čubok Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1427,
+     "fide": 1568
+    },
+    {
+     "no": 13,
+     "id": 44269,
+     "name": "Špalek Karel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Zasedací místnost Obecního úřadu Dobratice",
+   "mail": "cubokm@seznam.cz"
+  },
+  {
    "name": "TJ TŽ Třinec D",
-   "cz": 216408,
+   "cz": 219215,
    "captain": "",
    "players": [
     {
@@ -932,120 +1174,8 @@
    "mail": "sobeklukas@centrum.cz"
   },
   {
-   "name": "TJ Sokol Metylovice",
-   "cz": 216413,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 738,
-     "name": "Vysoglad Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1841,
-     "fide": 1924
-    },
-    {
-     "no": 2,
-     "id": 47830,
-     "name": "Daniš Lumír",
-     "types": [],
-     "rtg": null,
-     "nat": 1648,
-     "fide": 1762
-    },
-    {
-     "no": 3,
-     "id": 48569,
-     "name": "Žwak Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1593,
-     "fide": 1737
-    },
-    {
-     "no": 4,
-     "id": 47936,
-     "name": "Babušek Libor",
-     "types": [],
-     "rtg": null,
-     "nat": 1381,
-     "fide": 1613
-    },
-    {
-     "no": 5,
-     "id": 10603,
-     "name": "Lavrišin Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1391,
-     "fide": 1552
-    },
-    {
-     "no": 6,
-     "id": 53087,
-     "name": "Javorek Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1116,
-     "fide": 1506
-    },
-    {
-     "no": 7,
-     "id": 55364,
-     "name": "Babinec Rostislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1397,
-     "fide": 1557
-    },
-    {
-     "no": 8,
-     "id": 51483,
-     "name": "Šálek Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1254,
-     "fide": 1419
-    },
-    {
-     "no": 9,
-     "id": 57463,
-     "name": "Stuchlý Jiří",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1233,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 63778,
-     "name": "Pokorný Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 47252,
-     "name": "Hajdušek Milan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Sokolovna Metylovice 111",
-   "mail": "blackboxes@centrum.cz"
-  },
-  {
    "name": "Sokol Brušperk B",
-   "cz": 216404,
+   "cz": 219211,
    "captain": "",
    "players": [
     {
@@ -1120,136 +1250,8 @@
    "mail": "adam.langermobile@gmail.com"
   },
   {
-   "name": "TJ Dobratice",
-   "cz": 216414,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 2544,
-     "name": "Čubok Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1698,
-     "fide": 1765
-    },
-    {
-     "no": 2,
-     "id": 40641,
-     "name": "Chroboček Dušan",
-     "types": [],
-     "rtg": null,
-     "nat": 1567,
-     "fide": 1749
-    },
-    {
-     "no": 3,
-     "id": 61524,
-     "name": "Nytra Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1357,
-     "fide": 1505
-    },
-    {
-     "no": 4,
-     "id": 54248,
-     "name": "Fizerová Veronika",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1179,
-     "fide": 1579
-    },
-    {
-     "no": 5,
-     "id": 32212,
-     "name": "Rychlík Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1663,
-     "fide": 1767
-    },
-    {
-     "no": 6,
-     "id": 25007,
-     "name": "Golasovský Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1536,
-     "fide": 1715
-    },
-    {
-     "no": 7,
-     "id": 20962,
-     "name": "Vašut Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1442,
-     "fide": 1588
-    },
-    {
-     "no": 8,
-     "id": 39156,
-     "name": "Rucki Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1780,
-     "fide": 1754
-    },
-    {
-     "no": 9,
-     "id": 23331,
-     "name": "Kacíř Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1535,
-     "fide": 1740
-    },
-    {
-     "no": 10,
-     "id": 8279,
-     "name": "Klus Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1412,
-     "fide": 1612
-    },
-    {
-     "no": 11,
-     "id": 43647,
-     "name": "Gongol Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 13002,
-     "name": "Čubok Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1427,
-     "fide": 1568
-    },
-    {
-     "no": 13,
-     "id": 44269,
-     "name": "Špalek Karel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Zasedací místnost Obecního úřadu Dobratice",
-   "mail": "cubokm@seznam.cz"
-  },
-  {
    "name": "BŠŠ Black Cat",
-   "cz": 216410,
+   "cz": 219217,
    "captain": "",
    "players": [
     {
@@ -1349,7 +1351,7 @@
      "types": [],
      "rtg": null,
      "nat": 1316,
-     "fide": 1455
+     "fide": null
     },
     {
      "no": 12,

@@ -11,147 +11,8 @@
  "leaderMail": "hnilickam@seznam.cz",
  "teams": [
   {
-   "name": "Spartak Adamov",
-   "cz": 216589,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 11779,
-     "name": "Polách Daneš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1896,
-     "fide": 1922
-    },
-    {
-     "no": 2,
-     "id": 4082,
-     "name": "Šmehlík Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1686,
-     "fide": 1924
-    },
-    {
-     "no": 3,
-     "id": 41270,
-     "name": "Dvořák Zdenek",
-     "types": [],
-     "rtg": null,
-     "nat": 1634,
-     "fide": 1848
-    },
-    {
-     "no": 4,
-     "id": 24579,
-     "name": "Ležák Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1621,
-     "fide": 1845
-    },
-    {
-     "no": 5,
-     "id": 5584,
-     "name": "Wiezner Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1616,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 62393,
-     "name": "Dúcky Peter",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 42795,
-     "name": "Sereda Vít",
-     "types": [],
-     "rtg": null,
-     "nat": 1163,
-     "fide": 1456
-    },
-    {
-     "no": 8,
-     "id": 39759,
-     "name": "Heinz Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1454,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 3442,
-     "name": "Bednář Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1559,
-     "fide": 1841
-    },
-    {
-     "no": 10,
-     "id": 54310,
-     "name": "Urbáni Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 42798,
-     "name": "Dvořák Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1015,
-     "fide": 1401
-    },
-    {
-     "no": 12,
-     "id": 55929,
-     "name": "Ležák Adam",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 60230,
-     "name": "Kubík Jáchym",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 55930,
-     "name": "Ležáková Barbora",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Komenského 322/6, Adamov (Klubovna Sp.)",
-   "mail": "zdenek.dvorak@centrum.cz"
-  },
-  {
    "name": "Sokol Jedovnice",
-   "cz": 216586,
+   "cz": 218913,
    "captain": "",
    "players": [
     {
@@ -291,8 +152,147 @@
    "mail": "janmatuska@seznam.cz"
   },
   {
+   "name": "Spartak Adamov",
+   "cz": 218916,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 11779,
+     "name": "Polách Daneš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1896,
+     "fide": 1922
+    },
+    {
+     "no": 2,
+     "id": 4082,
+     "name": "Šmehlík Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1686,
+     "fide": 1924
+    },
+    {
+     "no": 3,
+     "id": 41270,
+     "name": "Dvořák Zdenek",
+     "types": [],
+     "rtg": null,
+     "nat": 1634,
+     "fide": 1848
+    },
+    {
+     "no": 4,
+     "id": 24579,
+     "name": "Ležák Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1621,
+     "fide": 1845
+    },
+    {
+     "no": 5,
+     "id": 5584,
+     "name": "Wiezner Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1616,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 62393,
+     "name": "Dúcky Peter",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 42795,
+     "name": "Sereda Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1163,
+     "fide": 1456
+    },
+    {
+     "no": 8,
+     "id": 39759,
+     "name": "Heinz Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1454,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 3442,
+     "name": "Bednář Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1559,
+     "fide": 1841
+    },
+    {
+     "no": 10,
+     "id": 54310,
+     "name": "Urbáni Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 42798,
+     "name": "Dvořák Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1015,
+     "fide": 1401
+    },
+    {
+     "no": 12,
+     "id": 55929,
+     "name": "Ležák Adam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 60230,
+     "name": "Kubík Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 55930,
+     "name": "Ležáková Barbora",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Komenského 322/6, Adamov (Klubovna Sp.)",
+   "mail": "zdenek.dvorak@centrum.cz"
+  },
+  {
    "name": "ŠK Boskovice B",
-   "cz": 216585,
+   "cz": 218912,
    "captain": "",
    "players": [
     {
@@ -479,8 +479,161 @@
    "mail": "jakubprobost@seznam.cz"
   },
   {
+   "name": "ŠK Garde Lipovec C",
+   "cz": 218914,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 26032,
+     "name": "Jirásko Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1619,
+     "fide": 1779
+    },
+    {
+     "no": 2,
+     "id": 43715,
+     "name": "Piňos Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1150,
+     "fide": 1775
+    },
+    {
+     "no": 3,
+     "id": 7266,
+     "name": "Ševčík Luboš",
+     "types": [],
+     "rtg": null,
+     "nat": 1612,
+     "fide": 1836
+    },
+    {
+     "no": 4,
+     "id": 7265,
+     "name": "Ševčík Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1696,
+     "fide": 1796
+    },
+    {
+     "no": 5,
+     "id": 15590,
+     "name": "Kratochvíl Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1444,
+     "fide": 1756
+    },
+    {
+     "no": 6,
+     "id": 49698,
+     "name": "Vyskočil Viktor",
+     "types": [],
+     "rtg": null,
+     "nat": 1529,
+     "fide": 1610
+    },
+    {
+     "no": 7,
+     "id": 9911,
+     "name": "Sládek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1350,
+     "fide": 1686
+    },
+    {
+     "no": 8,
+     "id": 24647,
+     "name": "Šíbl Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1528,
+     "fide": 1622
+    },
+    {
+     "no": 9,
+     "id": 15598,
+     "name": "Šíbl Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1456,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 35547,
+     "name": "Ševčík Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1359,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 52700,
+     "name": "Vyskočil Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1277,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 43397,
+     "name": "Kovařík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1274,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 39882,
+     "name": "Celý Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1230,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 30948,
+     "name": "Růžička Ivo",
+     "types": [],
+     "rtg": null,
+     "nat": 1212,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 56884,
+     "name": "Vyskočil Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 59898,
+     "name": "Kolmačka Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Lipovec 318 (Dům Služeb-vchod ČP)",
+   "mail": "viktor.vyskocil@email.cz"
+  },
+  {
    "name": "TJ Sloup B",
-   "cz": 216588,
+   "cz": 218915,
    "captain": "",
    "players": [
     {
@@ -676,159 +829,6 @@
    ],
    "venue": "Úřad Městyse, Sloup 1",
    "mail": "frantisek.balaz@seznam.cz"
-  },
-  {
-   "name": "ŠK Garde Lipovec C",
-   "cz": 216587,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 26032,
-     "name": "Jirásko Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1619,
-     "fide": 1779
-    },
-    {
-     "no": 2,
-     "id": 43715,
-     "name": "Piňos Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1150,
-     "fide": 1775
-    },
-    {
-     "no": 3,
-     "id": 7266,
-     "name": "Ševčík Luboš",
-     "types": [],
-     "rtg": null,
-     "nat": 1612,
-     "fide": 1836
-    },
-    {
-     "no": 4,
-     "id": 7265,
-     "name": "Ševčík Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1696,
-     "fide": 1796
-    },
-    {
-     "no": 5,
-     "id": 15590,
-     "name": "Kratochvíl Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1444,
-     "fide": 1756
-    },
-    {
-     "no": 6,
-     "id": 49698,
-     "name": "Vyskočil Viktor",
-     "types": [],
-     "rtg": null,
-     "nat": 1529,
-     "fide": 1610
-    },
-    {
-     "no": 7,
-     "id": 9911,
-     "name": "Sládek Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1350,
-     "fide": 1686
-    },
-    {
-     "no": 8,
-     "id": 24647,
-     "name": "Šíbl Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1528,
-     "fide": 1622
-    },
-    {
-     "no": 9,
-     "id": 15598,
-     "name": "Šíbl Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1456,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 35547,
-     "name": "Ševčík Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1359,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 52700,
-     "name": "Vyskočil Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1277,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 43397,
-     "name": "Kovařík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1274,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 39882,
-     "name": "Celý Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1230,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 30948,
-     "name": "Růžička Ivo",
-     "types": [],
-     "rtg": null,
-     "nat": 1212,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 56884,
-     "name": "Vyskočil Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 59898,
-     "name": "Kolmačka Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Lipovec 318 (Dům Služeb-vchod ČP)",
-   "mail": "viktor.vyskocil@email.cz"
   }
  ],
  "rounds": [

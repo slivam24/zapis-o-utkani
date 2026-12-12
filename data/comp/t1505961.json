@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "ŠK TJ Dolní Benešov \"C\"",
-   "cz": 216888,
+   "cz": 218871,
    "captain": "Vavřínek Radomír",
    "players": [
     {
@@ -156,7 +156,7 @@
   },
   {
    "name": "Orel Opava \"B\"",
-   "cz": 216890,
+   "cz": 218873,
    "captain": "Jaššo Slavomír",
    "players": [
     {
@@ -353,7 +353,7 @@
   },
   {
    "name": "Slezan Opava \"D\"",
-   "cz": 216892,
+   "cz": 218875,
    "captain": "Hromada Jan",
    "players": [
     {
@@ -522,8 +522,102 @@
    "mail": "jhropava@seznam.cz"
   },
   {
+   "name": "ŠK Darkovičky",
+   "cz": 218876,
+   "captain": "Moravec Šimon",
+   "players": [
+    {
+     "no": 1,
+     "id": 1910,
+     "name": "Píša Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1739,
+     "fide": 1782
+    },
+    {
+     "no": 2,
+     "id": 11234,
+     "name": "Navrat Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1658,
+     "fide": 1715
+    },
+    {
+     "no": 3,
+     "id": 10101,
+     "name": "Moravec Šimon",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1599,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 10106,
+     "name": "Smolka Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1599,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 10099,
+     "name": "Moravec Jindřich",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1533,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 10105,
+     "name": "Chvěja Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1574,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 10103,
+     "name": "Fojtík Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1594,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 11233,
+     "name": "Kudláček Bohuslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1533,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 31219,
+     "name": "Kajánek Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1330,
+     "fide": null
+    }
+   ],
+   "venue": "Restaurace U Šenkýřky, Kozmická 210/4 (u kaple)",
+   "mail": "pavel.smolka@email.cz"
+  },
+  {
    "name": "TJ Sokol Kobeřice \"A\"",
-   "cz": 216889,
+   "cz": 218872,
    "captain": "Mrovec Jakub",
    "players": [
     {
@@ -715,102 +809,125 @@
    "mail": "chess-koberice@centrum.cz"
   },
   {
-   "name": "ŠK Darkovičky",
-   "cz": 216893,
-   "captain": "Moravec Šimon",
+   "name": "SK Kravaře \"A\"",
+   "cz": 218877,
+   "captain": "",
    "players": [
     {
      "no": 1,
-     "id": 1910,
-     "name": "Píša Vladimír",
+     "id": 14904,
+     "name": "Godovský Jiří",
      "types": [],
      "rtg": null,
-     "nat": 1739,
-     "fide": 1782
+     "nat": 1832,
+     "fide": 1896
     },
     {
      "no": 2,
-     "id": 11234,
-     "name": "Navrat Roman",
+     "id": 8825,
+     "name": "Josefus Marek",
      "types": [],
      "rtg": null,
-     "nat": 1658,
-     "fide": 1715
+     "nat": 1808,
+     "fide": 1918
     },
     {
      "no": 3,
-     "id": 10101,
-     "name": "Moravec Šimon",
-     "types": [
-      "K"
-     ],
+     "id": 40619,
+     "name": "Petřik Alfred",
+     "types": [],
      "rtg": null,
-     "nat": 1599,
-     "fide": null
+     "nat": 1697,
+     "fide": 1788
     },
     {
      "no": 4,
-     "id": 10106,
-     "name": "Smolka Pavel",
+     "id": 35666,
+     "name": "Premus Jan",
      "types": [],
      "rtg": null,
-     "nat": 1599,
-     "fide": null
+     "nat": 1619,
+     "fide": 1750
     },
     {
      "no": 5,
-     "id": 10099,
-     "name": "Moravec Jindřich",
-     "types": [
-      "ZK"
-     ],
+     "id": 48027,
+     "name": "Weczerek Max",
+     "types": [],
      "rtg": null,
-     "nat": 1533,
-     "fide": null
+     "nat": 1620,
+     "fide": 1790
     },
     {
      "no": 6,
-     "id": 10105,
-     "name": "Chvěja Roman",
+     "id": 32974,
+     "name": "Kramář Filip",
      "types": [],
      "rtg": null,
-     "nat": 1574,
-     "fide": null
+     "nat": 1708,
+     "fide": 1868
     },
     {
      "no": 7,
-     "id": 10103,
-     "name": "Fojtík Josef",
+     "id": 16005,
+     "name": "Glabasňa Tomáš",
      "types": [],
      "rtg": null,
-     "nat": 1594,
-     "fide": null
+     "nat": 1511,
+     "fide": 1697
     },
     {
      "no": 8,
-     "id": 11233,
-     "name": "Kudláček Bohuslav",
+     "id": 16006,
+     "name": "Glinz Leo",
      "types": [],
      "rtg": null,
-     "nat": 1533,
-     "fide": null
+     "nat": 1743,
+     "fide": 1855
     },
     {
      "no": 9,
-     "id": 31219,
-     "name": "Kajánek Petr",
+     "id": 29419,
+     "name": "Glinz Roman",
      "types": [],
      "rtg": null,
-     "nat": 1330,
+     "nat": 1364,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 45279,
+     "name": "Sander Herbert",
+     "types": [],
+     "rtg": null,
+     "nat": 1054,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 32973,
+     "name": "Peřina Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1417,
+     "fide": 1655
+    },
+    {
+     "no": 12,
+     "id": 57726,
+     "name": "Slaný Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1108,
      "fide": null
     }
    ],
-   "venue": "Restaurace U Šenkýřky, Kozmická 210/4 (u kaple)",
-   "mail": "pavel.smolka@email.cz"
+   "venue": "Olšinky, 747 21 Kravaře Sportovní areál",
+   "mail": "tomas.glabasna@seznam.cz"
   },
   {
    "name": "ŠK Píšť \"A\"",
-   "cz": 216891,
+   "cz": 218874,
    "captain": "Škrob Jaroslav",
    "players": [
     {
@@ -966,125 +1083,8 @@
    "mail": "jaroslav.skrob@seznam.cz"
   },
   {
-   "name": "SK Kravaře \"A\"",
-   "cz": 216894,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 14904,
-     "name": "Godovský Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1832,
-     "fide": 1896
-    },
-    {
-     "no": 2,
-     "id": 8825,
-     "name": "Josefus Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1808,
-     "fide": 1918
-    },
-    {
-     "no": 3,
-     "id": 40619,
-     "name": "Petřik Alfred",
-     "types": [],
-     "rtg": null,
-     "nat": 1697,
-     "fide": 1788
-    },
-    {
-     "no": 4,
-     "id": 35666,
-     "name": "Premus Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1619,
-     "fide": 1750
-    },
-    {
-     "no": 5,
-     "id": 48027,
-     "name": "Weczerek Max",
-     "types": [],
-     "rtg": null,
-     "nat": 1620,
-     "fide": 1790
-    },
-    {
-     "no": 6,
-     "id": 32974,
-     "name": "Kramář Filip",
-     "types": [],
-     "rtg": null,
-     "nat": 1708,
-     "fide": 1868
-    },
-    {
-     "no": 7,
-     "id": 16005,
-     "name": "Glabasňa Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1511,
-     "fide": 1697
-    },
-    {
-     "no": 8,
-     "id": 16006,
-     "name": "Glinz Leo",
-     "types": [],
-     "rtg": null,
-     "nat": 1743,
-     "fide": 1855
-    },
-    {
-     "no": 9,
-     "id": 29419,
-     "name": "Glinz Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1364,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 45279,
-     "name": "Sander Herbert",
-     "types": [],
-     "rtg": null,
-     "nat": 1054,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 32973,
-     "name": "Peřina Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1417,
-     "fide": 1655
-    },
-    {
-     "no": 12,
-     "id": 57726,
-     "name": "Slaný Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1108,
-     "fide": null
-    }
-   ],
-   "venue": "Olšinky, 747 21 Kravaře Sportovní areál",
-   "mail": "tomas.glabasna@seznam.cz"
-  },
-  {
    "name": "ŠK 1935 Bolatice",
-   "cz": 216896,
+   "cz": 218879,
    "captain": "Pavera Pavel",
    "players": [
     {
@@ -1216,7 +1216,7 @@
   },
   {
    "name": "ŠK Dolní Benešov \"D\"",
-   "cz": 216897,
+   "cz": 218880,
    "captain": "Gregořica Artur",
    "players": [
     {
@@ -1411,7 +1411,7 @@
   },
   {
    "name": "ŠO TJ Vítkov \"B\"",
-   "cz": 216895,
+   "cz": 218878,
    "captain": "Vlček Antonín",
    "players": [
     {

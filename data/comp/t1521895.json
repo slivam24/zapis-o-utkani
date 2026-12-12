@@ -12,350 +12,8 @@
  "leaderMail": "lmach139@gmail.com",
  "teams": [
   {
-   "name": "ŠO TJ Sokol Lužany",
-   "cz": 216764,
-   "captain": "Mach Ladislav",
-   "players": [
-    {
-     "no": 1,
-     "id": 10643,
-     "name": "Málek Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1714,
-     "fide": 1797
-    },
-    {
-     "no": 2,
-     "id": 42278,
-     "name": "Kůtek Jiří",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1649,
-     "fide": 1756
-    },
-    {
-     "no": 3,
-     "id": 10635,
-     "name": "Bičiště Petr",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1581,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 37120,
-     "name": "Horáček Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1585,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 10640,
-     "name": "Mach Ladislav",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1465,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 35607,
-     "name": "Špáta Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1164,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 52865,
-     "name": "Bičiště Adam",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1318,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 58690,
-     "name": "Špáta Patrik",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Zasedací místnost OÚ Lužany (vedle pošty)",
-   "mail": "lmach139@gmail.com"
-  },
-  {
-   "name": "TJ Jiskra Nový Bydžov B",
-   "cz": 216757,
-   "captain": "Mansfeld Jaromír",
-   "players": [
-    {
-     "no": 1,
-     "id": 46187,
-     "name": "Bednář Miloš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1942,
-     "fide": 1987
-    },
-    {
-     "no": 2,
-     "id": 7988,
-     "name": "Mrázek Vladimír",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1701,
-     "fide": 1786
-    },
-    {
-     "no": 3,
-     "id": 39796,
-     "name": "Mansfeld Jaromír",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1536,
-     "fide": 1703
-    },
-    {
-     "no": 4,
-     "id": 46281,
-     "name": "Karásek Vít",
-     "types": [],
-     "rtg": null,
-     "nat": 1278,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 62629,
-     "name": "Stehlík Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1532,
-     "fide": 1651
-    },
-    {
-     "no": 6,
-     "id": 35742,
-     "name": "Boura Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": 1350,
-     "fide": 1540
-    },
-    {
-     "no": 7,
-     "id": 49609,
-     "name": "Suchý Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1334,
-     "fide": 1588
-    },
-    {
-     "no": 8,
-     "id": 18922,
-     "name": "Etrych Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1330,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 54145,
-     "name": "Král Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1425,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 54144,
-     "name": "Klečka Rudolf",
-     "types": [],
-     "rtg": null,
-     "nat": 1288,
-     "fide": null
-    }
-   ],
-   "venue": "TJ Jiskra Nový Bydžov, Revoluční 773",
-   "mail": "mn@gnb.cz"
-  },
-  {
-   "name": "ŠK Šachonoše",
-   "cz": 216763,
-   "captain": "Mareš Štěpán",
-   "players": [
-    {
-     "no": 1,
-     "id": 40651,
-     "name": "Mareš Štěpán",
-     "types": [
-      "H",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1865,
-     "fide": 1940
-    },
-    {
-     "no": 2,
-     "id": 8387,
-     "name": "Prouza Tomáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1876,
-     "fide": 1908
-    },
-    {
-     "no": 3,
-     "id": 54102,
-     "name": "Ludvík Ladislav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1433,
-     "fide": 1833
-    },
-    {
-     "no": 4,
-     "id": 63550,
-     "name": "Konopáč Albert",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 54344,
-     "name": "Netík Lukáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1528,
-     "fide": 1590
-    },
-    {
-     "no": 6,
-     "id": 7449,
-     "name": "Váša Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 43876,
-     "name": "Mareš Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1477,
-     "fide": 1686
-    },
-    {
-     "no": 8,
-     "id": 63551,
-     "name": "Johnson Finn",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 63618,
-     "name": "Bia Daniele",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 63499,
-     "name": "Karmáček Prokop",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 63552,
-     "name": "Karmáček Prokop",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63600,
-     "name": "Štíhél Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 63575,
-     "name": "Hlava Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 63498,
-     "name": "Stejskalová Klára",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Kolonáda, nám. Svobody 4, Janské Lázně",
-   "mail": "sachy.jlazne@seznam.cz"
-  },
-  {
    "name": "ŠK Sobotka B",
-   "cz": 216759,
+   "cz": 218990,
    "captain": "Rejman Jindřich",
    "players": [
     {
@@ -460,7 +118,7 @@
   },
   {
    "name": "CIS Lázně Bělohrad B",
-   "cz": 216755,
+   "cz": 218986,
    "captain": "Kopysov Filip",
    "players": [
     {
@@ -641,110 +299,219 @@
      "rtg": null,
      "nat": 1359,
      "fide": 1650
+    },
+    {
+     "no": 20,
+     "id": 64273,
+     "name": "Smola Oliver",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
     }
    ],
    "venue": "Vachkova 644, Lázně Bělohrad",
    "mail": "filipkopysov@seznam.cz"
   },
   {
-   "name": "TJ Jiskra Nový Bydžov C",
-   "cz": 216762,
-   "captain": "Baťka Josef",
+   "name": "ŠO TJ Sokol Lužany",
+   "cz": 218995,
+   "captain": "Mach Ladislav",
    "players": [
     {
      "no": 1,
-     "id": 17128,
-     "name": "Vaníček Lukáš",
-     "types": [
-      "V"
-     ],
+     "id": 10643,
+     "name": "Málek Tomáš",
+     "types": [],
      "rtg": null,
-     "nat": 1666,
-     "fide": 1778
+     "nat": 1714,
+     "fide": 1797
     },
     {
      "no": 2,
-     "id": 6999,
-     "name": "Tichý Václav",
+     "id": 42278,
+     "name": "Kůtek Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1649,
+     "fide": 1756
+    },
+    {
+     "no": 3,
+     "id": 10635,
+     "name": "Bičiště Petr",
      "types": [
       "ZK"
      ],
      "rtg": null,
-     "nat": 1529,
-     "fide": 1618
+     "nat": 1581,
+     "fide": null
     },
     {
-     "no": 3,
-     "id": 5999,
-     "name": "Baťka Josef",
+     "no": 4,
+     "id": 37120,
+     "name": "Horáček Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1585,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 10640,
+     "name": "Mach Ladislav",
      "types": [
       "K"
      ],
      "rtg": null,
-     "nat": 1558,
-     "fide": 1741
-    },
-    {
-     "no": 4,
-     "id": 42301,
-     "name": "Ficek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1652,
-     "fide": 1788
-    },
-    {
-     "no": 5,
-     "id": 61587,
-     "name": "Chmyr Yevhen",
-     "types": [],
-     "rtg": null,
-     "nat": 1037,
+     "nat": 1465,
      "fide": null
     },
     {
      "no": 6,
-     "id": 54146,
-     "name": "Krym Jaroslav",
+     "id": 35607,
+     "name": "Špáta Vladimír",
      "types": [],
      "rtg": null,
-     "nat": null,
+     "nat": 1164,
      "fide": null
     },
     {
      "no": 7,
-     "id": 55181,
-     "name": "Brož Martin",
-     "types": [],
+     "id": 52865,
+     "name": "Bičiště Adam",
+     "types": [
+      "H"
+     ],
      "rtg": null,
-     "nat": 1056,
+     "nat": 1318,
      "fide": null
     },
     {
      "no": 8,
-     "id": 46280,
-     "name": "Čihák Jan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 63824,
-     "name": "Navrátil Miloslav",
-     "types": [],
+     "id": 58690,
+     "name": "Špáta Patrik",
+     "types": [
+      "H"
+     ],
      "rtg": null,
      "nat": null,
      "fide": null
     }
    ],
+   "venue": "Zasedací místnost OÚ Lužany (vedle pošty)",
+   "mail": "lmach139@gmail.com"
+  },
+  {
+   "name": "TJ Jiskra Nový Bydžov B",
+   "cz": 218988,
+   "captain": "Mansfeld Jaromír",
+   "players": [
+    {
+     "no": 1,
+     "id": 46187,
+     "name": "Bednář Miloš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1942,
+     "fide": 1987
+    },
+    {
+     "no": 2,
+     "id": 7988,
+     "name": "Mrázek Vladimír",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1701,
+     "fide": 1786
+    },
+    {
+     "no": 3,
+     "id": 39796,
+     "name": "Mansfeld Jaromír",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1536,
+     "fide": 1703
+    },
+    {
+     "no": 4,
+     "id": 46281,
+     "name": "Karásek Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1278,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 62629,
+     "name": "Stehlík Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1532,
+     "fide": 1651
+    },
+    {
+     "no": 6,
+     "id": 35742,
+     "name": "Boura Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1350,
+     "fide": 1540
+    },
+    {
+     "no": 7,
+     "id": 49609,
+     "name": "Suchý Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1334,
+     "fide": 1588
+    },
+    {
+     "no": 8,
+     "id": 18922,
+     "name": "Etrych Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1330,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 54145,
+     "name": "Král Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1425,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 54144,
+     "name": "Klečka Rudolf",
+     "types": [],
+     "rtg": null,
+     "nat": 1288,
+     "fide": null
+    }
+   ],
    "venue": "TJ Jiskra Nový Bydžov, Revoluční 773",
-   "mail": "josef.batka@seznam.cz"
+   "mail": "mn@gnb.cz"
   },
   {
    "name": "TJ Spartak Vrchlabí B",
-   "cz": 216760,
+   "cz": 218991,
    "captain": "Šafařík Radim",
    "players": [
     {
@@ -881,8 +648,250 @@
    "mail": "radimek.hudrais@seznam.cz"
   },
   {
+   "name": "ŠK Šachonoše",
+   "cz": 218994,
+   "captain": "Mareš Štěpán",
+   "players": [
+    {
+     "no": 1,
+     "id": 40651,
+     "name": "Mareš Štěpán",
+     "types": [
+      "H",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1865,
+     "fide": 1940
+    },
+    {
+     "no": 2,
+     "id": 8387,
+     "name": "Prouza Tomáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1876,
+     "fide": 1908
+    },
+    {
+     "no": 3,
+     "id": 54102,
+     "name": "Ludvík Ladislav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1433,
+     "fide": 1833
+    },
+    {
+     "no": 4,
+     "id": 63550,
+     "name": "Konopáč Albert",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 54344,
+     "name": "Netík Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1528,
+     "fide": 1590
+    },
+    {
+     "no": 6,
+     "id": 7449,
+     "name": "Váša Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 43876,
+     "name": "Mareš Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1477,
+     "fide": 1686
+    },
+    {
+     "no": 8,
+     "id": 63551,
+     "name": "Johnson Finn",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 63618,
+     "name": "Bia Daniele",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63499,
+     "name": "Karmáček Prokop",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 63552,
+     "name": "Karmáček Prokop",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63600,
+     "name": "Štíhél Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 63575,
+     "name": "Hlava Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63498,
+     "name": "Stejskalová Klára",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Kolonáda, nám. Svobody 4, Janské Lázně",
+   "mail": "sachy.jlazne@seznam.cz"
+  },
+  {
+   "name": "TJ Jiskra Nový Bydžov C",
+   "cz": 218993,
+   "captain": "Baťka Josef",
+   "players": [
+    {
+     "no": 1,
+     "id": 17128,
+     "name": "Vaníček Lukáš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1666,
+     "fide": 1778
+    },
+    {
+     "no": 2,
+     "id": 6999,
+     "name": "Tichý Václav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1529,
+     "fide": 1618
+    },
+    {
+     "no": 3,
+     "id": 5999,
+     "name": "Baťka Josef",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1558,
+     "fide": 1741
+    },
+    {
+     "no": 4,
+     "id": 42301,
+     "name": "Ficek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1652,
+     "fide": 1788
+    },
+    {
+     "no": 5,
+     "id": 61587,
+     "name": "Chmyr Yevhen",
+     "types": [],
+     "rtg": null,
+     "nat": 1037,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 54146,
+     "name": "Krym Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 55181,
+     "name": "Brož Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1056,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 46280,
+     "name": "Čihák Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 63824,
+     "name": "Navrátil Miloslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "TJ Jiskra Nový Bydžov, Revoluční 773",
+   "mail": "josef.batka@seznam.cz"
+  },
+  {
    "name": "Šachklub Jilemnice",
-   "cz": 216761,
+   "cz": 218992,
    "captain": "Pitrmuc Ondřej",
    "players": [
     {
@@ -1038,117 +1047,8 @@
    "mail": "ondrejpitrmuc@gmail.com"
   },
   {
-   "name": "ŠK Lomnice n/Pop. C",
-   "cz": 216758,
-   "captain": "Blažek Dušan",
-   "players": [
-    {
-     "no": 1,
-     "id": 2811,
-     "name": "Blažek Dušan",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2057,
-     "fide": 2026
-    },
-    {
-     "no": 2,
-     "id": 45250,
-     "name": "Vytlačil Václav",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1699,
-     "fide": 1790
-    },
-    {
-     "no": 3,
-     "id": 13990,
-     "name": "Rozumek Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1640,
-     "fide": 1814
-    },
-    {
-     "no": 4,
-     "id": 5807,
-     "name": "Dlouhý Milan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1664,
-     "fide": 1767
-    },
-    {
-     "no": 5,
-     "id": 7931,
-     "name": "Mikule Zdeněk",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1657,
-     "fide": 1776
-    },
-    {
-     "no": 6,
-     "id": 2856,
-     "name": "Volman Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 1513,
-     "fide": 1629
-    },
-    {
-     "no": 7,
-     "id": 6897,
-     "name": "Schovánek Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1567,
-     "fide": 1711
-    },
-    {
-     "no": 8,
-     "id": 56881,
-     "name": "Burian Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1090,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 62134,
-     "name": "Mejsnarová Alžběta",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 62133,
-     "name": "Chlum Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Středisko volného času Sluníčko, Komenského 1037, Lomnice n/Pop.",
-   "mail": "dublazek@centrum.cz"
-  },
-  {
    "name": "TJ Lokomotiva Trutnov B",
-   "cz": 216756,
+   "cz": 218987,
    "captain": "Kozel Jiří",
    "players": [
     {
@@ -1346,6 +1246,115 @@
    ],
    "venue": "Národní dům, Národní 199, Trutnov",
    "mail": "jirkakozell@seznam.cz"
+  },
+  {
+   "name": "ŠK Lomnice n/Pop. C",
+   "cz": 218989,
+   "captain": "Blažek Dušan",
+   "players": [
+    {
+     "no": 1,
+     "id": 2811,
+     "name": "Blažek Dušan",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2057,
+     "fide": 2026
+    },
+    {
+     "no": 2,
+     "id": 45250,
+     "name": "Vytlačil Václav",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1699,
+     "fide": 1790
+    },
+    {
+     "no": 3,
+     "id": 13990,
+     "name": "Rozumek Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1640,
+     "fide": 1814
+    },
+    {
+     "no": 4,
+     "id": 5807,
+     "name": "Dlouhý Milan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1664,
+     "fide": 1767
+    },
+    {
+     "no": 5,
+     "id": 7931,
+     "name": "Mikule Zdeněk",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1657,
+     "fide": 1776
+    },
+    {
+     "no": 6,
+     "id": 2856,
+     "name": "Volman Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1513,
+     "fide": 1629
+    },
+    {
+     "no": 7,
+     "id": 6897,
+     "name": "Schovánek Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1567,
+     "fide": 1711
+    },
+    {
+     "no": 8,
+     "id": 56881,
+     "name": "Burian Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1090,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62134,
+     "name": "Mejsnarová Alžběta",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62133,
+     "name": "Chlum Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Středisko volného času Sluníčko, Komenského 1037, Lomnice n/Pop.",
+   "mail": "dublazek@centrum.cz"
   }
  ],
  "rounds": [

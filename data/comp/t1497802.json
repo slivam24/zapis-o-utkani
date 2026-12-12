@@ -12,111 +12,8 @@
  "leaderMail": "smajzr@email.cz",
  "teams": [
   {
-   "name": "ŠK Dolní Čermná",
-   "cz": 216605,
-   "captain": "Marek Jan",
-   "players": [
-    {
-     "no": 1,
-     "id": 24614,
-     "name": "Soural Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1593,
-     "fide": 1801
-    },
-    {
-     "no": 2,
-     "id": 11648,
-     "name": "Merta Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1694,
-     "fide": 1816
-    },
-    {
-     "no": 3,
-     "id": 10181,
-     "name": "Motl Ladislav",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1549,
-     "fide": 1745
-    },
-    {
-     "no": 4,
-     "id": 10180,
-     "name": "Merta Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1789,
-     "fide": 1859
-    },
-    {
-     "no": 5,
-     "id": 61823,
-     "name": "Roller Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1326,
-     "fide": 1722
-    },
-    {
-     "no": 6,
-     "id": 14154,
-     "name": "Marek Jan",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1410,
-     "fide": 1673
-    },
-    {
-     "no": 7,
-     "id": 10209,
-     "name": "Židek Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1656,
-     "fide": 1812
-    },
-    {
-     "no": 8,
-     "id": 12710,
-     "name": "Mareš Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1669,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 14158,
-     "name": "Nikl Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1584,
-     "fide": 1763
-    },
-    {
-     "no": 10,
-     "id": 32598,
-     "name": "Seidl Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1575,
-     "fide": 1746
-    }
-   ],
-   "venue": "Hasičský dům Dolní Čermná 314",
-   "mail": "kukobus@seznam.cz"
-  },
-  {
    "name": "Sokol Mistrovice",
-   "cz": 216602,
+   "cz": 219250,
    "captain": "Janota Jiří",
    "players": [
     {
@@ -257,7 +154,7 @@
   },
   {
    "name": "ŠO Horní Čermná B",
-   "cz": 216608,
+   "cz": 219256,
    "captain": "Balcar Vojtěch",
    "players": [
     {
@@ -446,133 +343,111 @@
    "mail": "vojta.balcar13@seznam.cz"
   },
   {
-   "name": "ŠO K a.s. Kunvald B",
-   "cz": 216606,
-   "captain": "Krčmář Stanislav",
+   "name": "ŠK Dolní Čermná",
+   "cz": 219253,
+   "captain": "Marek Jan",
    "players": [
     {
      "no": 1,
-     "id": 10171,
-     "name": "Hodek Roman",
-     "types": [
-      "V",
-      "ZK"
-     ],
+     "id": 24614,
+     "name": "Soural Tomáš",
+     "types": [],
      "rtg": null,
      "nat": 1593,
-     "fide": 1739
+     "fide": 1801
     },
     {
      "no": 2,
-     "id": 11647,
-     "name": "Krčmář Stanislav",
-     "types": [
-      "V",
-      "K"
-     ],
+     "id": 11648,
+     "name": "Merta Michal",
+     "types": [],
      "rtg": null,
-     "nat": 1546,
-     "fide": 1713
+     "nat": 1694,
+     "fide": 1816
     },
     {
      "no": 3,
-     "id": 15930,
-     "name": "Hejl Petr",
-     "types": [],
+     "id": 10181,
+     "name": "Motl Ladislav",
+     "types": [
+      "ZK"
+     ],
      "rtg": null,
-     "nat": 1547,
-     "fide": 1706
+     "nat": 1549,
+     "fide": 1745
     },
     {
      "no": 4,
-     "id": 28673,
-     "name": "Bém Tomáš",
+     "id": 10180,
+     "name": "Merta Josef",
      "types": [],
      "rtg": null,
-     "nat": 1389,
-     "fide": 1623
+     "nat": 1789,
+     "fide": 1859
     },
     {
      "no": 5,
-     "id": 45041,
-     "name": "Hejkrlík Petr",
+     "id": 61823,
+     "name": "Roller Radek",
      "types": [],
      "rtg": null,
-     "nat": 1357,
-     "fide": 1630
+     "nat": 1326,
+     "fide": 1722
     },
     {
      "no": 6,
-     "id": 12707,
-     "name": "Vymetálek Tomáš",
-     "types": [],
+     "id": 14154,
+     "name": "Marek Jan",
+     "types": [
+      "K"
+     ],
      "rtg": null,
-     "nat": 1439,
-     "fide": 1628
+     "nat": 1410,
+     "fide": 1673
     },
     {
      "no": 7,
-     "id": 45647,
-     "name": "Vágnerová Eliška",
+     "id": 10209,
+     "name": "Židek Pavel",
      "types": [],
      "rtg": null,
-     "nat": 1262,
-     "fide": 1728
+     "nat": 1656,
+     "fide": 1812
     },
     {
      "no": 8,
-     "id": 14954,
-     "name": "Kopal Vladimír",
-     "types": [
-      "H"
-     ],
+     "id": 12710,
+     "name": "Mareš Petr",
+     "types": [],
      "rtg": null,
-     "nat": 1468,
-     "fide": 1676
+     "nat": 1669,
+     "fide": null
     },
     {
      "no": 9,
-     "id": 43554,
-     "name": "Obermajerová Gabriela",
+     "id": 14158,
+     "name": "Nikl Josef",
      "types": [],
      "rtg": null,
-     "nat": 1162,
-     "fide": 1473
+     "nat": 1584,
+     "fide": 1763
     },
     {
      "no": 10,
-     "id": 57667,
-     "name": "Mrázek Jiří",
+     "id": 32598,
+     "name": "Seidl Pavel",
      "types": [],
      "rtg": null,
-     "nat": 1440,
-     "fide": 1856
-    },
-    {
-     "no": 11,
-     "id": 11651,
-     "name": "Pácha Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1524,
-     "fide": 1735
-    },
-    {
-     "no": 12,
-     "id": 56444,
-     "name": "Dlabka Vilém",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
+     "nat": 1575,
+     "fide": 1746
     }
    ],
-   "venue": "Hospůdka Na Salaši Kunvald (vedle fotbalového hřiště) a poslední kolo",
-   "mail": "kr.stanislav@seznam.cz"
+   "venue": "Hasičský dům Dolní Čermná 314",
+   "mail": "kukobus@seznam.cz"
   },
   {
    "name": "ŠO K a.s. Kunvald C",
-   "cz": 216610,
+   "cz": 219258,
    "captain": "Rusz Roman",
    "players": [
     {
@@ -707,7 +582,7 @@
   },
   {
    "name": "SK Řetůvka B",
-   "cz": 216607,
+   "cz": 219255,
    "captain": "Němeček David",
    "players": [
     {
@@ -833,8 +708,133 @@
    "mail": "davenemecek@seznam.cz"
   },
   {
+   "name": "ŠO K a.s. Kunvald B",
+   "cz": 219254,
+   "captain": "Krčmář Stanislav",
+   "players": [
+    {
+     "no": 1,
+     "id": 10171,
+     "name": "Hodek Roman",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1593,
+     "fide": 1739
+    },
+    {
+     "no": 2,
+     "id": 11647,
+     "name": "Krčmář Stanislav",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1546,
+     "fide": 1713
+    },
+    {
+     "no": 3,
+     "id": 15930,
+     "name": "Hejl Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1547,
+     "fide": 1706
+    },
+    {
+     "no": 4,
+     "id": 28673,
+     "name": "Bém Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1389,
+     "fide": 1623
+    },
+    {
+     "no": 5,
+     "id": 45041,
+     "name": "Hejkrlík Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1357,
+     "fide": 1630
+    },
+    {
+     "no": 6,
+     "id": 12707,
+     "name": "Vymetálek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": 1628
+    },
+    {
+     "no": 7,
+     "id": 45647,
+     "name": "Vágnerová Eliška",
+     "types": [],
+     "rtg": null,
+     "nat": 1262,
+     "fide": 1728
+    },
+    {
+     "no": 8,
+     "id": 14954,
+     "name": "Kopal Vladimír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1468,
+     "fide": 1676
+    },
+    {
+     "no": 9,
+     "id": 43554,
+     "name": "Obermajerová Gabriela",
+     "types": [],
+     "rtg": null,
+     "nat": 1162,
+     "fide": 1473
+    },
+    {
+     "no": 10,
+     "id": 57667,
+     "name": "Mrázek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1440,
+     "fide": 1856
+    },
+    {
+     "no": 11,
+     "id": 11651,
+     "name": "Pácha Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1524,
+     "fide": 1735
+    },
+    {
+     "no": 12,
+     "id": 56444,
+     "name": "Dlabka Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Hospůdka Na Salaši Kunvald (vedle fotbalového hřiště) a poslední kolo",
+   "mail": "kr.stanislav@seznam.cz"
+  },
+  {
    "name": "TJ Sokol Nekoř B",
-   "cz": 216603,
+   "cz": 219251,
    "captain": "Šípek Vladimír",
    "players": [
     {
@@ -1019,7 +1019,7 @@
   },
   {
    "name": "ŠO K a.s. Kunvald D",
-   "cz": 216604,
+   "cz": 219252,
    "captain": "Dvořák Eduard",
    "players": [
     {
@@ -1128,6 +1128,15 @@
      "rtg": null,
      "nat": null,
      "fide": null
+    },
+    {
+     "no": 12,
+     "id": 64175,
+     "name": "Sobota Tytus Hermes",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
     }
    ],
    "venue": "Hospůdka Na Salaši Kunvald (vedle fotbalového hřiště)",
@@ -1135,7 +1144,7 @@
   },
   {
    "name": "ŠK Ústí nad Orlicí E",
-   "cz": 216609,
+   "cz": 219257,
    "captain": "Švec Jiří",
    "players": [
     {

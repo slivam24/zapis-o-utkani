@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "TJ Klášterec nad Ohří \"A\"",
-   "cz": 218597,
+   "cz": 219105,
    "captain": "Gruss Petr",
    "players": [
     {
@@ -210,7 +210,7 @@
   },
   {
    "name": "Duras Ústí nad Labem \"A\"",
-   "cz": 218605,
+   "cz": 219113,
    "captain": "Přibyl Jakub",
    "players": [
     {
@@ -402,7 +402,7 @@
   },
   {
    "name": "ŠO TJ Tatran Podbořany \"A\"",
-   "cz": 218596,
+   "cz": 219104,
    "captain": "Balín Jan",
    "players": [
     {
@@ -599,8 +599,330 @@
    "mail": "balinj@seznam.cz"
   },
   {
+   "name": "Šachy Povrly",
+   "cz": 219111,
+   "captain": "Sochor Jiří",
+   "players": [
+    {
+     "no": 1,
+     "id": 10802,
+     "name": "Wichs Jakub",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2002,
+     "fide": 2040
+    },
+    {
+     "no": 2,
+     "id": 9776,
+     "name": "Sochor Jiří",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2141,
+     "fide": 2131
+    },
+    {
+     "no": 3,
+     "id": 8241,
+     "name": "Šulc Jaromír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2009,
+     "fide": 2056
+    },
+    {
+     "no": 4,
+     "id": 1166,
+     "name": "Říha Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 2050,
+     "fide": 2053
+    },
+    {
+     "no": 5,
+     "id": 4716,
+     "name": "Krivoš Rudolf",
+     "types": [],
+     "rtg": null,
+     "nat": 1853,
+     "fide": 1902
+    },
+    {
+     "no": 6,
+     "id": 2130,
+     "name": "Klátil Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1895,
+     "fide": 1921
+    },
+    {
+     "no": 7,
+     "id": 2787,
+     "name": "Černíková Alena",
+     "types": [],
+     "rtg": null,
+     "nat": 1872,
+     "fide": 1909
+    },
+    {
+     "no": 8,
+     "id": 3477,
+     "name": "Bürgermeister Michal",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1727,
+     "fide": 1785
+    },
+    {
+     "no": 9,
+     "id": 4822,
+     "name": "Kubánek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1879,
+     "fide": 1916
+    },
+    {
+     "no": 10,
+     "id": 8556,
+     "name": "Krejčí Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1708,
+     "fide": 1807
+    },
+    {
+     "no": 11,
+     "id": 8555,
+     "name": "Vrzal Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1762,
+     "fide": 1832
+    },
+    {
+     "no": 12,
+     "id": 63705,
+     "name": "Sianpour Babak",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "ZŠ Povrly, 5. května 233/14, Povrly",
+   "mail": "jirixs@post.cz"
+  },
+  {
+   "name": "ŠK Teplice \"A\"",
+   "cz": 219110,
+   "captain": "Bartoš Václav",
+   "players": [
+    {
+     "no": 1,
+     "id": 45700,
+     "name": "Veverka Vladimír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2052,
+     "fide": 2070
+    },
+    {
+     "no": 2,
+     "id": 37287,
+     "name": "Krutský Martin",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 2100,
+     "fide": 2106
+    },
+    {
+     "no": 3,
+     "id": 3904,
+     "name": "Vaněk Tomáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2106,
+     "fide": 2145
+    },
+    {
+     "no": 4,
+     "id": 1811,
+     "name": "Bláha Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 2138,
+     "fide": 2095
+    },
+    {
+     "no": 5,
+     "id": 1046,
+     "name": "Kudrlička Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1995,
+     "fide": 2009
+    },
+    {
+     "no": 6,
+     "id": 35928,
+     "name": "Bartoš Václav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1973,
+     "fide": 1980
+    },
+    {
+     "no": 7,
+     "id": 45806,
+     "name": "Hrazdira Matyáš Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1936,
+     "fide": 1914
+    },
+    {
+     "no": 8,
+     "id": 48332,
+     "name": "Vyslyšel Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1846,
+     "fide": 1902
+    },
+    {
+     "no": 9,
+     "id": 10815,
+     "name": "Jeníček Emil",
+     "types": [],
+     "rtg": null,
+     "nat": 1982,
+     "fide": 2001
+    },
+    {
+     "no": 10,
+     "id": 55767,
+     "name": "Urbanský Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": 1881,
+     "fide": 1963
+    },
+    {
+     "no": 11,
+     "id": 45781,
+     "name": "Slívová Linda",
+     "types": [],
+     "rtg": null,
+     "nat": 1695,
+     "fide": 1831
+    },
+    {
+     "no": 12,
+     "id": 926,
+     "name": "Šťastný Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1944,
+     "fide": 1965
+    },
+    {
+     "no": 13,
+     "id": 263,
+     "name": "Hadraba Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1923,
+     "fide": 1993
+    },
+    {
+     "no": 14,
+     "id": 1733,
+     "name": "Bayer Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1983,
+     "fide": 2000
+    },
+    {
+     "no": 15,
+     "id": 11821,
+     "name": "Bublík František",
+     "types": [],
+     "rtg": null,
+     "nat": 1817,
+     "fide": 1923
+    },
+    {
+     "no": 16,
+     "id": 35820,
+     "name": "Škuthan Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1780,
+     "fide": 1888
+    },
+    {
+     "no": 17,
+     "id": 42803,
+     "name": "Kleker Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1692,
+     "fide": 1858
+    },
+    {
+     "no": 18,
+     "id": 57934,
+     "name": "Hanzlík Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1572,
+     "fide": 1734
+    },
+    {
+     "no": 19,
+     "id": 2042,
+     "name": "Slíva Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1922,
+     "fide": 1850
+    },
+    {
+     "no": 20,
+     "id": 59197,
+     "name": "Vrchotka Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1724,
+     "fide": 1862
+    }
+   ],
+   "venue": "Masarykova 29, Teplice, 1. patro vlevo",
+   "mail": "venabimp@seznam.cz"
+  },
+  {
    "name": "TJ Sokol Údlice \"B\"",
-   "cz": 218601,
+   "cz": 219109,
    "captain": "Koblasa Josef",
    "players": [
     {
@@ -799,7 +1121,7 @@
   },
   {
    "name": "ŠK Louny \"A\"",
-   "cz": 218600,
+   "cz": 219108,
    "captain": "Reitinger Petr",
    "players": [
     {
@@ -993,7 +1315,7 @@
   },
   {
    "name": "SK Děčín \"B\"",
-   "cz": 218595,
+   "cz": 219103,
    "captain": "Mašek Daniel",
    "players": [
     {
@@ -1194,7 +1516,7 @@
   },
   {
    "name": "Duras Ústí nad Labem \"B\"",
-   "cz": 218594,
+   "cz": 219102,
    "captain": "Chrz Pavel",
    "players": [
     {
@@ -1377,330 +1699,8 @@
    "mail": "pavel.chrz@sachyusti.cz"
   },
   {
-   "name": "Šachy Povrly",
-   "cz": 218603,
-   "captain": "Sochor Jiří",
-   "players": [
-    {
-     "no": 1,
-     "id": 10802,
-     "name": "Wichs Jakub",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2002,
-     "fide": 2040
-    },
-    {
-     "no": 2,
-     "id": 9776,
-     "name": "Sochor Jiří",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2141,
-     "fide": 2131
-    },
-    {
-     "no": 3,
-     "id": 8241,
-     "name": "Šulc Jaromír",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2009,
-     "fide": 2056
-    },
-    {
-     "no": 4,
-     "id": 1166,
-     "name": "Říha Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 2050,
-     "fide": 2053
-    },
-    {
-     "no": 5,
-     "id": 4716,
-     "name": "Krivoš Rudolf",
-     "types": [],
-     "rtg": null,
-     "nat": 1853,
-     "fide": 1902
-    },
-    {
-     "no": 6,
-     "id": 2130,
-     "name": "Klátil Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1895,
-     "fide": 1921
-    },
-    {
-     "no": 7,
-     "id": 2787,
-     "name": "Černíková Alena",
-     "types": [],
-     "rtg": null,
-     "nat": 1872,
-     "fide": 1909
-    },
-    {
-     "no": 8,
-     "id": 3477,
-     "name": "Bürgermeister Michal",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1727,
-     "fide": 1785
-    },
-    {
-     "no": 9,
-     "id": 4822,
-     "name": "Kubánek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1879,
-     "fide": 1916
-    },
-    {
-     "no": 10,
-     "id": 8556,
-     "name": "Krejčí Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1708,
-     "fide": 1807
-    },
-    {
-     "no": 11,
-     "id": 8555,
-     "name": "Vrzal Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1762,
-     "fide": 1832
-    },
-    {
-     "no": 12,
-     "id": 63705,
-     "name": "Sianpour Babak",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "ZŠ Povrly, 5. května 233/14, Povrly",
-   "mail": "jirixs@post.cz"
-  },
-  {
-   "name": "ŠK Teplice \"A\"",
-   "cz": 218602,
-   "captain": "Bartoš Václav",
-   "players": [
-    {
-     "no": 1,
-     "id": 45700,
-     "name": "Veverka Vladimír",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2052,
-     "fide": 2070
-    },
-    {
-     "no": 2,
-     "id": 37287,
-     "name": "Krutský Martin",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 2100,
-     "fide": 2106
-    },
-    {
-     "no": 3,
-     "id": 3904,
-     "name": "Vaněk Tomáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2106,
-     "fide": 2145
-    },
-    {
-     "no": 4,
-     "id": 1811,
-     "name": "Bláha Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 2138,
-     "fide": 2095
-    },
-    {
-     "no": 5,
-     "id": 1046,
-     "name": "Kudrlička Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1995,
-     "fide": 2009
-    },
-    {
-     "no": 6,
-     "id": 35928,
-     "name": "Bartoš Václav",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1973,
-     "fide": 1980
-    },
-    {
-     "no": 7,
-     "id": 45806,
-     "name": "Hrazdira Matyáš Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1936,
-     "fide": 1914
-    },
-    {
-     "no": 8,
-     "id": 48332,
-     "name": "Vyslyšel Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1846,
-     "fide": 1902
-    },
-    {
-     "no": 9,
-     "id": 10815,
-     "name": "Jeníček Emil",
-     "types": [],
-     "rtg": null,
-     "nat": 1982,
-     "fide": 2001
-    },
-    {
-     "no": 10,
-     "id": 55767,
-     "name": "Urbanský Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": 1881,
-     "fide": 1963
-    },
-    {
-     "no": 11,
-     "id": 45781,
-     "name": "Slívová Linda",
-     "types": [],
-     "rtg": null,
-     "nat": 1695,
-     "fide": 1831
-    },
-    {
-     "no": 12,
-     "id": 926,
-     "name": "Šťastný Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1944,
-     "fide": 1965
-    },
-    {
-     "no": 13,
-     "id": 263,
-     "name": "Hadraba Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1923,
-     "fide": 1993
-    },
-    {
-     "no": 14,
-     "id": 1733,
-     "name": "Bayer Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1983,
-     "fide": 2000
-    },
-    {
-     "no": 15,
-     "id": 11821,
-     "name": "Bublík František",
-     "types": [],
-     "rtg": null,
-     "nat": 1817,
-     "fide": 1923
-    },
-    {
-     "no": 16,
-     "id": 35820,
-     "name": "Škuthan Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1780,
-     "fide": 1888
-    },
-    {
-     "no": 17,
-     "id": 42803,
-     "name": "Kleker Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1692,
-     "fide": 1858
-    },
-    {
-     "no": 18,
-     "id": 57934,
-     "name": "Hanzlík Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1572,
-     "fide": 1734
-    },
-    {
-     "no": 19,
-     "id": 2042,
-     "name": "Slíva Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1922,
-     "fide": 1850
-    },
-    {
-     "no": 20,
-     "id": 59197,
-     "name": "Vrchotka Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": 1724,
-     "fide": 1862
-    }
-   ],
-   "venue": "Masarykova 29, Teplice, 1. patro vlevo",
-   "mail": "venabimp@seznam.cz"
-  },
-  {
    "name": "CHESS MOST \"A\"",
-   "cz": 218598,
+   "cz": 219106,
    "captain": "Hrbolka Ladislav",
    "players": [
     {
@@ -1879,7 +1879,7 @@
   },
   {
    "name": "ŠK Slavoj Litoměřice \"D\"",
-   "cz": 218599,
+   "cz": 219107,
    "captain": "",
    "players": [
     {
@@ -2080,7 +2080,7 @@
   },
   {
    "name": "SK Šachy Chlumec \"A\"",
-   "cz": 218604,
+   "cz": 219112,
    "captain": "Polák Martin",
    "players": [
     {

@@ -12,8 +12,173 @@
  "leaderMail": "smajzr@email.cz",
  "teams": [
   {
+   "name": "ŠK Slavoj Poruba A",
+   "cz": 219578,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 55324,
+     "name": "Teclaf Pawel",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2579
+    },
+    {
+     "no": 2,
+     "id": 51339,
+     "name": "Nasuta Grzegorz",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2490
+    },
+    {
+     "no": 3,
+     "id": 34619,
+     "name": "Kempinski Robert",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2502
+    },
+    {
+     "no": 4,
+     "id": 34094,
+     "name": "Jakubowski Krzysztof",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2418
+    },
+    {
+     "no": 5,
+     "id": 10,
+     "name": "Hába Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 2364,
+     "fide": 2380
+    },
+    {
+     "no": 6,
+     "id": 47376,
+     "name": "Bouška Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 2307,
+     "fide": 2380
+    },
+    {
+     "no": 7,
+     "id": 91,
+     "name": "Cvek Robert",
+     "types": [],
+     "rtg": null,
+     "nat": 2369,
+     "fide": 2387
+    },
+    {
+     "no": 8,
+     "id": 19,
+     "name": "Rašík Vítězslav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 2334,
+     "fide": 2362
+    },
+    {
+     "no": 9,
+     "id": 4654,
+     "name": "Kaňovský David",
+     "types": [],
+     "rtg": null,
+     "nat": 2347,
+     "fide": 2379
+    },
+    {
+     "no": 10,
+     "id": 34272,
+     "name": "Bobras Piotr",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2435
+    },
+    {
+     "no": 11,
+     "id": 25,
+     "name": "Velička Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 2325,
+     "fide": 2323
+    },
+    {
+     "no": 12,
+     "id": 475,
+     "name": "Kufa Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 2105,
+     "fide": 2130
+    },
+    {
+     "no": 13,
+     "id": 37,
+     "name": "Dobrovolský Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 2053,
+     "fide": 2090
+    },
+    {
+     "no": 14,
+     "id": 12887,
+     "name": "Očkay Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2006,
+     "fide": 1999
+    },
+    {
+     "no": 15,
+     "id": 2744,
+     "name": "Václavík Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 2065,
+     "fide": 2087
+    },
+    {
+     "no": 16,
+     "id": 55629,
+     "name": "Židek Damian",
+     "types": [],
+     "rtg": null,
+     "nat": 1977,
+     "fide": 2100
+    }
+   ],
+   "venue": "Centrum volného času, Vietnamská 1541/3, Ostrava - Poruba",
+   "mail": "pdostal.ova@tiscali.cz"
+  },
+  {
    "name": "1. Novoborský ŠK",
-   "cz": 214457,
+   "cz": 219581,
    "captain": "",
    "players": [
     {
@@ -224,7 +389,7 @@
   },
   {
    "name": "Sigil Fund Pardubice",
-   "cz": 214455,
+   "cz": 219579,
    "captain": "Movsesian Sergei",
    "players": [
     {
@@ -363,7 +528,7 @@
   },
   {
    "name": "ŠK ZIKUDA Turnov",
-   "cz": 214459,
+   "cz": 219583,
    "captain": "Šimáček Pavel",
    "players": [
     {
@@ -554,7 +719,7 @@
   },
   {
    "name": "Slavia Kroměříž",
-   "cz": 214456,
+   "cz": 219580,
    "captain": "",
    "players": [
     {
@@ -719,7 +884,7 @@
   },
   {
    "name": "Moravská Slavia Brno",
-   "cz": 214458,
+   "cz": 219582,
    "captain": "Polák Tomáš",
    "players": [
     {
@@ -912,7 +1077,7 @@
   },
   {
    "name": "Stelar OAZA Praha",
-   "cz": 214465,
+   "cz": 219589,
    "captain": "Baštář Výprachtický David",
    "players": [
     {
@@ -1111,7 +1276,7 @@
   },
   {
    "name": "BŠŠ Frýdek-Místek",
-   "cz": 214464,
+   "cz": 219588,
    "captain": "",
    "players": [
     {
@@ -1267,7 +1432,7 @@
   },
   {
    "name": "ŠŠ Vávra a Černoušek Unichess",
-   "cz": 214463,
+   "cz": 219587,
    "captain": "Černoušek Lukáš",
    "players": [
     {
@@ -1434,173 +1599,8 @@
    "mail": "mizner@post.cz"
   },
   {
-   "name": "ŠK Slavoj Poruba A",
-   "cz": 214454,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 55324,
-     "name": "Teclaf Pawel",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2579
-    },
-    {
-     "no": 2,
-     "id": 51339,
-     "name": "Nasuta Grzegorz",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2490
-    },
-    {
-     "no": 3,
-     "id": 34619,
-     "name": "Kempinski Robert",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2502
-    },
-    {
-     "no": 4,
-     "id": 34094,
-     "name": "Jakubowski Krzysztof",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2418
-    },
-    {
-     "no": 5,
-     "id": 10,
-     "name": "Hába Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 2364,
-     "fide": 2380
-    },
-    {
-     "no": 6,
-     "id": 47376,
-     "name": "Bouška Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 2307,
-     "fide": 2380
-    },
-    {
-     "no": 7,
-     "id": 91,
-     "name": "Cvek Robert",
-     "types": [],
-     "rtg": null,
-     "nat": 2369,
-     "fide": 2387
-    },
-    {
-     "no": 8,
-     "id": 19,
-     "name": "Rašík Vítězslav",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 2334,
-     "fide": 2362
-    },
-    {
-     "no": 9,
-     "id": 4654,
-     "name": "Kaňovský David",
-     "types": [],
-     "rtg": null,
-     "nat": 2347,
-     "fide": 2379
-    },
-    {
-     "no": 10,
-     "id": 34272,
-     "name": "Bobras Piotr",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2435
-    },
-    {
-     "no": 11,
-     "id": 25,
-     "name": "Velička Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 2325,
-     "fide": 2323
-    },
-    {
-     "no": 12,
-     "id": 475,
-     "name": "Kufa Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 2105,
-     "fide": 2130
-    },
-    {
-     "no": 13,
-     "id": 37,
-     "name": "Dobrovolský Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 2053,
-     "fide": 2090
-    },
-    {
-     "no": 14,
-     "id": 12887,
-     "name": "Očkay Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 2006,
-     "fide": 1999
-    },
-    {
-     "no": 15,
-     "id": 2744,
-     "name": "Václavík Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 2065,
-     "fide": 2087
-    },
-    {
-     "no": 16,
-     "id": 55629,
-     "name": "Židek Damian",
-     "types": [],
-     "rtg": null,
-     "nat": 1977,
-     "fide": 2100
-    }
-   ],
-   "venue": "Centrum volného času, Vietnamská 1541/3, Ostrava - Poruba",
-   "mail": "pdostal.ova@tiscali.cz"
-  },
-  {
    "name": "Výstaviště Lysá nad Labem",
-   "cz": 214461,
+   "cz": 219585,
    "captain": "Jansa Vlastimil",
    "players": [
     {
@@ -1802,8 +1802,195 @@
    "mail": "jansav@volny.cz"
   },
   {
+   "name": "ŠK Slavoj Poruba B",
+   "cz": 219586,
+   "captain": "Krajina Aleš",
+   "players": [
+    {
+     "no": 1,
+     "id": 55230,
+     "name": "Niedbala Bartlomiej",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2369
+    },
+    {
+     "no": 2,
+     "id": 63496,
+     "name": "Zielonka Adam",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2385
+    },
+    {
+     "no": 3,
+     "id": 45139,
+     "name": "Paszewski Mateusz",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2378
+    },
+    {
+     "no": 4,
+     "id": 43667,
+     "name": "Barski Radoslaw",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2352
+    },
+    {
+     "no": 5,
+     "id": 42124,
+     "name": "Jareš Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 2289,
+     "fide": 2245
+    },
+    {
+     "no": 6,
+     "id": 32098,
+     "name": "Szotkowski Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 2304,
+     "fide": 2309
+    },
+    {
+     "no": 7,
+     "id": 45085,
+     "name": "Walter Szymon",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2313
+    },
+    {
+     "no": 8,
+     "id": 61829,
+     "name": "Krawczyk Flawian",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2298
+    },
+    {
+     "no": 9,
+     "id": 10339,
+     "name": "Malík Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 2239,
+     "fide": 2237
+    },
+    {
+     "no": 10,
+     "id": 15264,
+     "name": "Caletka Radomír",
+     "types": [],
+     "rtg": null,
+     "nat": 2198,
+     "fide": 2233
+    },
+    {
+     "no": 11,
+     "id": 12084,
+     "name": "Adámek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 2232,
+     "fide": 2235
+    },
+    {
+     "no": 12,
+     "id": 51345,
+     "name": "Šotek Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": 2136,
+     "fide": 2194
+    },
+    {
+     "no": 13,
+     "id": 45913,
+     "name": "Macháček Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 2091,
+     "fide": 2117
+    },
+    {
+     "no": 14,
+     "id": 188,
+     "name": "Krajina Aleš",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2133,
+     "fide": 2121
+    },
+    {
+     "no": 15,
+     "id": 12925,
+     "name": "Veselý Libor",
+     "types": [],
+     "rtg": null,
+     "nat": 2127,
+     "fide": 2108
+    },
+    {
+     "no": 16,
+     "id": 14707,
+     "name": "Židek Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 2026,
+     "fide": 2058
+    },
+    {
+     "no": 17,
+     "id": 15969,
+     "name": "Kudla Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1996,
+     "fide": 2022
+    },
+    {
+     "no": 18,
+     "id": 55634,
+     "name": "Svoboda Tobias",
+     "types": [],
+     "rtg": null,
+     "nat": 1957,
+     "fide": 1998
+    }
+   ],
+   "venue": "Centrum volného času, Vietnamská 1541/3, Ostrava - Poruba",
+   "mail": "ales.krajina@gmail.com"
+  },
+  {
    "name": "Český lev Kolešovice",
-   "cz": 214460,
+   "cz": 219584,
    "captain": "Studnička Tomáš",
    "players": [
     {
@@ -1999,193 +2186,6 @@
    ],
    "venue": "Restaurace U Kina, Kolešovice 61",
    "mail": "studnicka.tomas@gmail.com"
-  },
-  {
-   "name": "ŠK Slavoj Poruba B",
-   "cz": 214462,
-   "captain": "Krajina Aleš",
-   "players": [
-    {
-     "no": 1,
-     "id": 55230,
-     "name": "Niedbala Bartlomiej",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2369
-    },
-    {
-     "no": 2,
-     "id": 63496,
-     "name": "Zielonka Adam",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2385
-    },
-    {
-     "no": 3,
-     "id": 45139,
-     "name": "Paszewski Mateusz",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2378
-    },
-    {
-     "no": 4,
-     "id": 43667,
-     "name": "Barski Radoslaw",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2352
-    },
-    {
-     "no": 5,
-     "id": 42124,
-     "name": "Jareš Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 2289,
-     "fide": 2245
-    },
-    {
-     "no": 6,
-     "id": 32098,
-     "name": "Szotkowski Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 2304,
-     "fide": 2309
-    },
-    {
-     "no": 7,
-     "id": 45085,
-     "name": "Walter Szymon",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2313
-    },
-    {
-     "no": 8,
-     "id": 61829,
-     "name": "Krawczyk Flawian",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2298
-    },
-    {
-     "no": 9,
-     "id": 10339,
-     "name": "Malík Jan",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 2239,
-     "fide": 2237
-    },
-    {
-     "no": 10,
-     "id": 15264,
-     "name": "Caletka Radomír",
-     "types": [],
-     "rtg": null,
-     "nat": 2198,
-     "fide": 2233
-    },
-    {
-     "no": 11,
-     "id": 12084,
-     "name": "Adámek Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 2232,
-     "fide": 2235
-    },
-    {
-     "no": 12,
-     "id": 51345,
-     "name": "Šotek Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": 2136,
-     "fide": 2194
-    },
-    {
-     "no": 13,
-     "id": 45913,
-     "name": "Macháček Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 2091,
-     "fide": 2117
-    },
-    {
-     "no": 14,
-     "id": 188,
-     "name": "Krajina Aleš",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2133,
-     "fide": 2121
-    },
-    {
-     "no": 15,
-     "id": 12925,
-     "name": "Veselý Libor",
-     "types": [],
-     "rtg": null,
-     "nat": 2127,
-     "fide": 2108
-    },
-    {
-     "no": 16,
-     "id": 14707,
-     "name": "Židek Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 2026,
-     "fide": 2058
-    },
-    {
-     "no": 17,
-     "id": 15969,
-     "name": "Kudla Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 1996,
-     "fide": 2022
-    },
-    {
-     "no": 18,
-     "id": 55634,
-     "name": "Svoboda Tobias",
-     "types": [],
-     "rtg": null,
-     "nat": 1957,
-     "fide": 1998
-    }
-   ],
-   "venue": "Centrum volného času, Vietnamská 1541/3, Ostrava - Poruba",
-   "mail": "ales.krajina@gmail.com"
   }
  ],
  "rounds": [

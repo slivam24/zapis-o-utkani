@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "Teplice Chess Club \"C\"",
-   "cz": 218506,
+   "cz": 219000,
    "captain": "Maščák Milan",
    "players": [
     {
@@ -207,7 +207,7 @@
   },
   {
    "name": "SK Děčín \"D\"",
-   "cz": 218505,
+   "cz": 218999,
    "captain": "Machka Roman",
    "players": [
     {
@@ -393,8 +393,117 @@
    "mail": "belber@seznam.cz"
   },
   {
+   "name": "KŠ Štětí",
+   "cz": 218998,
+   "captain": "Papík Jaromír",
+   "players": [
+    {
+     "no": 1,
+     "id": 4093,
+     "name": "Černík Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2071,
+     "fide": 2092
+    },
+    {
+     "no": 2,
+     "id": 44565,
+     "name": "Lev Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1809,
+     "fide": 1852
+    },
+    {
+     "no": 3,
+     "id": 12657,
+     "name": "Cvek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1773,
+     "fide": 1884
+    },
+    {
+     "no": 4,
+     "id": 8511,
+     "name": "Papík Jaromír",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1387,
+     "fide": 1564
+    },
+    {
+     "no": 5,
+     "id": 58577,
+     "name": "Gruber Tobiáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1134,
+     "fide": 1649
+    },
+    {
+     "no": 6,
+     "id": 58527,
+     "name": "Woska Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1105,
+     "fide": 1478
+    },
+    {
+     "no": 7,
+     "id": 12658,
+     "name": "Šotolová Jana",
+     "types": [],
+     "rtg": null,
+     "nat": 1581,
+     "fide": 1612
+    },
+    {
+     "no": 8,
+     "id": 18188,
+     "name": "Durdisová Monika",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1254,
+     "fide": 1468
+    },
+    {
+     "no": 9,
+     "id": 12663,
+     "name": "Pěkný Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1360,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 56794,
+     "name": "Černíková Berenice Emma",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1026,
+     "fide": null
+    }
+   ],
+   "venue": "ZŠ Ostrovní 300, Štětí",
+   "mail": "papmir@seznam.cz"
+  },
+  {
    "name": "ŠK Teplice \"C\"",
-   "cz": 218503,
+   "cz": 218997,
    "captain": "Bayer Radek",
    "players": [
     {
@@ -553,7 +662,7 @@
   },
   {
    "name": "TJ Libouchec \"B\"",
-   "cz": 218507,
+   "cz": 219001,
    "captain": "Viola Jan",
    "players": [
     {
@@ -710,117 +819,8 @@
    "mail": "violator.dc@seznam.cz"
   },
   {
-   "name": "KŠ Štětí",
-   "cz": 218504,
-   "captain": "Papík Jaromír",
-   "players": [
-    {
-     "no": 1,
-     "id": 4093,
-     "name": "Černík Lukáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2071,
-     "fide": 2092
-    },
-    {
-     "no": 2,
-     "id": 44565,
-     "name": "Lev Lukáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1809,
-     "fide": 1852
-    },
-    {
-     "no": 3,
-     "id": 12657,
-     "name": "Cvek Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1773,
-     "fide": 1884
-    },
-    {
-     "no": 4,
-     "id": 8511,
-     "name": "Papík Jaromír",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1387,
-     "fide": 1564
-    },
-    {
-     "no": 5,
-     "id": 58577,
-     "name": "Gruber Tobiáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1134,
-     "fide": 1649
-    },
-    {
-     "no": 6,
-     "id": 58527,
-     "name": "Woska Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 1105,
-     "fide": 1478
-    },
-    {
-     "no": 7,
-     "id": 12658,
-     "name": "Šotolová Jana",
-     "types": [],
-     "rtg": null,
-     "nat": 1581,
-     "fide": 1612
-    },
-    {
-     "no": 8,
-     "id": 18188,
-     "name": "Durdisová Monika",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1254,
-     "fide": 1468
-    },
-    {
-     "no": 9,
-     "id": 12663,
-     "name": "Pěkný Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1360,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 56794,
-     "name": "Černíková Berenice Emma",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1026,
-     "fide": null
-    }
-   ],
-   "venue": "ZŠ Ostrovní 300, Štětí",
-   "mail": "papmir@seznam.cz"
-  },
-  {
    "name": "SPORTIS Svádov-Olšinky \"B\"",
-   "cz": 218502,
+   "cz": 218996,
    "captain": "Beil Richard",
    "players": [
     {

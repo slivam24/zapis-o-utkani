@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "SK Brumov-Bylnice B",
-   "cz": 216753,
+   "cz": 219484,
    "captain": "Jedlička František",
    "players": [
     {
@@ -202,95 +202,8 @@
    "mail": ""
   },
   {
-   "name": "ŠK Valašské Klobouky",
-   "cz": 216750,
-   "captain": "Haboň Martin",
-   "players": [
-    {
-     "no": 1,
-     "id": 60726,
-     "name": "Pekař Patrik",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 36809,
-     "name": "Haboň Martin",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1455,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 2882,
-     "name": "Jakubál Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1767,
-     "fide": 1827
-    },
-    {
-     "no": 4,
-     "id": 2831,
-     "name": "Fojtů Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1601,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 3266,
-     "name": "Bistrý Jaromír",
-     "types": [],
-     "rtg": null,
-     "nat": 1525,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 45598,
-     "name": "Zvonek Petr",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1314,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 63729,
-     "name": "Jemelka Matouš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 47155,
-     "name": "Burša Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "TJ Sokol Vizovice",
-   "cz": 216751,
+   "cz": 219482,
    "captain": "",
    "players": [
     {
@@ -412,8 +325,95 @@
    "mail": ""
   },
   {
+   "name": "ŠK Valašské Klobouky",
+   "cz": 219481,
+   "captain": "Haboň Martin",
+   "players": [
+    {
+     "no": 1,
+     "id": 60726,
+     "name": "Pekař Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 36809,
+     "name": "Haboň Martin",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1455,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 2882,
+     "name": "Jakubál Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1767,
+     "fide": 1827
+    },
+    {
+     "no": 4,
+     "id": 2831,
+     "name": "Fojtů Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1601,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 3266,
+     "name": "Bistrý Jaromír",
+     "types": [],
+     "rtg": null,
+     "nat": 1525,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 45598,
+     "name": "Zvonek Petr",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1314,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 63729,
+     "name": "Jemelka Matouš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 47155,
+     "name": "Burša Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "Fatra Slavia Napajedla B",
-   "cz": 216749,
+   "cz": 219480,
    "captain": "Sedláček Roman",
    "players": [
     {
@@ -509,7 +509,7 @@
   },
   {
    "name": "SK Horní Lhota",
-   "cz": 216754,
+   "cz": 219485,
    "captain": "",
    "players": [
     {
@@ -643,8 +643,129 @@
    "mail": ""
   },
   {
+   "name": "Fatra Slavia Napajedla C",
+   "cz": 219479,
+   "captain": "Galus Zdenek",
+   "players": [
+    {
+     "no": 1,
+     "id": 60001,
+     "name": "Varmuža Petr",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 64091,
+     "name": "Zach Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 9276,
+     "name": "Němec Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1193,
+     "fide": 1497
+    },
+    {
+     "no": 4,
+     "id": 54790,
+     "name": "Galus Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 57344,
+     "name": "Galus Zdenek",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1142,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 3648,
+     "name": "Kolomazník Ladislav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1617,
+     "fide": 1774
+    },
+    {
+     "no": 7,
+     "id": 8341,
+     "name": "Jestříbek Kamil",
+     "types": [],
+     "rtg": null,
+     "nat": 1408,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 57345,
+     "name": "Bálint Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 56262,
+     "name": "Šimek Richard",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 52503,
+     "name": "Sedláčková Lea",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 58870,
+     "name": "Voženílek Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63702,
+     "name": "Holub Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "ŠK Zlín-Malenovice C",
-   "cz": 216752,
+   "cz": 219483,
    "captain": "",
    "players": [
     {
@@ -772,123 +893,20 @@
      "rtg": null,
      "nat": null,
      "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
-   "name": "Fatra Slavia Napajedla C",
-   "cz": 216748,
-   "captain": "Galus Zdenek",
-   "players": [
+    },
     {
-     "no": 1,
-     "id": 60001,
-     "name": "Varmuža Petr",
+     "no": 15,
+     "id": 62381,
+     "name": "Delgerdalai Shagdarsuren",
      "types": [],
      "rtg": null,
      "nat": null,
      "fide": null
     },
     {
-     "no": 2,
-     "id": 64091,
-     "name": "Zach Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 9276,
-     "name": "Němec Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 1193,
-     "fide": 1497
-    },
-    {
-     "no": 4,
-     "id": 54790,
-     "name": "Galus Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 57344,
-     "name": "Galus Zdenek",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1142,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 3648,
-     "name": "Kolomazník Ladislav",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1617,
-     "fide": 1774
-    },
-    {
-     "no": 7,
-     "id": 8341,
-     "name": "Jestříbek Kamil",
-     "types": [],
-     "rtg": null,
-     "nat": 1408,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 57345,
-     "name": "Bálint Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 56262,
-     "name": "Šimek Richard",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 52503,
-     "name": "Sedláčková Lea",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 58870,
-     "name": "Voženílek Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63702,
-     "name": "Holub Antonín",
+     "no": 16,
+     "id": 63927,
+     "name": "Liška Alex",
      "types": [],
      "rtg": null,
      "nat": null,

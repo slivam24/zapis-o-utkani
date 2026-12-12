@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "SK Šachy Chlumec \"B\"",
-   "cz": 218098,
+   "cz": 219517,
    "captain": "",
    "players": [
     {
@@ -216,7 +216,7 @@
   },
   {
    "name": "Teplice Chess Club \"B\"",
-   "cz": 218105,
+   "cz": 219524,
    "captain": "",
    "players": [
     {
@@ -388,7 +388,7 @@
   },
   {
    "name": "ŠK Slavoj Litoměříce \"E\"",
-   "cz": 218104,
+   "cz": 219523,
    "captain": "",
    "players": [
     {
@@ -583,7 +583,7 @@
   },
   {
    "name": "Duras Ústí n. L. \"D\"",
-   "cz": 218100,
+   "cz": 219519,
    "captain": "",
    "players": [
     {
@@ -765,7 +765,7 @@
   },
   {
    "name": "Duras Ústí n. L. \"C\"",
-   "cz": 218099,
+   "cz": 219518,
    "captain": "",
    "players": [
     {
@@ -826,6 +826,15 @@
     },
     {
      "no": 7,
+     "id": 30194,
+     "name": "Vlasák Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1872,
+     "fide": 1920
+    },
+    {
+     "no": 8,
      "id": 53434,
      "name": "Řeháček Jan",
      "types": [],
@@ -834,7 +843,7 @@
      "fide": 1675
     },
     {
-     "no": 8,
+     "no": 9,
      "id": 56920,
      "name": "Litoš Ondřej",
      "types": [],
@@ -843,7 +852,7 @@
      "fide": 1723
     },
     {
-     "no": 9,
+     "no": 10,
      "id": 34553,
      "name": "Řeháček Jan",
      "types": [],
@@ -852,7 +861,7 @@
      "fide": 1539
     },
     {
-     "no": 10,
+     "no": 11,
      "id": 13993,
      "name": "Řeháček Oldřich",
      "types": [],
@@ -861,7 +870,7 @@
      "fide": 1697
     },
     {
-     "no": 11,
+     "no": 12,
      "id": 51507,
      "name": "Mikulka Martin",
      "types": [],
@@ -870,7 +879,7 @@
      "fide": 1613
     },
     {
-     "no": 12,
+     "no": 13,
      "id": 58309,
      "name": "Pešek Michal",
      "types": [],
@@ -879,7 +888,7 @@
      "fide": null
     },
     {
-     "no": 13,
+     "no": 14,
      "id": 56852,
      "name": "Plíšek Matěj",
      "types": [],
@@ -888,7 +897,7 @@
      "fide": 1427
     },
     {
-     "no": 14,
+     "no": 15,
      "id": 6537,
      "name": "Křenek Pavel",
      "types": [
@@ -899,7 +908,7 @@
      "fide": 1713
     },
     {
-     "no": 15,
+     "no": 16,
      "id": 59822,
      "name": "Senger Richard",
      "types": [],
@@ -908,7 +917,7 @@
      "fide": 1796
     },
     {
-     "no": 16,
+     "no": 17,
      "id": 30188,
      "name": "Sliva Richard",
      "types": [],
@@ -917,7 +926,7 @@
      "fide": 1812
     },
     {
-     "no": 17,
+     "no": 18,
      "id": 61320,
      "name": "Šolc Miroslav",
      "types": [],
@@ -926,7 +935,7 @@
      "fide": null
     },
     {
-     "no": 18,
+     "no": 19,
      "id": 1583,
      "name": "Veltruský Petr",
      "types": [],
@@ -940,7 +949,7 @@
   },
   {
    "name": "TJ Libouchec",
-   "cz": 218097,
+   "cz": 219516,
    "captain": "",
    "players": [
     {
@@ -1106,7 +1115,7 @@
   },
   {
    "name": "ŠK Slávie Děčín",
-   "cz": 218101,
+   "cz": 219520,
    "captain": "",
    "players": [
     {
@@ -1290,7 +1299,7 @@
   },
   {
    "name": "Sportis Svádov-Olšinky \"A\"",
-   "cz": 218102,
+   "cz": 219521,
    "captain": "",
    "players": [
     {
@@ -1461,7 +1470,7 @@
   },
   {
    "name": "SK Děčín \"C\"",
-   "cz": 218103,
+   "cz": 219522,
    "captain": "",
    "players": [
     {
@@ -1643,7 +1652,7 @@
   },
   {
    "name": "Jezdci",
-   "cz": 218096,
+   "cz": 219515,
    "captain": "",
    "players": [
     {
@@ -1755,6 +1764,26 @@
      "no": 12,
      "id": 61878,
      "name": "Jašek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 15148,
+     "name": "Bauer Pavel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1728,
+     "fide": 1824
+    },
+    {
+     "no": 14,
+     "id": 64092,
+     "name": "Železný Andrej",
      "types": [],
      "rtg": null,
      "nat": null,

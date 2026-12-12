@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "Slovan Havířov C",
-   "cz": 216806,
+   "cz": 219336,
    "captain": "",
    "players": [
     {
@@ -183,7 +183,7 @@
   },
   {
    "name": "Šachová škola Bohumín B",
-   "cz": 216809,
+   "cz": 219339,
    "captain": "",
    "players": [
     {
@@ -370,8 +370,362 @@
    "mail": "ludo48@seznam.cz"
   },
   {
+   "name": "ŠK Karviná B",
+   "cz": 219338,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 12632,
+     "name": "Broda Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1761,
+     "fide": 1837
+    },
+    {
+     "no": 2,
+     "id": 1169,
+     "name": "Bělačík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1801,
+     "fide": 1867
+    },
+    {
+     "no": 3,
+     "id": 8741,
+     "name": "Konečný Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1824,
+     "fide": 1892
+    },
+    {
+     "no": 4,
+     "id": 5211,
+     "name": "Durczok Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1820,
+     "fide": 1745
+    },
+    {
+     "no": 5,
+     "id": 13757,
+     "name": "Kaplita Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1691,
+     "fide": 1773
+    },
+    {
+     "no": 6,
+     "id": 61444,
+     "name": "Kopczyk Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 46936,
+     "name": "Tran Robin",
+     "types": [],
+     "rtg": null,
+     "nat": 1324,
+     "fide": 1596
+    },
+    {
+     "no": 8,
+     "id": 5209,
+     "name": "Zimniok Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1654,
+     "fide": 1762
+    },
+    {
+     "no": 9,
+     "id": 10992,
+     "name": "Krajčovič Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1616,
+     "fide": 1736
+    },
+    {
+     "no": 10,
+     "id": 1725,
+     "name": "Gruštík Radomír",
+     "types": [],
+     "rtg": null,
+     "nat": 2206,
+     "fide": 2211
+    },
+    {
+     "no": 11,
+     "id": 13437,
+     "name": "Sobek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1844,
+     "fide": 1907
+    },
+    {
+     "no": 12,
+     "id": 36697,
+     "name": "Pawlowski Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1690,
+     "fide": 1815
+    },
+    {
+     "no": 13,
+     "id": 35491,
+     "name": "Štefanec Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1526,
+     "fide": 1639
+    },
+    {
+     "no": 14,
+     "id": 53325,
+     "name": "Lankoč Ondřej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1532,
+     "fide": 1624
+    },
+    {
+     "no": 15,
+     "id": 63701,
+     "name": "Weissmann Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 62902,
+     "name": "Řehák Andrzej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 62903,
+     "name": "Špaňhel Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 62901,
+     "name": "Němeček Alexander",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "zadní místnost restaurace Centrum, ul. Centrum 2298, Karviná-Mizerov",
+   "mail": "krajic@email.cz"
+  },
+  {
+   "name": "Rychvaldský spolek šachový 1945 B",
+   "cz": 219337,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 11293,
+     "name": "Adamčík Bohdan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1555,
+     "fide": 1584
+    },
+    {
+     "no": 2,
+     "id": 15271,
+     "name": "Semančík David",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1745,
+     "fide": 1817
+    },
+    {
+     "no": 3,
+     "id": 24658,
+     "name": "Filip Tomáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1657,
+     "fide": 1733
+    },
+    {
+     "no": 4,
+     "id": 12605,
+     "name": "Crha Břetislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1676,
+     "fide": 1763
+    },
+    {
+     "no": 5,
+     "id": 54219,
+     "name": "Ulman Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1565,
+     "fide": 1684
+    },
+    {
+     "no": 6,
+     "id": 60743,
+     "name": "Kubíček Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1553,
+     "fide": 1613
+    },
+    {
+     "no": 7,
+     "id": 49651,
+     "name": "Skalka Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1408,
+     "fide": 1535
+    },
+    {
+     "no": 8,
+     "id": 61644,
+     "name": "Rusz Robin",
+     "types": [],
+     "rtg": null,
+     "nat": 1431,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 4544,
+     "name": "Zvolánek Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1840,
+     "fide": 1950
+    },
+    {
+     "no": 10,
+     "id": 15616,
+     "name": "Brzezny Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1810,
+     "fide": 1874
+    },
+    {
+     "no": 11,
+     "id": 45063,
+     "name": "Beran Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1391,
+     "fide": 1476
+    },
+    {
+     "no": 12,
+     "id": 8130,
+     "name": "Havlík Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": 1614,
+     "fide": 1748
+    },
+    {
+     "no": 13,
+     "id": 45065,
+     "name": "Brhel Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1342,
+     "fide": 1518
+    },
+    {
+     "no": 14,
+     "id": 12614,
+     "name": "Lipus Drahomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1347,
+     "fide": 1521
+    },
+    {
+     "no": 15,
+     "id": 44727,
+     "name": "Šejda Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1497,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 47967,
+     "name": "Beran Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": 1252,
+     "fide": 1491
+    },
+    {
+     "no": 17,
+     "id": 58132,
+     "name": "Brožík Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 35640,
+     "name": "Adamčík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1339,
+     "fide": null
+    }
+   ],
+   "venue": "Kulturní dům Rychvald, Náměstí míru 1609, Rychvald",
+   "mail": "stanislav.ulman@sachyrychvald.cz"
+  },
+  {
    "name": "Baník Havířov C",
-   "cz": 216805,
+   "cz": 219335,
    "captain": "",
    "players": [
     {
@@ -558,362 +912,8 @@
    "mail": "lada.moravcik@seznam.cz"
   },
   {
-   "name": "Rychvaldský spolek šachový 1945 B",
-   "cz": 216807,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 11293,
-     "name": "Adamčík Bohdan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1555,
-     "fide": 1584
-    },
-    {
-     "no": 2,
-     "id": 15271,
-     "name": "Semančík David",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1745,
-     "fide": 1817
-    },
-    {
-     "no": 3,
-     "id": 24658,
-     "name": "Filip Tomáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1657,
-     "fide": 1733
-    },
-    {
-     "no": 4,
-     "id": 12605,
-     "name": "Crha Břetislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1676,
-     "fide": 1763
-    },
-    {
-     "no": 5,
-     "id": 54219,
-     "name": "Ulman Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1565,
-     "fide": 1684
-    },
-    {
-     "no": 6,
-     "id": 60743,
-     "name": "Kubíček Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1553,
-     "fide": 1613
-    },
-    {
-     "no": 7,
-     "id": 49651,
-     "name": "Skalka Filip",
-     "types": [],
-     "rtg": null,
-     "nat": 1408,
-     "fide": 1535
-    },
-    {
-     "no": 8,
-     "id": 61644,
-     "name": "Rusz Robin",
-     "types": [],
-     "rtg": null,
-     "nat": 1431,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 4544,
-     "name": "Zvolánek Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1840,
-     "fide": 1950
-    },
-    {
-     "no": 10,
-     "id": 15616,
-     "name": "Brzezny Petr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1810,
-     "fide": 1874
-    },
-    {
-     "no": 11,
-     "id": 45063,
-     "name": "Beran Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1391,
-     "fide": 1476
-    },
-    {
-     "no": 12,
-     "id": 8130,
-     "name": "Havlík Vlastimil",
-     "types": [],
-     "rtg": null,
-     "nat": 1614,
-     "fide": 1748
-    },
-    {
-     "no": 13,
-     "id": 45065,
-     "name": "Brhel Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1342,
-     "fide": 1518
-    },
-    {
-     "no": 14,
-     "id": 12614,
-     "name": "Lipus Drahomír",
-     "types": [],
-     "rtg": null,
-     "nat": 1347,
-     "fide": 1521
-    },
-    {
-     "no": 15,
-     "id": 44727,
-     "name": "Šejda Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1497,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 47967,
-     "name": "Beran Luděk",
-     "types": [],
-     "rtg": null,
-     "nat": 1252,
-     "fide": 1491
-    },
-    {
-     "no": 17,
-     "id": 58132,
-     "name": "Brožík Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 35640,
-     "name": "Adamčík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1339,
-     "fide": null
-    }
-   ],
-   "venue": "Kulturní dům Rychvald, Náměstí míru 1609, Rychvald",
-   "mail": "stanislav.ulman@sachyrychvald.cz"
-  },
-  {
-   "name": "ŠK Karviná B",
-   "cz": 216808,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 12632,
-     "name": "Broda Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1761,
-     "fide": 1837
-    },
-    {
-     "no": 2,
-     "id": 1169,
-     "name": "Bělačík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1801,
-     "fide": 1867
-    },
-    {
-     "no": 3,
-     "id": 8741,
-     "name": "Konečný Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1824,
-     "fide": 1892
-    },
-    {
-     "no": 4,
-     "id": 5211,
-     "name": "Durczok Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1820,
-     "fide": 1745
-    },
-    {
-     "no": 5,
-     "id": 13757,
-     "name": "Kaplita Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1691,
-     "fide": 1773
-    },
-    {
-     "no": 6,
-     "id": 61444,
-     "name": "Kopczyk Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 46936,
-     "name": "Tran Robin",
-     "types": [],
-     "rtg": null,
-     "nat": 1324,
-     "fide": 1596
-    },
-    {
-     "no": 8,
-     "id": 5209,
-     "name": "Zimniok Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1654,
-     "fide": 1762
-    },
-    {
-     "no": 9,
-     "id": 10992,
-     "name": "Krajčovič Filip",
-     "types": [],
-     "rtg": null,
-     "nat": 1616,
-     "fide": 1736
-    },
-    {
-     "no": 10,
-     "id": 1725,
-     "name": "Gruštík Radomír",
-     "types": [],
-     "rtg": null,
-     "nat": 2206,
-     "fide": 2211
-    },
-    {
-     "no": 11,
-     "id": 13437,
-     "name": "Sobek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1844,
-     "fide": 1907
-    },
-    {
-     "no": 12,
-     "id": 36697,
-     "name": "Pawlowski Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1690,
-     "fide": 1815
-    },
-    {
-     "no": 13,
-     "id": 35491,
-     "name": "Štefanec Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1526,
-     "fide": 1639
-    },
-    {
-     "no": 14,
-     "id": 53325,
-     "name": "Lankoč Ondřej",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1532,
-     "fide": 1624
-    },
-    {
-     "no": 15,
-     "id": 63701,
-     "name": "Weissmann Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 62902,
-     "name": "Řehák Andrzej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 62903,
-     "name": "Špaňhel Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 62901,
-     "name": "Němeček Alexander",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "zadní místnost restaurace Centrum, ul. Centrum 2298, Karviná-Mizerov",
-   "mail": "krajic@email.cz"
-  },
-  {
    "name": "SK Slavia Orlová D",
-   "cz": 216804,
+   "cz": 219334,
    "captain": "",
    "players": [
     {
@@ -1066,7 +1066,7 @@
   },
   {
    "name": "Slovan Havířov D",
-   "cz": 216810,
+   "cz": 219340,
    "captain": "",
    "players": [
     {

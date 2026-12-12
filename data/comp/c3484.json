@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Tatran Litovel C",
-   "cz": 215000,
+   "cz": 219137,
    "captain": "",
    "players": [
     {
@@ -127,121 +127,8 @@
    "mail": "hamp.pav@seznam.cz"
   },
   {
-   "name": "ŠK Šternberk B",
-   "cz": 215006,
-   "captain": "Vymětalík Ivo",
-   "players": [
-    {
-     "no": 1,
-     "id": 8446,
-     "name": "Vymětalík Ivo",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1882,
-     "fide": 1927
-    },
-    {
-     "no": 2,
-     "id": 13265,
-     "name": "Šindler Jan",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1574,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 5134,
-     "name": "Kryst Konrád",
-     "types": [],
-     "rtg": null,
-     "nat": 1416,
-     "fide": 1703
-    },
-    {
-     "no": 4,
-     "id": 36461,
-     "name": "Mišun Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1417,
-     "fide": 1606
-    },
-    {
-     "no": 5,
-     "id": 62110,
-     "name": "Loun Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 56146,
-     "name": "Loutocký Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 13266,
-     "name": "Pospíšil Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1497,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 5129,
-     "name": "Zapletal Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1783,
-     "fide": 1895
-    },
-    {
-     "no": 9,
-     "id": 5130,
-     "name": "Flejberk Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1729,
-     "fide": 1789
-    },
-    {
-     "no": 10,
-     "id": 13073,
-     "name": "Líbal Lubomír",
-     "types": [],
-     "rtg": null,
-     "nat": 1782,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 9726,
-     "name": "Brückner Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1684,
-     "fide": null
-    }
-   ],
-   "venue": "Dvorská 960/13-2.patro, Šternberk (naproti sportovní haly Ecce Homo)",
-   "mail": "ivovymetalik@seznam.cz"
-  },
-  {
    "name": "STAV-IZOL ISO Olomouc C",
-   "cz": 215003,
+   "cz": 219140,
    "captain": "Přenosil Jiří",
    "players": [
     {
@@ -346,127 +233,8 @@
    "mail": "werewolf.lonewolf@seznam.cz"
   },
   {
-   "name": "ŠK Šternberk C",
-   "cz": 215001,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 59866,
-     "name": "Vosyka David",
-     "types": [],
-     "rtg": null,
-     "nat": 1368,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 56143,
-     "name": "Špunda Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1206,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 61422,
-     "name": "Novobilský Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1045,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 60379,
-     "name": "Swaczyna František",
-     "types": [],
-     "rtg": null,
-     "nat": 1248,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 56145,
-     "name": "Loutocká Mariana",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 8970,
-     "name": "Pavlík Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1810,
-     "fide": 1893
-    },
-    {
-     "no": 7,
-     "id": 8013,
-     "name": "Šuba Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1721,
-     "fide": 1842
-    },
-    {
-     "no": 8,
-     "id": 62159,
-     "name": "Loutocká Eliška",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 56144,
-     "name": "Špunda Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1076,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 61423,
-     "name": "Novobilská Nela",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 63304,
-     "name": "Petrůj Maxim",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63545,
-     "name": "Wrana Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Dvorská 960/13-2.patro, Šternberk (naproti sportovní haly Ecce Homo)",
-   "mail": "zdenek.novobilsky@gmail.com"
-  },
-  {
    "name": "ŠK Bohuňovice C",
-   "cz": 215002,
+   "cz": 219139,
    "captain": "Telařík Mojmír",
    "players": [
     {
@@ -593,8 +361,121 @@
    "mail": "telarik.radek@gmail.com"
   },
   {
+   "name": "ŠK Šternberk B",
+   "cz": 219143,
+   "captain": "Vymětalík Ivo",
+   "players": [
+    {
+     "no": 1,
+     "id": 8446,
+     "name": "Vymětalík Ivo",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1882,
+     "fide": 1927
+    },
+    {
+     "no": 2,
+     "id": 13265,
+     "name": "Šindler Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1574,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 5134,
+     "name": "Kryst Konrád",
+     "types": [],
+     "rtg": null,
+     "nat": 1416,
+     "fide": 1703
+    },
+    {
+     "no": 4,
+     "id": 36461,
+     "name": "Mišun Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1417,
+     "fide": 1606
+    },
+    {
+     "no": 5,
+     "id": 62110,
+     "name": "Loun Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 56146,
+     "name": "Loutocký Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 13266,
+     "name": "Pospíšil Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1497,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 5129,
+     "name": "Zapletal Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1783,
+     "fide": 1895
+    },
+    {
+     "no": 9,
+     "id": 5130,
+     "name": "Flejberk Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1729,
+     "fide": 1789
+    },
+    {
+     "no": 10,
+     "id": 13073,
+     "name": "Líbal Lubomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1782,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 9726,
+     "name": "Brückner Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1684,
+     "fide": null
+    }
+   ],
+   "venue": "Dvorská 960/13-2.patro, Šternberk (naproti sportovní haly Ecce Homo)",
+   "mail": "ivovymetalik@seznam.cz"
+  },
+  {
    "name": "STAV-IZOL ISO Olomouc D",
-   "cz": 215004,
+   "cz": 219141,
    "captain": "",
    "players": [
     {
@@ -669,8 +550,221 @@
    "mail": "rajno.hadec@seznam.cz"
   },
   {
+   "name": "ŠK Šternberk C",
+   "cz": 219138,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 59866,
+     "name": "Vosyka David",
+     "types": [],
+     "rtg": null,
+     "nat": 1368,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 56143,
+     "name": "Špunda Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1206,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 61422,
+     "name": "Novobilský Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1045,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 60379,
+     "name": "Swaczyna František",
+     "types": [],
+     "rtg": null,
+     "nat": 1248,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 56145,
+     "name": "Loutocká Mariana",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 8970,
+     "name": "Pavlík Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1810,
+     "fide": 1893
+    },
+    {
+     "no": 7,
+     "id": 8013,
+     "name": "Šuba Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1721,
+     "fide": 1842
+    },
+    {
+     "no": 8,
+     "id": 62159,
+     "name": "Loutocká Eliška",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 56144,
+     "name": "Špunda Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1076,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 61423,
+     "name": "Novobilská Nela",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 63304,
+     "name": "Petrůj Maxim",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63545,
+     "name": "Wrana Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Dvorská 960/13-2.patro, Šternberk (naproti sportovní haly Ecce Homo)",
+   "mail": "zdenek.novobilsky@gmail.com"
+  },
+  {
+   "name": "Matadoor Přáslavice",
+   "cz": 219144,
+   "captain": "Coufal František",
+   "players": [
+    {
+     "no": 1,
+     "id": 34404,
+     "name": "Chrascina Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1464,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 10356,
+     "name": "Zavadil Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1620,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 61387,
+     "name": "Vítězslav Coufal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 36824,
+     "name": "Kohl Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1412,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 43531,
+     "name": "Krejčí Karel",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1371,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 9344,
+     "name": "Michl Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1356,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 61386,
+     "name": "Jan Bilička",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 40025,
+     "name": "Coufal František",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1391,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 63855,
+     "name": "Rotter Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Hostinec Na Dolní, Přáslavice 58",
+   "mail": "frantisek.coufal@seznam.cz"
+  },
+  {
    "name": "Sigmia Olomouc C",
-   "cz": 215005,
+   "cz": 219142,
    "captain": "Křížan Michal",
    "players": [
     {
@@ -794,102 +888,8 @@
    "mail": "krzy@seznam.cz"
   },
   {
-   "name": "Matadoor Přáslavice",
-   "cz": 215007,
-   "captain": "Coufal František",
-   "players": [
-    {
-     "no": 1,
-     "id": 34404,
-     "name": "Chrascina Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1464,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 10356,
-     "name": "Zavadil Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1620,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 61387,
-     "name": "Vítězslav Coufal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 36824,
-     "name": "Kohl Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1412,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 43531,
-     "name": "Krejčí Karel",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1371,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 9344,
-     "name": "Michl Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1356,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 61386,
-     "name": "Jan Bilička",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 40025,
-     "name": "Coufal František",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1391,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 63855,
-     "name": "Rotter Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Hostinec Na Dolní, Přáslavice 58",
-   "mail": "frantisek.coufal@seznam.cz"
-  },
-  {
    "name": "Tatran Litovel D",
-   "cz": 214999,
+   "cz": 219136,
    "captain": "Krejčí Jan",
    "players": [
     {

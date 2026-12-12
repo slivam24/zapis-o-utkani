@@ -11,135 +11,8 @@
  "leaderMail": "mcermaak@gmail.com",
  "teams": [
   {
-   "name": "ŠK Merta Slavkov B",
-   "cz": 216857,
-   "captain": "Dvořák Jakub",
-   "players": [
-    {
-     "no": 1,
-     "id": 11906,
-     "name": "Duda Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1443,
-     "fide": 1720
-    },
-    {
-     "no": 2,
-     "id": 43220,
-     "name": "Hornoch Lukáš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1258,
-     "fide": 1676
-    },
-    {
-     "no": 3,
-     "id": 29930,
-     "name": "Hejdušek Ondřej",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1641,
-     "fide": 1832
-    },
-    {
-     "no": 4,
-     "id": 4109,
-     "name": "Švestka Jiří",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1677,
-     "fide": 1769
-    },
-    {
-     "no": 5,
-     "id": 55164,
-     "name": "Kratochvíl Jan",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1325,
-     "fide": 1720
-    },
-    {
-     "no": 6,
-     "id": 50059,
-     "name": "Dvořák Jakub",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1335,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 5367,
-     "name": "Hebron Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1594,
-     "fide": 1692
-    },
-    {
-     "no": 8,
-     "id": 55163,
-     "name": "Kabela Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1430,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 16606,
-     "name": "Kiša Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 62242,
-     "name": "Mareš Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 40616,
-     "name": "Červinka Luděk",
-     "types": [],
-     "rtg": null,
-     "nat": 1270,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 64225,
-     "name": "David Marek",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "ŠK Svornost Rousínovec",
-   "cz": 216855,
+   "cz": 219474,
    "captain": "",
    "players": [
     {
@@ -298,7 +171,7 @@
   },
   {
    "name": "ŠK Maják Vyškov",
-   "cz": 216858,
+   "cz": 219477,
    "captain": "Slepánek Jan",
    "players": [
     {
@@ -404,8 +277,247 @@
    "mail": ""
   },
   {
+   "name": "ŠK Merta Slavkov B",
+   "cz": 219476,
+   "captain": "Dvořák Jakub",
+   "players": [
+    {
+     "no": 1,
+     "id": 11906,
+     "name": "Duda Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1443,
+     "fide": 1720
+    },
+    {
+     "no": 2,
+     "id": 43220,
+     "name": "Hornoch Lukáš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1258,
+     "fide": 1676
+    },
+    {
+     "no": 3,
+     "id": 29930,
+     "name": "Hejdušek Ondřej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1641,
+     "fide": 1832
+    },
+    {
+     "no": 4,
+     "id": 4109,
+     "name": "Švestka Jiří",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1677,
+     "fide": 1769
+    },
+    {
+     "no": 5,
+     "id": 55164,
+     "name": "Kratochvíl Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1325,
+     "fide": 1720
+    },
+    {
+     "no": 6,
+     "id": 50059,
+     "name": "Dvořák Jakub",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1335,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 5367,
+     "name": "Hebron Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1594,
+     "fide": 1692
+    },
+    {
+     "no": 8,
+     "id": 55163,
+     "name": "Kabela Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1430,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 16606,
+     "name": "Kiša Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62242,
+     "name": "Mareš Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 40616,
+     "name": "Červinka Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": 1270,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 64225,
+     "name": "David Marek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠO MKS Vyškov S",
+   "cz": 219472,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 3171,
+     "name": "Kudlička Robert",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1758,
+     "fide": 1846
+    },
+    {
+     "no": 2,
+     "id": 4481,
+     "name": "Hradil Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1826,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 11579,
+     "name": "Štípský Libor",
+     "types": [],
+     "rtg": null,
+     "nat": 1535,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 55032,
+     "name": "Kejík Radim",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1373,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 3496,
+     "name": "Kocman Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1609,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 7175,
+     "name": "Zbořil Radomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1437,
+     "fide": 1595
+    },
+    {
+     "no": 7,
+     "id": 13725,
+     "name": "Jedlička Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 16117,
+     "name": "Dufek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1619,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 1220,
+     "name": "Šarhan Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1827,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 58768,
+     "name": "Fric Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 4611,
+     "name": "Vémola Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1630,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "ŠK Merta Slavkov C",
-   "cz": 216856,
+   "cz": 219475,
    "captain": "Vykoukal Vít",
    "players": [
     {
@@ -574,120 +686,8 @@
    "mail": ""
   },
   {
-   "name": "ŠO MKS Vyškov S",
-   "cz": 216853,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 3171,
-     "name": "Kudlička Robert",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1758,
-     "fide": 1846
-    },
-    {
-     "no": 2,
-     "id": 4481,
-     "name": "Hradil Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1826,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 11579,
-     "name": "Štípský Libor",
-     "types": [],
-     "rtg": null,
-     "nat": 1535,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 55032,
-     "name": "Kejík Radim",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1373,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 3496,
-     "name": "Kocman Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 1609,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 7175,
-     "name": "Zbořil Radomír",
-     "types": [],
-     "rtg": null,
-     "nat": 1437,
-     "fide": 1595
-    },
-    {
-     "no": 7,
-     "id": 13725,
-     "name": "Jedlička Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1439,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 16117,
-     "name": "Dufek Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1619,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 1220,
-     "name": "Šarhan Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1827,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 58768,
-     "name": "Fric Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 4611,
-     "name": "Vémola Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1630,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "Šachy Vyškov B",
-   "cz": 216854,
+   "cz": 219473,
    "captain": "",
    "players": [
     {
@@ -800,6 +800,15 @@
     },
     {
      "no": 13,
+     "id": 64365,
+     "name": "Zvara Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
      "id": 45962,
      "name": "Hruška Karel",
      "types": [],
@@ -808,7 +817,7 @@
      "fide": null
     },
     {
-     "no": 14,
+     "no": 15,
      "id": 51910,
      "name": "Malík Jakub",
      "types": [],
@@ -817,7 +826,7 @@
      "fide": null
     },
     {
-     "no": 15,
+     "no": 16,
      "id": 53977,
      "name": "Malík David",
      "types": [],
@@ -831,7 +840,7 @@
   },
   {
    "name": "Šachy Vyškov C",
-   "cz": 216859,
+   "cz": 219478,
    "captain": "",
    "players": [
     {
@@ -854,12 +863,12 @@
     },
     {
      "no": 3,
-     "id": 54466,
-     "name": "Dorazilová Veronika",
+     "id": 64210,
+     "name": "Večeře Václav",
      "types": [],
      "rtg": null,
-     "nat": 1159,
-     "fide": 1409
+     "nat": null,
+     "fide": null
     },
     {
      "no": 4,

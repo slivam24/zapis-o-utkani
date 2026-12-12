@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Loko C",
-   "cz": 216539,
+   "cz": 219052,
    "captain": "",
    "players": [
     {
@@ -151,7 +151,7 @@
   },
   {
    "name": "ŠK Líně D",
-   "cz": 216541,
+   "cz": 219054,
    "captain": "Orlíček Karel",
    "players": [
     {
@@ -308,7 +308,7 @@
   },
   {
    "name": "Přeštice B",
-   "cz": 216533,
+   "cz": 219046,
    "captain": "Fišer Petr",
    "players": [
     {
@@ -449,7 +449,7 @@
   },
   {
    "name": "Město Touškov",
-   "cz": 216538,
+   "cz": 219051,
    "captain": "",
    "players": [
     {
@@ -596,8 +596,148 @@
    "mail": "jiritesar@email.cz"
   },
   {
+   "name": "Košutka B",
+   "cz": 219044,
+   "captain": "Bouše Vladimír",
+   "players": [
+    {
+     "no": 1,
+     "id": 12757,
+     "name": "Berka Luboš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1690,
+     "fide": 1810
+    },
+    {
+     "no": 2,
+     "id": 4231,
+     "name": "Soutner Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1607,
+     "fide": 1681
+    },
+    {
+     "no": 3,
+     "id": 14920,
+     "name": "Zoufalý Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1579,
+     "fide": 1715
+    },
+    {
+     "no": 4,
+     "id": 36444,
+     "name": "Šneberger Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1710,
+     "fide": 1963
+    },
+    {
+     "no": 5,
+     "id": 2794,
+     "name": "Volfová Milena",
+     "types": [],
+     "rtg": null,
+     "nat": 1506,
+     "fide": 1648
+    },
+    {
+     "no": 6,
+     "id": 5437,
+     "name": "Bouše Vladimír",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1595,
+     "fide": 1822
+    },
+    {
+     "no": 7,
+     "id": 1683,
+     "name": "Šantora Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1840,
+     "fide": 1914
+    },
+    {
+     "no": 8,
+     "id": 6213,
+     "name": "Hadač Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1548,
+     "fide": 1756
+    },
+    {
+     "no": 9,
+     "id": 6818,
+     "name": "Pretl Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1653,
+     "fide": 1789
+    },
+    {
+     "no": 10,
+     "id": 28646,
+     "name": "Nedbálek Alexandr",
+     "types": [],
+     "rtg": null,
+     "nat": 1492,
+     "fide": 1000
+    },
+    {
+     "no": 11,
+     "id": 35843,
+     "name": "Plzák Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1476,
+     "fide": 1000
+    },
+    {
+     "no": 12,
+     "id": 4401,
+     "name": "Smolka Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1392,
+     "fide": 1576
+    },
+    {
+     "no": 13,
+     "id": 17663,
+     "name": "Ehrlich Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1335,
+     "fide": 1000
+    },
+    {
+     "no": 14,
+     "id": 58275,
+     "name": "Benda Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": 1000
+    }
+   ],
+   "venue": "Restaurace U komína, 1.patro, Karlovarská 126, Plzeň ( vchod dvorem )",
+   "mail": "vladabouse@seznam.cz"
+  },
+  {
    "name": "Letná C",
-   "cz": 216542,
+   "cz": 219055,
    "captain": "",
    "players": [
     {
@@ -752,7 +892,7 @@
   },
   {
    "name": "Sušice",
-   "cz": 216540,
+   "cz": 219053,
    "captain": "",
    "players": [
     {
@@ -871,7 +1011,7 @@
   },
   {
    "name": "Košutka C",
-   "cz": 216532,
+   "cz": 219045,
    "captain": "Kasík Miroslav",
    "players": [
     {
@@ -1048,7 +1188,7 @@
   },
   {
    "name": "ŠK 64 F",
-   "cz": 216537,
+   "cz": 219050,
    "captain": "",
    "players": [
     {
@@ -1232,7 +1372,7 @@
   },
   {
    "name": "HeřNýř C",
-   "cz": 216535,
+   "cz": 219048,
    "captain": "Bošek Vladimír",
    "players": [
     {
@@ -1389,246 +1529,8 @@
    "mail": "v.bosek@seznam.cz"
   },
   {
-   "name": "Košutka B",
-   "cz": 216531,
-   "captain": "Bouše Vladimír",
-   "players": [
-    {
-     "no": 1,
-     "id": 12757,
-     "name": "Berka Luboš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1690,
-     "fide": 1810
-    },
-    {
-     "no": 2,
-     "id": 4231,
-     "name": "Soutner Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1607,
-     "fide": 1681
-    },
-    {
-     "no": 3,
-     "id": 14920,
-     "name": "Zoufalý Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1579,
-     "fide": 1715
-    },
-    {
-     "no": 4,
-     "id": 36444,
-     "name": "Šneberger Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1710,
-     "fide": 1963
-    },
-    {
-     "no": 5,
-     "id": 2794,
-     "name": "Volfová Milena",
-     "types": [],
-     "rtg": null,
-     "nat": 1506,
-     "fide": 1648
-    },
-    {
-     "no": 6,
-     "id": 5437,
-     "name": "Bouše Vladimír",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1595,
-     "fide": 1822
-    },
-    {
-     "no": 7,
-     "id": 1683,
-     "name": "Šantora Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1840,
-     "fide": 1914
-    },
-    {
-     "no": 8,
-     "id": 6213,
-     "name": "Hadač Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1548,
-     "fide": 1756
-    },
-    {
-     "no": 9,
-     "id": 6818,
-     "name": "Pretl Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1653,
-     "fide": 1789
-    },
-    {
-     "no": 10,
-     "id": 28646,
-     "name": "Nedbálek Alexandr",
-     "types": [],
-     "rtg": null,
-     "nat": 1492,
-     "fide": 1000
-    },
-    {
-     "no": 11,
-     "id": 35843,
-     "name": "Plzák Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1476,
-     "fide": 1000
-    },
-    {
-     "no": 12,
-     "id": 4401,
-     "name": "Smolka Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1392,
-     "fide": 1576
-    },
-    {
-     "no": 13,
-     "id": 17663,
-     "name": "Ehrlich Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1335,
-     "fide": 1000
-    },
-    {
-     "no": 14,
-     "id": 58275,
-     "name": "Benda Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1000,
-     "fide": 1000
-    }
-   ],
-   "venue": "Restaurace U komína, 1.patro, Karlovarská 126, Plzeň ( vchod dvorem )",
-   "mail": "vladabouse@seznam.cz"
-  },
-  {
-   "name": "Planá",
-   "cz": 216534,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 8262,
-     "name": "Vácha Jaroslav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1939,
-     "fide": 1964
-    },
-    {
-     "no": 2,
-     "id": 61551,
-     "name": "Eidelpes Adam",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1616,
-     "fide": 1768
-    },
-    {
-     "no": 3,
-     "id": 12764,
-     "name": "Vrzala Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1350,
-     "fide": 1618
-    },
-    {
-     "no": 4,
-     "id": 8793,
-     "name": "Švec Jan",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1638,
-     "fide": 1749
-    },
-    {
-     "no": 5,
-     "id": 8794,
-     "name": "Kapolka Štefan",
-     "types": [],
-     "rtg": null,
-     "nat": 1434,
-     "fide": 1599
-    },
-    {
-     "no": 6,
-     "id": 57527,
-     "name": "Kohout Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1286,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 34697,
-     "name": "Kubát Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1199,
-     "fide": 1000
-    },
-    {
-     "no": 8,
-     "id": 2128,
-     "name": "Zítek Svatoslav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1850,
-     "fide": 1855
-    },
-    {
-     "no": 9,
-     "id": 12762,
-     "name": "Teplík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1377,
-     "fide": 1000
-    }
-   ],
-   "venue": "DDM, Svobody 51, Planá 348 15",
-   "mail": "svecja@seznam.cz"
-  },
-  {
    "name": "Tachov B",
-   "cz": 216536,
+   "cz": 219049,
    "captain": "",
    "players": [
     {
@@ -1755,6 +1657,104 @@
    ],
    "venue": "Zahradní 502, Tachov 347 01",
    "mail": "becvarmir@seznam.cz"
+  },
+  {
+   "name": "Planá",
+   "cz": 219047,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 8262,
+     "name": "Vácha Jaroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1939,
+     "fide": 1964
+    },
+    {
+     "no": 2,
+     "id": 61551,
+     "name": "Eidelpes Adam",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1616,
+     "fide": 1768
+    },
+    {
+     "no": 3,
+     "id": 12764,
+     "name": "Vrzala Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1350,
+     "fide": 1618
+    },
+    {
+     "no": 4,
+     "id": 8793,
+     "name": "Švec Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1638,
+     "fide": 1749
+    },
+    {
+     "no": 5,
+     "id": 8794,
+     "name": "Kapolka Štefan",
+     "types": [],
+     "rtg": null,
+     "nat": 1434,
+     "fide": 1599
+    },
+    {
+     "no": 6,
+     "id": 57527,
+     "name": "Kohout Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1286,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 34697,
+     "name": "Kubát Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1199,
+     "fide": 1000
+    },
+    {
+     "no": 8,
+     "id": 2128,
+     "name": "Zítek Svatoslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1850,
+     "fide": 1855
+    },
+    {
+     "no": 9,
+     "id": 12762,
+     "name": "Teplík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1377,
+     "fide": 1000
+    }
+   ],
+   "venue": "DDM, Svobody 51, Planá 348 15",
+   "mail": "svecja@seznam.cz"
   }
  ],
  "rounds": [

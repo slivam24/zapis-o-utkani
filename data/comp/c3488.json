@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Prušánky C",
-   "cz": 216666,
+   "cz": 219311,
    "captain": "",
    "players": [
     {
@@ -193,8 +193,160 @@
    "mail": ""
   },
   {
+   "name": "Vacenovice",
+   "cz": 219306,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 42067,
+     "name": "Londin Lukáš Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1731,
+     "fide": 1852
+    },
+    {
+     "no": 2,
+     "id": 6578,
+     "name": "Londin Martin",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": 1930,
+     "fide": 1944
+    },
+    {
+     "no": 3,
+     "id": 38698,
+     "name": "Neduchal Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1808,
+     "fide": 1879
+    },
+    {
+     "no": 4,
+     "id": 30366,
+     "name": "Krolop Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1768,
+     "fide": 1907
+    },
+    {
+     "no": 5,
+     "id": 42066,
+     "name": "Londin Michal Karol",
+     "types": [],
+     "rtg": null,
+     "nat": 1590,
+     "fide": 1440
+    },
+    {
+     "no": 6,
+     "id": 32674,
+     "name": "Náplava Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1475,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 57699,
+     "name": "Ňorek David",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1343,
+     "fide": 1746
+    },
+    {
+     "no": 8,
+     "id": 41228,
+     "name": "Fridrich Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1308,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 44465,
+     "name": "Chrbolka Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1339,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 60030,
+     "name": "Herůdek Jaromír",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 32677,
+     "name": "Chrbolka Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 38763,
+     "name": "Blaha Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1414,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 10032,
+     "name": "Varmuža Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1474,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 39762,
+     "name": "Macek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1199,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 39933,
+     "name": "Bureš Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1281,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "Strážnice",
-   "cz": 216662,
+   "cz": 219307,
    "captain": "",
    "players": [
     {
@@ -365,160 +517,8 @@
    "mail": ""
   },
   {
-   "name": "Vacenovice",
-   "cz": 216661,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 42067,
-     "name": "Londin Lukáš Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1731,
-     "fide": 1852
-    },
-    {
-     "no": 2,
-     "id": 6578,
-     "name": "Londin Martin",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": 1930,
-     "fide": 1944
-    },
-    {
-     "no": 3,
-     "id": 38698,
-     "name": "Neduchal Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1808,
-     "fide": 1879
-    },
-    {
-     "no": 4,
-     "id": 30366,
-     "name": "Krolop Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1768,
-     "fide": 1907
-    },
-    {
-     "no": 5,
-     "id": 42066,
-     "name": "Londin Michal Karol",
-     "types": [],
-     "rtg": null,
-     "nat": 1590,
-     "fide": 1440
-    },
-    {
-     "no": 6,
-     "id": 32674,
-     "name": "Náplava Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1475,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 57699,
-     "name": "Ňorek David",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1343,
-     "fide": 1746
-    },
-    {
-     "no": 8,
-     "id": 41228,
-     "name": "Fridrich Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1308,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 44465,
-     "name": "Chrbolka Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1339,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 60030,
-     "name": "Herůdek Jaromír",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 32677,
-     "name": "Chrbolka Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1439,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 38763,
-     "name": "Blaha Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1414,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 10032,
-     "name": "Varmuža Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": 1474,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 39762,
-     "name": "Macek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1199,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 39933,
-     "name": "Bureš Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 1281,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "Ježov",
-   "cz": 216663,
+   "cz": 219308,
    "captain": "",
    "players": [
     {
@@ -643,8 +643,125 @@
    "mail": ""
   },
   {
+   "name": "D. Bojanovice A",
+   "cz": 219305,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 40064,
+     "name": "Lacina Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1430,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 11442,
+     "name": "Padalík Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 29075,
+     "name": "Krátký Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1588,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 29076,
+     "name": "Vraňan Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1523,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 29073,
+     "name": "Bohun Marian",
+     "types": [],
+     "rtg": null,
+     "nat": 1365,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 29077,
+     "name": "Hunča Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1168,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 33652,
+     "name": "Vitoul Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1204,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 55434,
+     "name": "Řezáč Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1380,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 42134,
+     "name": "Balada René",
+     "types": [],
+     "rtg": null,
+     "nat": 1336,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 61802,
+     "name": "Červenka Dan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 48081,
+     "name": "Maláník Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 61803,
+     "name": "Kaňa Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "Kyjov",
-   "cz": 216667,
+   "cz": 219312,
    "captain": "",
    "players": [
     {
@@ -781,7 +898,7 @@
   },
   {
    "name": "Veselí C",
-   "cz": 216665,
+   "cz": 219310,
    "captain": "",
    "players": [
     {
@@ -933,125 +1050,8 @@
    "mail": ""
   },
   {
-   "name": "D. Bojanovice A",
-   "cz": 216660,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 40064,
-     "name": "Lacina Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1430,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 11442,
-     "name": "Padalík Luděk",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 29075,
-     "name": "Krátký Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1588,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 29076,
-     "name": "Vraňan Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1523,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 29073,
-     "name": "Bohun Marian",
-     "types": [],
-     "rtg": null,
-     "nat": 1365,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 29077,
-     "name": "Hunča Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1168,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 33652,
-     "name": "Vitoul Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 1204,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 55434,
-     "name": "Řezáč Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1380,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 42134,
-     "name": "Balada René",
-     "types": [],
-     "rtg": null,
-     "nat": 1336,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 61802,
-     "name": "Červenka Dan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 48081,
-     "name": "Maláník Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 61803,
-     "name": "Kaňa Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "D. Bojanovice B",
-   "cz": 216664,
+   "cz": 219309,
    "captain": "",
    "players": [
     {

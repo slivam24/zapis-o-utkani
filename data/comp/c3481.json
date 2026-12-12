@@ -11,8 +11,157 @@
  "leaderMail": "alexajar@volny.cz",
  "teams": [
   {
+   "name": "ŠS Mild Bivoj Bechyně",
+   "cz": 218771,
+   "captain": "Bernáth Štefan",
+   "players": [
+    {
+     "no": 1,
+     "id": 991,
+     "name": "Houdek Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 2041,
+     "fide": 2045
+    },
+    {
+     "no": 2,
+     "id": 35538,
+     "name": "Jandl Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1987,
+     "fide": 1999
+    },
+    {
+     "no": 3,
+     "id": 15326,
+     "name": "Brčák Marek",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1868,
+     "fide": 1933
+    },
+    {
+     "no": 4,
+     "id": 5787,
+     "name": "Alexa Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1723,
+     "fide": 1807
+    },
+    {
+     "no": 5,
+     "id": 7893,
+     "name": "Absolon Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1848,
+     "fide": 1977
+    },
+    {
+     "no": 6,
+     "id": 14398,
+     "name": "Malý Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1848,
+     "fide": 1920
+    },
+    {
+     "no": 7,
+     "id": 2473,
+     "name": "Šťastný Vratislav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1893,
+     "fide": 1956
+    },
+    {
+     "no": 8,
+     "id": 3387,
+     "name": "Bernáth Štefan",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1666,
+     "fide": 1815
+    },
+    {
+     "no": 9,
+     "id": 8591,
+     "name": "Valtr Filip",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1769,
+     "fide": 1859
+    },
+    {
+     "no": 10,
+     "id": 10457,
+     "name": "Král Ladislav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1459,
+     "fide": 1604
+    },
+    {
+     "no": 11,
+     "id": 33596,
+     "name": "Strouhal Jan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1471,
+     "fide": 1619
+    },
+    {
+     "no": 12,
+     "id": 50491,
+     "name": "Borys Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1392,
+     "fide": 1670
+    },
+    {
+     "no": 13,
+     "id": 34251,
+     "name": "Malý Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1495,
+     "fide": 1685
+    },
+    {
+     "no": 14,
+     "id": 7895,
+     "name": "Hrubant Miloslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1622,
+     "fide": 1811
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "Sokol Čkyně",
-   "cz": 216683,
+   "cz": 218773,
    "captain": "",
    "players": [
     {
@@ -149,7 +298,7 @@
   },
   {
    "name": "Šachklub Tábor B",
-   "cz": 216680,
+   "cz": 218770,
    "captain": "Pistulka Radek",
    "players": [
     {
@@ -327,157 +476,8 @@
    "mail": ""
   },
   {
-   "name": "ŠS Mild Bivoj Bechyně",
-   "cz": 216681,
-   "captain": "Bernáth Štefan",
-   "players": [
-    {
-     "no": 1,
-     "id": 991,
-     "name": "Houdek Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 2041,
-     "fide": 2045
-    },
-    {
-     "no": 2,
-     "id": 35538,
-     "name": "Jandl Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1987,
-     "fide": 1999
-    },
-    {
-     "no": 3,
-     "id": 15326,
-     "name": "Brčák Marek",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1868,
-     "fide": 1933
-    },
-    {
-     "no": 4,
-     "id": 5787,
-     "name": "Alexa Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1723,
-     "fide": 1807
-    },
-    {
-     "no": 5,
-     "id": 7893,
-     "name": "Absolon Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 1848,
-     "fide": 1977
-    },
-    {
-     "no": 6,
-     "id": 14398,
-     "name": "Malý Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1848,
-     "fide": 1920
-    },
-    {
-     "no": 7,
-     "id": 2473,
-     "name": "Šťastný Vratislav",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1893,
-     "fide": 1956
-    },
-    {
-     "no": 8,
-     "id": 3387,
-     "name": "Bernáth Štefan",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1666,
-     "fide": 1815
-    },
-    {
-     "no": 9,
-     "id": 8591,
-     "name": "Valtr Filip",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1769,
-     "fide": 1859
-    },
-    {
-     "no": 10,
-     "id": 10457,
-     "name": "Král Ladislav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1459,
-     "fide": 1604
-    },
-    {
-     "no": 11,
-     "id": 33596,
-     "name": "Strouhal Jan",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1471,
-     "fide": 1619
-    },
-    {
-     "no": 12,
-     "id": 50491,
-     "name": "Borys Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1392,
-     "fide": 1670
-    },
-    {
-     "no": 13,
-     "id": 34251,
-     "name": "Malý Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1495,
-     "fide": 1685
-    },
-    {
-     "no": 14,
-     "id": 7895,
-     "name": "Hrubant Miloslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1622,
-     "fide": 1811
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "ČZ Strakonice E",
-   "cz": 216685,
+   "cz": 218775,
    "captain": "Čipera Josef",
    "players": [
     {
@@ -597,7 +597,7 @@
   },
   {
    "name": "Chess Club Písek F",
-   "cz": 216686,
+   "cz": 218776,
    "captain": "",
    "players": [
     {
@@ -789,8 +789,129 @@
    "mail": ""
   },
   {
+   "name": "Tn Prachatice",
+   "cz": 218769,
+   "captain": "Zikmund Alexandr",
+   "players": [
+    {
+     "no": 1,
+     "id": 155,
+     "name": "Roj Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1824,
+     "fide": 1881
+    },
+    {
+     "no": 2,
+     "id": 11622,
+     "name": "Erban Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": 1928,
+     "fide": 1949
+    },
+    {
+     "no": 3,
+     "id": 10439,
+     "name": "Zikmund Alexandr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1737,
+     "fide": 1852
+    },
+    {
+     "no": 4,
+     "id": 51431,
+     "name": "Jiroušek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1300,
+     "fide": 1589
+    },
+    {
+     "no": 5,
+     "id": 49869,
+     "name": "Šandera Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1290,
+     "fide": 1499
+    },
+    {
+     "no": 6,
+     "id": 10444,
+     "name": "Lainka Bernard",
+     "types": [],
+     "rtg": null,
+     "nat": 1766,
+     "fide": 1851
+    },
+    {
+     "no": 7,
+     "id": 17462,
+     "name": "Černý Karel",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1352,
+     "fide": 1577
+    },
+    {
+     "no": 8,
+     "id": 59799,
+     "name": "Šmahel Tadeáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1546,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 60701,
+     "name": "Fraško Michael",
+     "types": [],
+     "rtg": null,
+     "nat": 1159,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 60702,
+     "name": "Fraško Villiam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 52754,
+     "name": "Stejkoza Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1045,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 61963,
+     "name": "Turek Tobiáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "ČZ Strakonice D",
-   "cz": 216678,
+   "cz": 218768,
    "captain": "Kotál Václav",
    "players": [
     {
@@ -880,7 +1001,7 @@
   },
   {
    "name": "Chess Club Písek G",
-   "cz": 216677,
+   "cz": 218767,
    "captain": "Friedl Václav",
    "players": [
     {
@@ -1006,251 +1127,8 @@
    "mail": ""
   },
   {
-   "name": "Tn Prachatice",
-   "cz": 216679,
-   "captain": "Zikmund Alexandr",
-   "players": [
-    {
-     "no": 1,
-     "id": 155,
-     "name": "Roj Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1824,
-     "fide": 1881
-    },
-    {
-     "no": 2,
-     "id": 11622,
-     "name": "Erban Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": 1928,
-     "fide": 1949
-    },
-    {
-     "no": 3,
-     "id": 10439,
-     "name": "Zikmund Alexandr",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1737,
-     "fide": 1852
-    },
-    {
-     "no": 4,
-     "id": 51431,
-     "name": "Jiroušek Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1300,
-     "fide": 1589
-    },
-    {
-     "no": 5,
-     "id": 49869,
-     "name": "Šandera Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1290,
-     "fide": 1499
-    },
-    {
-     "no": 6,
-     "id": 10444,
-     "name": "Lainka Bernard",
-     "types": [],
-     "rtg": null,
-     "nat": 1766,
-     "fide": 1851
-    },
-    {
-     "no": 7,
-     "id": 17462,
-     "name": "Černý Karel",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1352,
-     "fide": 1577
-    },
-    {
-     "no": 8,
-     "id": 59799,
-     "name": "Šmahel Tadeáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1546,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 60701,
-     "name": "Fraško Michael",
-     "types": [],
-     "rtg": null,
-     "nat": 1159,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 60702,
-     "name": "Fraško Villiam",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 52754,
-     "name": "Stejkoza Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1045,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 61963,
-     "name": "Turek Tobiáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
-   "name": "Spartak Soběslav B",
-   "cz": 216684,
-   "captain": "Petkov Andon",
-   "players": [
-    {
-     "no": 1,
-     "id": 8917,
-     "name": "Petkov Andon",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1640,
-     "fide": 1768
-    },
-    {
-     "no": 2,
-     "id": 57442,
-     "name": "Gabriel Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1409,
-     "fide": 1638
-    },
-    {
-     "no": 3,
-     "id": 44039,
-     "name": "Slabý Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1355,
-     "fide": 1526
-    },
-    {
-     "no": 4,
-     "id": 49502,
-     "name": "Vondruška Leoš",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1297,
-     "fide": 1549
-    },
-    {
-     "no": 5,
-     "id": 57321,
-     "name": "Dvořák Vilém",
-     "types": [],
-     "rtg": null,
-     "nat": 1042,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 55047,
-     "name": "Dvořák Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1194,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 8916,
-     "name": "Vondrášek František",
-     "types": [],
-     "rtg": null,
-     "nat": 1566,
-     "fide": 1751
-    },
-    {
-     "no": 8,
-     "id": 44040,
-     "name": "Rajt Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1015,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 62608,
-     "name": "Šenolt Radim",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 62687,
-     "name": "Kratochvíl Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 62686,
-     "name": "Kratochvíl Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 29289,
-     "name": "Rychlík Luboš",
-     "types": [],
-     "rtg": null,
-     "nat": 1450,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "Sokol Tábor Mládí",
-   "cz": 216682,
+   "cz": 218772,
    "captain": "",
    "players": [
     {
@@ -1369,6 +1247,128 @@
      "rtg": null,
      "nat": 1399,
      "fide": 1668
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "Spartak Soběslav B",
+   "cz": 218774,
+   "captain": "Petkov Andon",
+   "players": [
+    {
+     "no": 1,
+     "id": 8917,
+     "name": "Petkov Andon",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1640,
+     "fide": 1768
+    },
+    {
+     "no": 2,
+     "id": 57442,
+     "name": "Gabriel Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1409,
+     "fide": 1638
+    },
+    {
+     "no": 3,
+     "id": 44039,
+     "name": "Slabý Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1355,
+     "fide": 1526
+    },
+    {
+     "no": 4,
+     "id": 49502,
+     "name": "Vondruška Leoš",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1297,
+     "fide": 1549
+    },
+    {
+     "no": 5,
+     "id": 57321,
+     "name": "Dvořák Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": 1042,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 55047,
+     "name": "Dvořák Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1194,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 8916,
+     "name": "Vondrášek František",
+     "types": [],
+     "rtg": null,
+     "nat": 1566,
+     "fide": 1751
+    },
+    {
+     "no": 8,
+     "id": 44040,
+     "name": "Rajt Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1015,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62608,
+     "name": "Šenolt Radim",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62687,
+     "name": "Kratochvíl Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 62686,
+     "name": "Kratochvíl Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 29289,
+     "name": "Rychlík Luboš",
+     "types": [],
+     "rtg": null,
+     "nat": 1450,
+     "fide": null
     }
    ],
    "venue": "",

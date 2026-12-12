@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "KOBEX Říčany 1925 D",
-   "cz": 218575,
+   "cz": 218777,
    "captain": "",
    "players": [
     {
@@ -220,7 +220,7 @@
   },
   {
    "name": "JOLY Lysá nad Labem C",
-   "cz": 218578,
+   "cz": 218780,
    "captain": "",
    "players": [
     {
@@ -414,163 +414,8 @@
    "mail": ""
   },
   {
-   "name": "Sokol Buštěhrad B",
-   "cz": 218582,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 55484,
-     "name": "Chaloupka Jan",
-     "types": [
-      "H",
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1226,
-     "fide": 1455
-    },
-    {
-     "no": 2,
-     "id": 57888,
-     "name": "Jelínek Martin",
-     "types": [
-      "H",
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1273,
-     "fide": 1444
-    },
-    {
-     "no": 3,
-     "id": 53105,
-     "name": "Urbánek Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1372,
-     "fide": 1478
-    },
-    {
-     "no": 4,
-     "id": 56055,
-     "name": "Okrouhlický Matěj",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1135,
-     "fide": 1528
-    },
-    {
-     "no": 5,
-     "id": 51253,
-     "name": "Chvoj Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1297,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 56072,
-     "name": "Vacovský Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1161,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 62958,
-     "name": "Urbánek Lukáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 63475,
-     "name": "Cibulka Eliáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 57609,
-     "name": "Sládek Adam",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 56057,
-     "name": "Ulrich Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1012,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 56056,
-     "name": "Neusser Dominik",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1016,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63189,
-     "name": "Jonáš Jakub",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 58510,
-     "name": "Adamovský Jonáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 54891,
-     "name": "Salák Jiří",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "SOKOLOVNA Buštěhrad, Sokolská ul.",
-   "mail": "vaclav.buk@volny.cz"
-  },
-  {
    "name": "Šachy Polabí A",
-   "cz": 218577,
+   "cz": 218779,
    "captain": "",
    "players": [
     {
@@ -754,8 +599,163 @@
    "mail": "milos.havlena@gmail.com"
   },
   {
+   "name": "Sokol Buštěhrad B",
+   "cz": 218784,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 55484,
+     "name": "Chaloupka Jan",
+     "types": [
+      "H",
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1226,
+     "fide": 1455
+    },
+    {
+     "no": 2,
+     "id": 57888,
+     "name": "Jelínek Martin",
+     "types": [
+      "H",
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1273,
+     "fide": 1444
+    },
+    {
+     "no": 3,
+     "id": 53105,
+     "name": "Urbánek Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1372,
+     "fide": 1478
+    },
+    {
+     "no": 4,
+     "id": 56055,
+     "name": "Okrouhlický Matěj",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1135,
+     "fide": 1528
+    },
+    {
+     "no": 5,
+     "id": 51253,
+     "name": "Chvoj Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1297,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 56072,
+     "name": "Vacovský Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1161,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 62958,
+     "name": "Urbánek Lukáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63475,
+     "name": "Cibulka Eliáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 57609,
+     "name": "Sládek Adam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 56057,
+     "name": "Ulrich Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1012,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 56056,
+     "name": "Neusser Dominik",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1016,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63189,
+     "name": "Jonáš Jakub",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 58510,
+     "name": "Adamovský Jonáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 54891,
+     "name": "Salák Jiří",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "SOKOLOVNA Buštěhrad, Sokolská ul.",
+   "mail": "vaclav.buk@volny.cz"
+  },
+  {
    "name": "TJ KRALUPY B",
-   "cz": 218580,
+   "cz": 218782,
    "captain": "",
    "players": [
     {
@@ -922,7 +922,7 @@
   },
   {
    "name": "ŠK KDJS Sedlčany",
-   "cz": 218581,
+   "cz": 218783,
    "captain": "",
    "players": [
     {
@@ -1057,166 +1057,8 @@
    "mail": "havelka.sachy@wo.cz"
   },
   {
-   "name": "TJ Neratovice",
-   "cz": 218579,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 58508,
-     "name": "Munkhbayar Narandelger",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": 1504,
-     "fide": 1775
-    },
-    {
-     "no": 2,
-     "id": 59502,
-     "name": "Kopyta Radovan",
-     "types": [],
-     "rtg": null,
-     "nat": 1316,
-     "fide": 1546
-    },
-    {
-     "no": 3,
-     "id": 52295,
-     "name": "Laštovička Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1077,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 61492,
-     "name": "Cúth Tomáš",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 61811,
-     "name": "Krejčiřík Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 63003,
-     "name": "Aschenbrener Matias",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 63002,
-     "name": "Aschenbrener Tobias",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 62833,
-     "name": "Drobný Jan",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 59503,
-     "name": "Bendl Josef",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 61478,
-     "name": "Gottfried Tobias",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 60129,
-     "name": "Holodňák Zlatko",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 61536,
-     "name": "Kašín Dominik",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 62832,
-     "name": "Michal Rostislav",
-     "types": [
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 63158,
-     "name": "Hadrabová Laura",
-     "types": [
-      "D",
-      "M"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": "tisicesach@centrum.cz"
-  },
-  {
    "name": "KOBEX Říčany 1925 E",
-   "cz": 218576,
+   "cz": 218778,
    "captain": "",
    "players": [
     {
@@ -1413,6 +1255,164 @@
    ],
    "venue": "KC Labuť, 17. Listopadu 214, 251 01 Říčany",
    "mail": "voracek.cz@gmail.com"
+  },
+  {
+   "name": "TJ Neratovice",
+   "cz": 218781,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 58508,
+     "name": "Munkhbayar Narandelger",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": 1504,
+     "fide": 1775
+    },
+    {
+     "no": 2,
+     "id": 59502,
+     "name": "Kopyta Radovan",
+     "types": [],
+     "rtg": null,
+     "nat": 1316,
+     "fide": 1546
+    },
+    {
+     "no": 3,
+     "id": 52295,
+     "name": "Laštovička Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1077,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 61492,
+     "name": "Cúth Tomáš",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 61811,
+     "name": "Krejčiřík Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 63003,
+     "name": "Aschenbrener Matias",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 63002,
+     "name": "Aschenbrener Tobias",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 62833,
+     "name": "Drobný Jan",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 59503,
+     "name": "Bendl Josef",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 61478,
+     "name": "Gottfried Tobias",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 60129,
+     "name": "Holodňák Zlatko",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 61536,
+     "name": "Kašín Dominik",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 62832,
+     "name": "Michal Rostislav",
+     "types": [
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63158,
+     "name": "Hadrabová Laura",
+     "types": [
+      "D",
+      "M"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": "tisicesach@centrum.cz"
   }
  ],
  "rounds": [
