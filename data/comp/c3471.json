@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "ŠK Velvary B",
-   "cz": 218382,
+   "cz": 220274,
    "captain": "",
    "players": [
     {
@@ -204,7 +204,7 @@
   },
   {
    "name": "MŠK Libčice nad Vltavou B",
-   "cz": 218380,
+   "cz": 220272,
    "captain": "",
    "players": [
     {
@@ -341,7 +341,7 @@
   },
   {
    "name": "ŠO Stochov C",
-   "cz": 218383,
+   "cz": 220275,
    "captain": "",
    "players": [
     {
@@ -439,8 +439,109 @@
    "mail": ""
   },
   {
+   "name": "Pravý Hradec Klecany",
+   "cz": 220266,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 47854,
+     "name": "Križan Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1354,
+     "fide": 1472
+    },
+    {
+     "no": 2,
+     "id": 1436,
+     "name": "Valtera Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1804,
+     "fide": 1891
+    },
+    {
+     "no": 3,
+     "id": 49090,
+     "name": "Križan Dušan",
+     "types": [],
+     "rtg": null,
+     "nat": 1189,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 52529,
+     "name": "Poláček Matouš",
+     "types": [],
+     "rtg": null,
+     "nat": 1166,
+     "fide": 1563
+    },
+    {
+     "no": 5,
+     "id": 54784,
+     "name": "Vlček Filip",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 58172,
+     "name": "Budín Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 63748,
+     "name": "Budín Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63747,
+     "name": "Poláček Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62463,
+     "name": "Drahorád Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63749,
+     "name": "Robek Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "ŠK Velvary C",
-   "cz": 218376,
+   "cz": 220268,
    "captain": "",
    "players": [
     {
@@ -596,103 +697,11 @@
      "rtg": null,
      "nat": null,
      "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
-   "name": "Pravý Hradec Klecany",
-   "cz": 218374,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 47854,
-     "name": "Križan Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 1354,
-     "fide": 1472
     },
     {
-     "no": 2,
-     "id": 1436,
-     "name": "Valtera Jiří",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1804,
-     "fide": 1891
-    },
-    {
-     "no": 3,
-     "id": 49090,
-     "name": "Križan Dušan",
-     "types": [],
-     "rtg": null,
-     "nat": 1189,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 52529,
-     "name": "Poláček Matouš",
-     "types": [],
-     "rtg": null,
-     "nat": 1166,
-     "fide": 1563
-    },
-    {
-     "no": 5,
-     "id": 54784,
-     "name": "Vlček Filip",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 58172,
-     "name": "Budín Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 63748,
-     "name": "Budín Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 63747,
-     "name": "Poláček Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 62463,
-     "name": "Drahorád Kryštof",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 63749,
-     "name": "Robek Ondřej",
+     "no": 17,
+     "id": 64085,
+     "name": "Romanko Maksym",
      "types": [],
      "rtg": null,
      "nat": null,
@@ -704,7 +713,7 @@
   },
   {
    "name": "ŠK Rakovník C",
-   "cz": 218381,
+   "cz": 220273,
    "captain": "",
    "players": [
     {
@@ -859,7 +868,7 @@
   },
   {
    "name": "Sokol Buštěhrad C",
-   "cz": 218375,
+   "cz": 220267,
    "captain": "",
    "players": [
     {
@@ -1021,7 +1030,7 @@
   },
   {
    "name": "ŠO TP NOVA Kladno C",
-   "cz": 218378,
+   "cz": 220270,
    "captain": "",
    "players": [
     {
@@ -1093,7 +1102,7 @@
   },
   {
    "name": "TJ Kralupy nad Vltavou E",
-   "cz": 218373,
+   "cz": 220265,
    "captain": "",
    "players": [
     {
@@ -1264,7 +1273,7 @@
   },
   {
    "name": "ŠO Stochov B",
-   "cz": 218377,
+   "cz": 220269,
    "captain": "",
    "players": [
     {
@@ -1345,7 +1354,7 @@
   },
   {
    "name": "ŠO TP NOVA Kladno B",
-   "cz": 218379,
+   "cz": 220271,
    "captain": "",
    "players": [
     {

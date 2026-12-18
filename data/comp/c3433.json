@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "ŠK Valdštejn Cheb B",
-   "cz": 218216,
+   "cz": 219806,
    "captain": "",
    "players": [
     {
@@ -198,7 +198,7 @@
   },
   {
    "name": "ŠK Karlovy Vary B",
-   "cz": 218219,
+   "cz": 219809,
    "captain": "Majstr Tomáš",
    "players": [
     {
@@ -368,7 +368,7 @@
   },
   {
    "name": "ŠK Hartenberg B",
-   "cz": 218218,
+   "cz": 219808,
    "captain": "Dub Miroslav",
    "players": [
     {
@@ -565,8 +565,343 @@
    "mail": "mirekfany@volny.cz"
   },
   {
+   "name": "ŠK Karlovy Vary C",
+   "cz": 219810,
+   "captain": "Lorencová Věra",
+   "players": [
+    {
+     "no": 1,
+     "id": 50845,
+     "name": "Ugrenovich Jaroslav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1859,
+     "fide": 1920
+    },
+    {
+     "no": 2,
+     "id": 1198,
+     "name": "Lorenc Tomáš",
+     "types": [
+      "H",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 2062,
+     "fide": 2129
+    },
+    {
+     "no": 3,
+     "id": 7542,
+     "name": "Lorencová Věra",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1800,
+     "fide": 1880
+    },
+    {
+     "no": 4,
+     "id": 639,
+     "name": "Hlaváč Rudolf",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1864,
+     "fide": 1904
+    },
+    {
+     "no": 5,
+     "id": 49223,
+     "name": "Brindza Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1300,
+     "fide": 1690
+    },
+    {
+     "no": 6,
+     "id": 47904,
+     "name": "Matějka Matyáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1499,
+     "fide": 1674
+    },
+    {
+     "no": 7,
+     "id": 51269,
+     "name": "Červinka Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1497,
+     "fide": 1617
+    },
+    {
+     "no": 8,
+     "id": 52670,
+     "name": "Ugrenovich George",
+     "types": [],
+     "rtg": null,
+     "nat": 1539,
+     "fide": 1667
+    },
+    {
+     "no": 9,
+     "id": 57619,
+     "name": "Anokhin Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1245,
+     "fide": 1532
+    },
+    {
+     "no": 10,
+     "id": 56671,
+     "name": "Matějíček Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1064,
+     "fide": 1467
+    },
+    {
+     "no": 11,
+     "id": 51301,
+     "name": "Agurieva Valeria",
+     "types": [],
+     "rtg": null,
+     "nat": 1232,
+     "fide": 1486
+    },
+    {
+     "no": 12,
+     "id": 54367,
+     "name": "Pokorný Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1423,
+     "fide": 1528
+    },
+    {
+     "no": 13,
+     "id": 56676,
+     "name": "Klinger Xavier",
+     "types": [],
+     "rtg": null,
+     "nat": 1009,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 58517,
+     "name": "Hamous Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 56675,
+     "name": "Elhawary Adam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 62560,
+     "name": "Černý Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 62561,
+     "name": "Selenge Aldar",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 57239,
+     "name": "Hryhoriev Hnat",
+     "types": [],
+     "rtg": null,
+     "nat": 1274,
+     "fide": null
+    }
+   ],
+   "venue": "Karlovy Vary, Lidická 590/38, Domov mládeže",
+   "mail": "vera.lorencova@volny.cz"
+  },
+  {
+   "name": "KD Chemie Sokolov B",
+   "cz": 219812,
+   "captain": "Pittermann Jan",
+   "players": [
+    {
+     "no": 1,
+     "id": 32806,
+     "name": "Radics Robert",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1756,
+     "fide": 1812
+    },
+    {
+     "no": 2,
+     "id": 835,
+     "name": "Zbořil Jaroslav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1882,
+     "fide": 1960
+    },
+    {
+     "no": 3,
+     "id": 37419,
+     "name": "Toncar Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1813,
+     "fide": 1874
+    },
+    {
+     "no": 4,
+     "id": 5511,
+     "name": "Pešek Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1813,
+     "fide": 1844
+    },
+    {
+     "no": 5,
+     "id": 5513,
+     "name": "Pittermann Jan",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1621,
+     "fide": 1798
+    },
+    {
+     "no": 6,
+     "id": 53522,
+     "name": "Bulka Ondřej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1510,
+     "fide": 1690
+    },
+    {
+     "no": 7,
+     "id": 5471,
+     "name": "Kindl František",
+     "types": [],
+     "rtg": null,
+     "nat": 1754,
+     "fide": 1822
+    },
+    {
+     "no": 8,
+     "id": 30886,
+     "name": "Šteinfeld Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1718,
+     "fide": 1842
+    },
+    {
+     "no": 9,
+     "id": 14921,
+     "name": "Vávra David",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1669,
+     "fide": 1813
+    },
+    {
+     "no": 10,
+     "id": 14924,
+     "name": "Jacko Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1546,
+     "fide": 1680
+    },
+    {
+     "no": 11,
+     "id": 5447,
+     "name": "Flam Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1767,
+     "fide": 1752
+    },
+    {
+     "no": 12,
+     "id": 9876,
+     "name": "Wiedermann Jan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1644,
+     "fide": 1756
+    },
+    {
+     "no": 13,
+     "id": 5523,
+     "name": "Tejček Bohumil",
+     "types": [],
+     "rtg": null,
+     "nat": 1434,
+     "fide": 1637
+    },
+    {
+     "no": 14,
+     "id": 5478,
+     "name": "Koutecký Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1533,
+     "fide": 1729
+    }
+   ],
+   "venue": "Sokolov, Tovární 2093,( zasedačka chemičky)",
+   "mail": "janpitt@seznam.cz"
+  },
+  {
    "name": "TJ Olympie Hroznětín B",
-   "cz": 218217,
+   "cz": 219807,
    "captain": "",
    "players": [
     {
@@ -772,189 +1107,8 @@
    "mail": "dicktamas@seznam.cz"
   },
   {
-   "name": "ŠK Karlovy Vary C",
-   "cz": 218220,
-   "captain": "Lorencová Věra",
-   "players": [
-    {
-     "no": 1,
-     "id": 50845,
-     "name": "Ugrenovich Jaroslav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1859,
-     "fide": 1920
-    },
-    {
-     "no": 2,
-     "id": 1198,
-     "name": "Lorenc Tomáš",
-     "types": [
-      "H",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 2062,
-     "fide": 2129
-    },
-    {
-     "no": 3,
-     "id": 7542,
-     "name": "Lorencová Věra",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1800,
-     "fide": 1880
-    },
-    {
-     "no": 4,
-     "id": 639,
-     "name": "Hlaváč Rudolf",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1864,
-     "fide": 1904
-    },
-    {
-     "no": 5,
-     "id": 49223,
-     "name": "Brindza Matěj",
-     "types": [],
-     "rtg": null,
-     "nat": 1300,
-     "fide": 1690
-    },
-    {
-     "no": 6,
-     "id": 47904,
-     "name": "Matějka Matyáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1499,
-     "fide": 1674
-    },
-    {
-     "no": 7,
-     "id": 51269,
-     "name": "Červinka Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1497,
-     "fide": 1617
-    },
-    {
-     "no": 8,
-     "id": 52670,
-     "name": "Ugrenovich George",
-     "types": [],
-     "rtg": null,
-     "nat": 1539,
-     "fide": 1667
-    },
-    {
-     "no": 9,
-     "id": 57619,
-     "name": "Anokhin Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1245,
-     "fide": 1532
-    },
-    {
-     "no": 10,
-     "id": 56671,
-     "name": "Matějíček Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1064,
-     "fide": 1467
-    },
-    {
-     "no": 11,
-     "id": 51301,
-     "name": "Agurieva Valeria",
-     "types": [],
-     "rtg": null,
-     "nat": 1232,
-     "fide": 1486
-    },
-    {
-     "no": 12,
-     "id": 54367,
-     "name": "Pokorný Filip",
-     "types": [],
-     "rtg": null,
-     "nat": 1423,
-     "fide": 1528
-    },
-    {
-     "no": 13,
-     "id": 56676,
-     "name": "Klinger Xavier",
-     "types": [],
-     "rtg": null,
-     "nat": 1009,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 58517,
-     "name": "Hamous Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 56675,
-     "name": "Elhawary Adam",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 62560,
-     "name": "Černý Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 62561,
-     "name": "Selenge Aldar",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 57239,
-     "name": "Hryhoriev Hnat",
-     "types": [],
-     "rtg": null,
-     "nat": 1274,
-     "fide": null
-    }
-   ],
-   "venue": "Karlovy Vary, Lidická 590/38, Domov mládeže",
-   "mail": "vera.lorencova@volny.cz"
-  },
-  {
    "name": "Karlovarský šachklub Tietz D",
-   "cz": 218215,
+   "cz": 219805,
    "captain": "Hajšman Martin",
    "players": [
     {
@@ -1138,162 +1292,8 @@
    "mail": "mhajsman@tietz.cz"
   },
   {
-   "name": "KD Chemie Sokolov B",
-   "cz": 218222,
-   "captain": "Pittermann Jan",
-   "players": [
-    {
-     "no": 1,
-     "id": 32806,
-     "name": "Radics Robert",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1756,
-     "fide": 1812
-    },
-    {
-     "no": 2,
-     "id": 835,
-     "name": "Zbořil Jaroslav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1882,
-     "fide": 1960
-    },
-    {
-     "no": 3,
-     "id": 37419,
-     "name": "Toncar Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1813,
-     "fide": 1874
-    },
-    {
-     "no": 4,
-     "id": 5511,
-     "name": "Pešek Petr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1813,
-     "fide": 1844
-    },
-    {
-     "no": 5,
-     "id": 5513,
-     "name": "Pittermann Jan",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1621,
-     "fide": 1798
-    },
-    {
-     "no": 6,
-     "id": 53522,
-     "name": "Bulka Ondřej",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1510,
-     "fide": 1690
-    },
-    {
-     "no": 7,
-     "id": 5471,
-     "name": "Kindl František",
-     "types": [],
-     "rtg": null,
-     "nat": 1754,
-     "fide": 1822
-    },
-    {
-     "no": 8,
-     "id": 30886,
-     "name": "Šteinfeld Jan",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1718,
-     "fide": 1842
-    },
-    {
-     "no": 9,
-     "id": 14921,
-     "name": "Vávra David",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1669,
-     "fide": 1813
-    },
-    {
-     "no": 10,
-     "id": 14924,
-     "name": "Jacko Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1546,
-     "fide": 1680
-    },
-    {
-     "no": 11,
-     "id": 5447,
-     "name": "Flam Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1767,
-     "fide": 1752
-    },
-    {
-     "no": 12,
-     "id": 9876,
-     "name": "Wiedermann Jan",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1644,
-     "fide": 1756
-    },
-    {
-     "no": 13,
-     "id": 5523,
-     "name": "Tejček Bohumil",
-     "types": [],
-     "rtg": null,
-     "nat": 1434,
-     "fide": 1637
-    },
-    {
-     "no": 14,
-     "id": 5478,
-     "name": "Koutecký Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1533,
-     "fide": 1729
-    }
-   ],
-   "venue": "Sokolov, Tovární 2093,( zasedačka chemičky)",
-   "mail": "janpitt@seznam.cz"
-  },
-  {
    "name": "TJ Tašovice A",
-   "cz": 218221,
+   "cz": 219811,
    "captain": "David Ladislav",
    "players": [
     {
@@ -1459,7 +1459,7 @@
   },
   {
    "name": "TJ Sokol Teplá B",
-   "cz": 218223,
+   "cz": 219813,
    "captain": "Klepal Martin",
    "players": [
     {

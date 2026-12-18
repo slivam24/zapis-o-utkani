@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "Klub šachistů Říčany 1925 K",
-   "cz": 218406,
+   "cz": 220127,
    "captain": "Čech Lubomír",
    "players": [
     {
@@ -208,7 +208,7 @@
   },
   {
    "name": "Sokol Postupice",
-   "cz": 218410,
+   "cz": 220131,
    "captain": "Blažek Ladislav",
    "players": [
     {
@@ -312,8 +312,154 @@
    "mail": "ladislavblazek282@gmail.com"
   },
   {
+   "name": "Sokol Struhařov B",
+   "cz": 220125,
+   "captain": "Křišťan Petr",
+   "players": [
+    {
+     "no": 1,
+     "id": 3407,
+     "name": "Gernert Otakar",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 2032,
+     "fide": 2008
+    },
+    {
+     "no": 2,
+     "id": 57082,
+     "name": "Kořínek Vítek",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1347,
+     "fide": 1570
+    },
+    {
+     "no": 3,
+     "id": 26068,
+     "name": "Skála Radim",
+     "types": [],
+     "rtg": null,
+     "nat": 1500,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 26072,
+     "name": "Ježdík Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1445,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 40944,
+     "name": "Křišťan Petr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1295,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 57443,
+     "name": "Kořínek Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1230,
+     "fide": 1537
+    },
+    {
+     "no": 7,
+     "id": 55498,
+     "name": "Massa Julia",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 45078,
+     "name": "Gernertová Lucie",
+     "types": [],
+     "rtg": null,
+     "nat": 1086,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 26069,
+     "name": "Kurel Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1212,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 60166,
+     "name": "Kořínek Martin",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 45081,
+     "name": "Našinec Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1046,
+     "fide": 1437
+    },
+    {
+     "no": 12,
+     "id": 41834,
+     "name": "Kratochvíl Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 35490,
+     "name": "Veselý Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1241,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 54151,
+     "name": "Sejk Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Fotbalové kabiny, ul. U hřiště, Struhařov u Mnichovic",
+   "mail": "petr.kristan@seznam.cz"
+  },
+  {
    "name": "ŠK Český Brod C",
-   "cz": 218407,
+   "cz": 220128,
    "captain": "Vorlíčková Dana",
    "players": [
     {
@@ -506,7 +652,7 @@
   },
   {
    "name": "TJ Spartak Vlašim E",
-   "cz": 218408,
+   "cz": 220129,
    "captain": "Lalouček Miroslav",
    "players": [
     {
@@ -682,8 +828,187 @@
    "mail": "m.laloucek@seznam.cz"
   },
   {
+   "name": "KŠ Stříbrná Skalice B",
+   "cz": 220133,
+   "captain": "Studzinski Boleslav",
+   "players": [
+    {
+     "no": 1,
+     "id": 43372,
+     "name": "Vajdík Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1572,
+     "fide": 1565
+    },
+    {
+     "no": 2,
+     "id": 10678,
+     "name": "Pácha Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1512,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 38081,
+     "name": "Studzinski David",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1489,
+     "fide": 1555
+    },
+    {
+     "no": 4,
+     "id": 34027,
+     "name": "Studzinski Boleslav",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1590,
+     "fide": 1702
+    },
+    {
+     "no": 5,
+     "id": 38878,
+     "name": "Konopka Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1592,
+     "fide": 1744
+    },
+    {
+     "no": 6,
+     "id": 61367,
+     "name": "Navrátil Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": 1311,
+     "fide": 1542
+    },
+    {
+     "no": 7,
+     "id": 26612,
+     "name": "Kylar Miroslav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1782,
+     "fide": 1820
+    },
+    {
+     "no": 8,
+     "id": 37386,
+     "name": "Remeš Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": 1683,
+     "fide": 1821
+    },
+    {
+     "no": 9,
+     "id": 26713,
+     "name": "Fojtů Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1494,
+     "fide": 1751
+    },
+    {
+     "no": 10,
+     "id": 59482,
+     "name": "Vystavěl Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1350,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 46424,
+     "name": "Vodička Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1236,
+     "fide": 1464
+    },
+    {
+     "no": 12,
+     "id": 38378,
+     "name": "Zlámaná Taťjana",
+     "types": [],
+     "rtg": null,
+     "nat": 1365,
+     "fide": 1573
+    },
+    {
+     "no": 13,
+     "id": 57563,
+     "name": "Hefka Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1270,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 46983,
+     "name": "Bažant Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1459,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 62491,
+     "name": "Zelená Hana",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 46384,
+     "name": "Šanda Dobroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1234,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 50312,
+     "name": "Ottomanský Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1091,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 59689,
+     "name": "Jenšovský Petr",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Obecní úřad, Sázavská 323, Stříbrná Skalice, přezůvky nutné",
+   "mail": "sachyskalice@seznam.cz"
+  },
+  {
    "name": "JAWA Brodce B",
-   "cz": 218413,
+   "cz": 220134,
    "captain": "Steiner Juraj",
    "players": [
     {
@@ -875,333 +1200,8 @@
    "mail": "juraj.steiner@gmail.com"
   },
   {
-   "name": "Sokol Struhařov B",
-   "cz": 218404,
-   "captain": "Křišťan Petr",
-   "players": [
-    {
-     "no": 1,
-     "id": 3407,
-     "name": "Gernert Otakar",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 2032,
-     "fide": 2008
-    },
-    {
-     "no": 2,
-     "id": 57082,
-     "name": "Kořínek Vítek",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1347,
-     "fide": 1570
-    },
-    {
-     "no": 3,
-     "id": 26068,
-     "name": "Skála Radim",
-     "types": [],
-     "rtg": null,
-     "nat": 1500,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 26072,
-     "name": "Ježdík Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1445,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 40944,
-     "name": "Křišťan Petr",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1295,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 57443,
-     "name": "Kořínek Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1230,
-     "fide": 1537
-    },
-    {
-     "no": 7,
-     "id": 55498,
-     "name": "Massa Julia",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 45078,
-     "name": "Gernertová Lucie",
-     "types": [],
-     "rtg": null,
-     "nat": 1086,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 26069,
-     "name": "Kurel Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1212,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 60166,
-     "name": "Kořínek Martin",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 45081,
-     "name": "Našinec Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1046,
-     "fide": 1437
-    },
-    {
-     "no": 12,
-     "id": 41834,
-     "name": "Kratochvíl Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 35490,
-     "name": "Veselý Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1241,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 54151,
-     "name": "Sejk Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Fotbalové kabiny, ul. U hřiště, Struhařov u Mnichovic",
-   "mail": "petr.kristan@seznam.cz"
-  },
-  {
-   "name": "KŠ Stříbrná Skalice B",
-   "cz": 218412,
-   "captain": "Studzinski Boleslav",
-   "players": [
-    {
-     "no": 1,
-     "id": 43372,
-     "name": "Vajdík Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1572,
-     "fide": 1565
-    },
-    {
-     "no": 2,
-     "id": 10678,
-     "name": "Pácha Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1512,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 38081,
-     "name": "Studzinski David",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1489,
-     "fide": 1555
-    },
-    {
-     "no": 4,
-     "id": 34027,
-     "name": "Studzinski Boleslav",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1590,
-     "fide": 1702
-    },
-    {
-     "no": 5,
-     "id": 38878,
-     "name": "Konopka Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1592,
-     "fide": 1744
-    },
-    {
-     "no": 6,
-     "id": 61367,
-     "name": "Navrátil Samuel",
-     "types": [],
-     "rtg": null,
-     "nat": 1311,
-     "fide": 1542
-    },
-    {
-     "no": 7,
-     "id": 26612,
-     "name": "Kylar Miroslav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1782,
-     "fide": 1820
-    },
-    {
-     "no": 8,
-     "id": 37386,
-     "name": "Remeš Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": 1683,
-     "fide": 1821
-    },
-    {
-     "no": 9,
-     "id": 26713,
-     "name": "Fojtů Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1494,
-     "fide": 1751
-    },
-    {
-     "no": 10,
-     "id": 59482,
-     "name": "Vystavěl Radek",
-     "types": [],
-     "rtg": null,
-     "nat": 1350,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 46424,
-     "name": "Vodička Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1236,
-     "fide": 1464
-    },
-    {
-     "no": 12,
-     "id": 38378,
-     "name": "Zlámaná Taťjana",
-     "types": [],
-     "rtg": null,
-     "nat": 1365,
-     "fide": 1573
-    },
-    {
-     "no": 13,
-     "id": 57563,
-     "name": "Hefka Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1270,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 46983,
-     "name": "Bažant Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1459,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 62491,
-     "name": "Zelená Hana",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 46384,
-     "name": "Šanda Dobroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1234,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 50312,
-     "name": "Ottomanský Vít",
-     "types": [],
-     "rtg": null,
-     "nat": 1091,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 59689,
-     "name": "Jenšovský Petr",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Obecní úřad, Sázavská 323, Stříbrná Skalice, přezůvky nutné",
-   "mail": "sachyskalice@seznam.cz"
-  },
-  {
    "name": "TJ Kavalier Sázava",
-   "cz": 218409,
+   "cz": 220130,
    "captain": "Gregorová Martina",
    "players": [
     {
@@ -1340,7 +1340,7 @@
   },
   {
    "name": "Neveklov",
-   "cz": 218405,
+   "cz": 220126,
    "captain": "Procházka Václav",
    "players": [
     {
@@ -1407,7 +1407,7 @@
   },
   {
    "name": "Kolín D",
-   "cz": 218411,
+   "cz": 220132,
    "captain": "Plechata Pavel",
    "players": [
     {

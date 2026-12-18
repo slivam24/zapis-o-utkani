@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "TJ Vlčnov E",
-   "cz": 218000,
+   "cz": 220157,
    "captain": "Kadlčík Petr",
    "players": [
     {
@@ -180,7 +180,7 @@
   },
   {
    "name": "SK Boršice C",
-   "cz": 217999,
+   "cz": 220156,
    "captain": "Stodůlka Václav",
    "players": [
     {
@@ -349,7 +349,7 @@
   },
   {
    "name": "ŠO Kunovice B",
-   "cz": 218003,
+   "cz": 220160,
    "captain": "Růčka Pavel",
    "players": [
     {
@@ -518,7 +518,7 @@
   },
   {
    "name": "ŠK Veselí nad Moravou D",
-   "cz": 218001,
+   "cz": 220158,
    "captain": "Uřičář Zdeněk",
    "players": [
     {
@@ -666,148 +666,8 @@
    "mail": ""
   },
   {
-   "name": "ŠK Dolňácko, z.s. E",
-   "cz": 218004,
-   "captain": "Macháček Antonín",
-   "players": [
-    {
-     "no": 1,
-     "id": 37525,
-     "name": "Khun Radoslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1588,
-     "fide": 1644
-    },
-    {
-     "no": 2,
-     "id": 39847,
-     "name": "Macháček Antonín",
-     "types": [
-      "H",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1275,
-     "fide": 1558
-    },
-    {
-     "no": 3,
-     "id": 63467,
-     "name": "Hanáčková Denisa",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 61229,
-     "name": "Brauner Antonín",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 61487,
-     "name": "Slaník Josef",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 61727,
-     "name": "Hodulík Viktor",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 61249,
-     "name": "Jež David",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 63256,
-     "name": "Škvařil Erik",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 62277,
-     "name": "Juřeník Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 61728,
-     "name": "Juřeník Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 61726,
-     "name": "Tománek Filip",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 63519,
-     "name": "Studený David",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 63520,
-     "name": "Novák Samuel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 63468,
-     "name": "Mikoška Tadeáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "ŠK Dolňácko, z.s. D",
-   "cz": 218002,
+   "cz": 220159,
    "captain": "Kadlček Petr",
    "players": [
     {
@@ -954,6 +814,146 @@
      "no": 16,
      "id": 61250,
      "name": "Ježek Kristián",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠK Dolňácko, z.s. E",
+   "cz": 220161,
+   "captain": "Macháček Antonín",
+   "players": [
+    {
+     "no": 1,
+     "id": 37525,
+     "name": "Khun Radoslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1588,
+     "fide": 1644
+    },
+    {
+     "no": 2,
+     "id": 39847,
+     "name": "Macháček Antonín",
+     "types": [
+      "H",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1275,
+     "fide": 1558
+    },
+    {
+     "no": 3,
+     "id": 63467,
+     "name": "Hanáčková Denisa",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 61229,
+     "name": "Brauner Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 61487,
+     "name": "Slaník Josef",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 61727,
+     "name": "Hodulík Viktor",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 61249,
+     "name": "Jež David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63256,
+     "name": "Škvařil Erik",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62277,
+     "name": "Juřeník Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 61728,
+     "name": "Juřeník Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 61726,
+     "name": "Tománek Filip",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 63519,
+     "name": "Studený David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 63520,
+     "name": "Novák Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63468,
+     "name": "Mikoška Tadeáš",
      "types": [],
      "rtg": null,
      "nat": null,

@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "ŠK ZIKUDA Turnov B",
-   "cz": 219079,
+   "cz": 220148,
    "captain": "Maršálek Zdenek",
    "players": [
     {
@@ -214,7 +214,7 @@
   },
   {
    "name": "MGMBA Unichess",
-   "cz": 219077,
+   "cz": 220146,
    "captain": "Bartoš Jan",
    "players": [
     {
@@ -415,7 +415,7 @@
   },
   {
    "name": "KOBEX Říčany A",
-   "cz": 219081,
+   "cz": 220150,
    "captain": "Stárek Stanislav",
    "players": [
     {
@@ -615,7 +615,7 @@
   },
   {
    "name": "ŠK Města Lysá nad Labem",
-   "cz": 219075,
+   "cz": 220144,
    "captain": "Červený Martin",
    "players": [
     {
@@ -817,8 +817,209 @@
    "mail": "ma.cerveny@seznam.cz"
   },
   {
+   "name": "BIOMEDICA Říčany B",
+   "cz": 220152,
+   "captain": "Mach Petr",
+   "players": [
+    {
+     "no": 1,
+     "id": 46089,
+     "name": "Pražák Daniel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2306,
+     "fide": 2311
+    },
+    {
+     "no": 2,
+     "id": 46196,
+     "name": "Souček Jan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2268,
+     "fide": 2289
+    },
+    {
+     "no": 3,
+     "id": 45330,
+     "name": "Ocelák Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 2194,
+     "fide": 2192
+    },
+    {
+     "no": 4,
+     "id": 43285,
+     "name": "Svačina Tobiáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2160,
+     "fide": 2194
+    },
+    {
+     "no": 5,
+     "id": 47889,
+     "name": "Rybáčková Lucie",
+     "types": [],
+     "rtg": null,
+     "nat": 2092,
+     "fide": 2137
+    },
+    {
+     "no": 6,
+     "id": 41394,
+     "name": "Stoček Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 2120,
+     "fide": 2130
+    },
+    {
+     "no": 7,
+     "id": 47661,
+     "name": "Bezděk Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2100,
+     "fide": 2138
+    },
+    {
+     "no": 8,
+     "id": 47238,
+     "name": "Le Anh Dung",
+     "types": [],
+     "rtg": null,
+     "nat": 2151,
+     "fide": 2197
+    },
+    {
+     "no": 9,
+     "id": 49915,
+     "name": "Popov Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 2038,
+     "fide": 2053
+    },
+    {
+     "no": 10,
+     "id": 51428,
+     "name": "Karas Marek",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": 2173,
+     "fide": 2221
+    },
+    {
+     "no": 11,
+     "id": 51382,
+     "name": "Lintner Igor",
+     "types": [],
+     "rtg": null,
+     "nat": 2158,
+     "fide": 2189
+    },
+    {
+     "no": 12,
+     "id": 41591,
+     "name": "Mach Petr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2120,
+     "fide": 2147
+    },
+    {
+     "no": 13,
+     "id": 33483,
+     "name": "Vystrčil Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 2073,
+     "fide": 2110
+    },
+    {
+     "no": 14,
+     "id": 40827,
+     "name": "Bartoš Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1936,
+     "fide": 1982
+    },
+    {
+     "no": 15,
+     "id": 46420,
+     "name": "Síleš Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1942,
+     "fide": 2020
+    },
+    {
+     "no": 16,
+     "id": 49993,
+     "name": "Artamonov Mikhail",
+     "types": [],
+     "rtg": null,
+     "nat": 1740,
+     "fide": 1878
+    },
+    {
+     "no": 17,
+     "id": 36245,
+     "name": "Kurek Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 2012,
+     "fide": 2021
+    },
+    {
+     "no": 18,
+     "id": 42187,
+     "name": "Strnad Michael",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1831,
+     "fide": 1861
+    },
+    {
+     "no": 19,
+     "id": 41615,
+     "name": "Strnadová Monika",
+     "types": [],
+     "rtg": null,
+     "nat": 1811,
+     "fide": 1871
+    },
+    {
+     "no": 20,
+     "id": 43346,
+     "name": "Bartošová Hana",
+     "types": [],
+     "rtg": null,
+     "nat": 1753,
+     "fide": 1811
+    }
+   ],
+   "venue": "1. ZŠ Říčany, Komenského náměstí. Parkování z ulice Chelčického",
+   "mail": "petr.mach@mensagymnazium.cz"
+  },
+  {
    "name": "ŠK Slavoj Litoměřice",
-   "cz": 219084,
+   "cz": 220153,
    "captain": "Brejník Gustav",
    "players": [
     {
@@ -1023,7 +1224,7 @@
   },
   {
    "name": "ŠK Dopravní podnik Praha",
-   "cz": 219085,
+   "cz": 220154,
    "captain": "",
    "players": [
     {
@@ -1228,7 +1429,7 @@
   },
   {
    "name": "ŠK Sokol Vyšehrad",
-   "cz": 219080,
+   "cz": 220149,
    "captain": "Filipi Štěpán",
    "players": [
     {
@@ -1432,209 +1633,8 @@
    "mail": "stepan.filipi@gmail.com"
   },
   {
-   "name": "BIOMEDICA Říčany B",
-   "cz": 219083,
-   "captain": "Mach Petr",
-   "players": [
-    {
-     "no": 1,
-     "id": 46089,
-     "name": "Pražák Daniel",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2306,
-     "fide": 2311
-    },
-    {
-     "no": 2,
-     "id": 46196,
-     "name": "Souček Jan",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2268,
-     "fide": 2289
-    },
-    {
-     "no": 3,
-     "id": 45330,
-     "name": "Ocelák Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 2194,
-     "fide": 2192
-    },
-    {
-     "no": 4,
-     "id": 43285,
-     "name": "Svačina Tobiáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2160,
-     "fide": 2194
-    },
-    {
-     "no": 5,
-     "id": 47889,
-     "name": "Rybáčková Lucie",
-     "types": [],
-     "rtg": null,
-     "nat": 2092,
-     "fide": 2137
-    },
-    {
-     "no": 6,
-     "id": 41394,
-     "name": "Stoček Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 2120,
-     "fide": 2130
-    },
-    {
-     "no": 7,
-     "id": 47661,
-     "name": "Bezděk Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 2100,
-     "fide": 2138
-    },
-    {
-     "no": 8,
-     "id": 47238,
-     "name": "Le Anh Dung",
-     "types": [],
-     "rtg": null,
-     "nat": 2151,
-     "fide": 2197
-    },
-    {
-     "no": 9,
-     "id": 49915,
-     "name": "Popov Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 2038,
-     "fide": 2053
-    },
-    {
-     "no": 10,
-     "id": 51428,
-     "name": "Karas Marek",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": 2173,
-     "fide": 2221
-    },
-    {
-     "no": 11,
-     "id": 51382,
-     "name": "Lintner Igor",
-     "types": [],
-     "rtg": null,
-     "nat": 2158,
-     "fide": 2189
-    },
-    {
-     "no": 12,
-     "id": 41591,
-     "name": "Mach Petr",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2120,
-     "fide": 2147
-    },
-    {
-     "no": 13,
-     "id": 33483,
-     "name": "Vystrčil Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 2073,
-     "fide": 2110
-    },
-    {
-     "no": 14,
-     "id": 40827,
-     "name": "Bartoš Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 1936,
-     "fide": 1982
-    },
-    {
-     "no": 15,
-     "id": 46420,
-     "name": "Síleš Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1942,
-     "fide": 2020
-    },
-    {
-     "no": 16,
-     "id": 49993,
-     "name": "Artamonov Mikhail",
-     "types": [],
-     "rtg": null,
-     "nat": 1740,
-     "fide": 1878
-    },
-    {
-     "no": 17,
-     "id": 36245,
-     "name": "Kurek Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 2012,
-     "fide": 2021
-    },
-    {
-     "no": 18,
-     "id": 42187,
-     "name": "Strnad Michael",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1831,
-     "fide": 1861
-    },
-    {
-     "no": 19,
-     "id": 41615,
-     "name": "Strnadová Monika",
-     "types": [],
-     "rtg": null,
-     "nat": 1811,
-     "fide": 1871
-    },
-    {
-     "no": 20,
-     "id": 43346,
-     "name": "Bartošová Hana",
-     "types": [],
-     "rtg": null,
-     "nat": 1753,
-     "fide": 1811
-    }
-   ],
-   "venue": "1. ZŠ Říčany, Komenského náměstí. Parkování z ulice Chelčického",
-   "mail": "petr.mach@mensagymnazium.cz"
-  },
-  {
    "name": "TJ Bohemians Praha",
-   "cz": 219076,
+   "cz": 220145,
    "captain": "Zvára Petr",
    "players": [
     {
@@ -1837,7 +1837,7 @@
   },
   {
    "name": "TJ Spartak Vlašim",
-   "cz": 219086,
+   "cz": 220155,
    "captain": "Vojta Jakub",
    "players": [
     {
@@ -2043,7 +2043,7 @@
   },
   {
    "name": "BIOMEDICA Říčany C",
-   "cz": 219078,
+   "cz": 220147,
    "captain": "Novotný David",
    "players": [
     {
@@ -2246,7 +2246,7 @@
   },
   {
    "name": "ŠK 64 Plzeň",
-   "cz": 219082,
+   "cz": 220151,
    "captain": "Janouš Marek",
    "players": [
     {

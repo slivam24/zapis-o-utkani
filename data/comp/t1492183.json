@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "Orel Opava A",
-   "cz": 218015,
+   "cz": 219752,
    "captain": "",
    "players": [
     {
@@ -202,7 +202,7 @@
   },
   {
    "name": "ŠK TJ Dolní Benešov B",
-   "cz": 218023,
+   "cz": 219760,
    "captain": "",
    "players": [
     {
@@ -397,7 +397,7 @@
   },
   {
    "name": "Slavoj Poruba F",
-   "cz": 218021,
+   "cz": 219758,
    "captain": "",
    "players": [
     {
@@ -586,7 +586,7 @@
   },
   {
    "name": "Slezan Opava C",
-   "cz": 218017,
+   "cz": 219754,
    "captain": "",
    "players": [
     {
@@ -789,7 +789,7 @@
   },
   {
    "name": "ŠO TJ Vítkov A",
-   "cz": 218018,
+   "cz": 219755,
    "captain": "",
    "players": [
     {
@@ -959,7 +959,7 @@
   },
   {
    "name": "ŠKTP Hrabyně",
-   "cz": 218014,
+   "cz": 219751,
    "captain": "",
    "players": [
     {
@@ -1118,7 +1118,7 @@
   },
   {
    "name": "ŠO Jiskra Rýmařov",
-   "cz": 218022,
+   "cz": 219759,
    "captain": "",
    "players": [
     {
@@ -1270,151 +1270,8 @@
    "mail": "rostislav.mezihorak@seznam.cz"
   },
   {
-   "name": "TJ Tatran Město Albrechtice",
-   "cz": 218016,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 41990,
-     "name": "Raptis Janis",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1911,
-     "fide": 1975
-    },
-    {
-     "no": 2,
-     "id": 35555,
-     "name": "Musil Milan",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1761,
-     "fide": 1972
-    },
-    {
-     "no": 3,
-     "id": 1272,
-     "name": "Hrbáček Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1844,
-     "fide": 1922
-    },
-    {
-     "no": 4,
-     "id": 40629,
-     "name": "Bušos Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1685,
-     "fide": 1787
-    },
-    {
-     "no": 5,
-     "id": 41810,
-     "name": "Grček Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1613,
-     "fide": 1743
-    },
-    {
-     "no": 6,
-     "id": 48015,
-     "name": "Krótki Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1641,
-     "fide": 1749
-    },
-    {
-     "no": 7,
-     "id": 55519,
-     "name": "Pavelek Michael",
-     "types": [],
-     "rtg": null,
-     "nat": 1559,
-     "fide": 1657
-    },
-    {
-     "no": 8,
-     "id": 7731,
-     "name": "Nepožítek Svatomír",
-     "types": [],
-     "rtg": null,
-     "nat": 1751,
-     "fide": 1874
-    },
-    {
-     "no": 9,
-     "id": 2961,
-     "name": "Milián Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1729,
-     "fide": 1844
-    },
-    {
-     "no": 10,
-     "id": 50620,
-     "name": "Kadlec Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1422,
-     "fide": 1599
-    },
-    {
-     "no": 11,
-     "id": 52653,
-     "name": "Kadlecová Alena",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1344,
-     "fide": 1527
-    },
-    {
-     "no": 12,
-     "id": 15812,
-     "name": "Hudský Miloš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1648,
-     "fide": 1784
-    },
-    {
-     "no": 13,
-     "id": 63585,
-     "name": "Kodrla Petr",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 63690,
-     "name": "Galuška Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Kavárna, ul. Míru 230/7, 793 95 Město Albrechtice, GPS: 50°9'44.354\"N",
-   "mail": "janis8951@seznam.cz"
-  },
-  {
    "name": "Šachy Krnov B",
-   "cz": 218019,
+   "cz": 219756,
    "captain": "",
    "players": [
     {
@@ -1604,8 +1461,151 @@
    "mail": "herentin@seznam.cz"
   },
   {
+   "name": "TJ Tatran Město Albrechtice",
+   "cz": 219753,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 41990,
+     "name": "Raptis Janis",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1911,
+     "fide": 1975
+    },
+    {
+     "no": 2,
+     "id": 35555,
+     "name": "Musil Milan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1761,
+     "fide": 1972
+    },
+    {
+     "no": 3,
+     "id": 1272,
+     "name": "Hrbáček Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1844,
+     "fide": 1922
+    },
+    {
+     "no": 4,
+     "id": 40629,
+     "name": "Bušos Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1685,
+     "fide": 1787
+    },
+    {
+     "no": 5,
+     "id": 41810,
+     "name": "Grček Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1613,
+     "fide": 1743
+    },
+    {
+     "no": 6,
+     "id": 48015,
+     "name": "Krótki Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1641,
+     "fide": 1749
+    },
+    {
+     "no": 7,
+     "id": 55519,
+     "name": "Pavelek Michael",
+     "types": [],
+     "rtg": null,
+     "nat": 1559,
+     "fide": 1657
+    },
+    {
+     "no": 8,
+     "id": 7731,
+     "name": "Nepožítek Svatomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1751,
+     "fide": 1874
+    },
+    {
+     "no": 9,
+     "id": 2961,
+     "name": "Milián Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1729,
+     "fide": 1844
+    },
+    {
+     "no": 10,
+     "id": 50620,
+     "name": "Kadlec Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1422,
+     "fide": 1599
+    },
+    {
+     "no": 11,
+     "id": 52653,
+     "name": "Kadlecová Alena",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1344,
+     "fide": 1527
+    },
+    {
+     "no": 12,
+     "id": 15812,
+     "name": "Hudský Miloš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1648,
+     "fide": 1784
+    },
+    {
+     "no": 13,
+     "id": 63585,
+     "name": "Kodrla Petr",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63690,
+     "name": "Galuška Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Kavárna, ul. Míru 230/7, 793 95 Město Albrechtice, GPS: 50°9'44.354\"N",
+   "mail": "janis8951@seznam.cz"
+  },
+  {
    "name": "ŠK Bruntál B",
-   "cz": 218020,
+   "cz": 219757,
    "captain": "",
    "players": [
     {

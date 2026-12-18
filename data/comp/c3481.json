@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "ŠS Mild Bivoj Bechyně",
-   "cz": 218771,
+   "cz": 220194,
    "captain": "Bernáth Štefan",
    "players": [
     {
@@ -161,7 +161,7 @@
   },
   {
    "name": "Sokol Čkyně",
-   "cz": 218773,
+   "cz": 220196,
    "captain": "",
    "players": [
     {
@@ -297,8 +297,98 @@
    "mail": ""
   },
   {
+   "name": "ČZ Strakonice D",
+   "cz": 220191,
+   "captain": "Kotál Václav",
+   "players": [
+    {
+     "no": 1,
+     "id": 39628,
+     "name": "Kotál Václav",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2088,
+     "fide": 2154
+    },
+    {
+     "no": 2,
+     "id": 57295,
+     "name": "Staněk Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": 1520,
+     "fide": 1734
+    },
+    {
+     "no": 3,
+     "id": 57634,
+     "name": "Wolf Pavel",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1583,
+     "fide": 1744
+    },
+    {
+     "no": 4,
+     "id": 57233,
+     "name": "Novák Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1498,
+     "fide": 1684
+    },
+    {
+     "no": 5,
+     "id": 43744,
+     "name": "Kotál Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1648,
+     "fide": 1679
+    },
+    {
+     "no": 6,
+     "id": 62679,
+     "name": "Kouba František",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1269,
+     "fide": 1540
+    },
+    {
+     "no": 7,
+     "id": 57294,
+     "name": "Klimeš Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1051,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 62678,
+     "name": "Řehka Hynek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
    "name": "Šachklub Tábor B",
-   "cz": 218770,
+   "cz": 220193,
    "captain": "Pistulka Radek",
    "players": [
     {
@@ -477,7 +567,7 @@
   },
   {
    "name": "ČZ Strakonice E",
-   "cz": 218775,
+   "cz": 220198,
    "captain": "Čipera Josef",
    "players": [
     {
@@ -597,7 +687,7 @@
   },
   {
    "name": "Chess Club Písek F",
-   "cz": 218776,
+   "cz": 220199,
    "captain": "",
    "players": [
     {
@@ -790,7 +880,7 @@
   },
   {
    "name": "Tn Prachatice",
-   "cz": 218769,
+   "cz": 220192,
    "captain": "Zikmund Alexandr",
    "players": [
     {
@@ -910,98 +1000,8 @@
    "mail": ""
   },
   {
-   "name": "ČZ Strakonice D",
-   "cz": 218768,
-   "captain": "Kotál Václav",
-   "players": [
-    {
-     "no": 1,
-     "id": 39628,
-     "name": "Kotál Václav",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2088,
-     "fide": 2154
-    },
-    {
-     "no": 2,
-     "id": 57295,
-     "name": "Staněk Štěpán",
-     "types": [],
-     "rtg": null,
-     "nat": 1520,
-     "fide": 1734
-    },
-    {
-     "no": 3,
-     "id": 57634,
-     "name": "Wolf Pavel",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1583,
-     "fide": 1744
-    },
-    {
-     "no": 4,
-     "id": 57233,
-     "name": "Novák Petr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1498,
-     "fide": 1684
-    },
-    {
-     "no": 5,
-     "id": 43744,
-     "name": "Kotál Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1648,
-     "fide": 1679
-    },
-    {
-     "no": 6,
-     "id": 62679,
-     "name": "Kouba František",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1269,
-     "fide": 1540
-    },
-    {
-     "no": 7,
-     "id": 57294,
-     "name": "Klimeš Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1051,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 62678,
-     "name": "Řehka Hynek",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "Chess Club Písek G",
-   "cz": 218767,
+   "cz": 220190,
    "captain": "Friedl Václav",
    "players": [
     {
@@ -1128,7 +1128,7 @@
   },
   {
    "name": "Sokol Tábor Mládí",
-   "cz": 218772,
+   "cz": 220195,
    "captain": "",
    "players": [
     {
@@ -1254,7 +1254,7 @@
   },
   {
    "name": "Spartak Soběslav B",
-   "cz": 218774,
+   "cz": 220197,
    "captain": "Petkov Andon",
    "players": [
     {

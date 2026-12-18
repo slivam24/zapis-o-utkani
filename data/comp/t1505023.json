@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "SK Sezimovo Ústí",
-   "cz": 219498,
+   "cz": 220202,
    "captain": "",
    "players": [
     {
@@ -158,7 +158,7 @@
   },
   {
    "name": "SK Týn n.Vlt.",
-   "cz": 219501,
+   "cz": 220205,
    "captain": "",
    "players": [
     {
@@ -327,203 +327,8 @@
    "mail": ""
   },
   {
-   "name": "Spartak Soběslav",
-   "cz": 219497,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 49755,
-     "name": "Slabý Matěj",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1949,
-     "fide": 2087
-    },
-    {
-     "no": 2,
-     "id": 49051,
-     "name": "Hajíček Matyáš",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1683,
-     "fide": 1851
-    },
-    {
-     "no": 3,
-     "id": 8915,
-     "name": "Lenc Bohumil",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1789,
-     "fide": 1854
-    },
-    {
-     "no": 4,
-     "id": 10391,
-     "name": "Herynek Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1695,
-     "fide": 1817
-    },
-    {
-     "no": 5,
-     "id": 8917,
-     "name": "Petkov Andon",
-     "types": [],
-     "rtg": null,
-     "nat": 1640,
-     "fide": 1768
-    },
-    {
-     "no": 6,
-     "id": 55048,
-     "name": "Pejša Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1680,
-     "fide": 1701
-    },
-    {
-     "no": 7,
-     "id": 14252,
-     "name": "Pejša Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1629,
-     "fide": 1797
-    },
-    {
-     "no": 8,
-     "id": 8918,
-     "name": "Šedivý Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1577,
-     "fide": 1696
-    },
-    {
-     "no": 9,
-     "id": 1689,
-     "name": "Šlajs Vlastimil",
-     "types": [],
-     "rtg": null,
-     "nat": 1553,
-     "fide": 1679
-    },
-    {
-     "no": 10,
-     "id": 57442,
-     "name": "Gabriel Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1409,
-     "fide": 1638
-    },
-    {
-     "no": 11,
-     "id": 44039,
-     "name": "Slabý Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1355,
-     "fide": 1526
-    },
-    {
-     "no": 12,
-     "id": 49502,
-     "name": "Vondruška Leoš",
-     "types": [],
-     "rtg": null,
-     "nat": 1297,
-     "fide": 1549
-    },
-    {
-     "no": 13,
-     "id": 57321,
-     "name": "Dvořák Vilém",
-     "types": [],
-     "rtg": null,
-     "nat": 1042,
-     "fide": null
-    },
-    {
-     "no": 14,
-     "id": 55047,
-     "name": "Dvořák Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1194,
-     "fide": null
-    },
-    {
-     "no": 15,
-     "id": 44040,
-     "name": "Rajt Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1015,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 62608,
-     "name": "Šenolt Radim",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 17,
-     "id": 62687,
-     "name": "Kratochvíl Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 18,
-     "id": 62686,
-     "name": "Kratochvíl Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 19,
-     "id": 8916,
-     "name": "Vondrášek František",
-     "types": [],
-     "rtg": null,
-     "nat": 1566,
-     "fide": 1751
-    },
-    {
-     "no": 20,
-     "id": 29289,
-     "name": "Rychlík Luboš",
-     "types": [],
-     "rtg": null,
-     "nat": 1450,
-     "fide": null
-    }
-   ],
-   "venue": "Zimní stadión Soběslav, Nová 401; klubovna ve 2. patře",
-   "mail": ""
-  },
-  {
    "name": "ČZ Strakonice C",
-   "cz": 219500,
+   "cz": 220204,
    "captain": "",
    "players": [
     {
@@ -735,7 +540,7 @@
   },
   {
    "name": "Chess Club Písek D",
-   "cz": 219499,
+   "cz": 220203,
    "captain": "",
    "players": [
     {
@@ -921,8 +726,203 @@
    "mail": ""
   },
   {
+   "name": "Spartak Soběslav",
+   "cz": 220201,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 49755,
+     "name": "Slabý Matěj",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1949,
+     "fide": 2087
+    },
+    {
+     "no": 2,
+     "id": 49051,
+     "name": "Hajíček Matyáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1683,
+     "fide": 1851
+    },
+    {
+     "no": 3,
+     "id": 8915,
+     "name": "Lenc Bohumil",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1789,
+     "fide": 1854
+    },
+    {
+     "no": 4,
+     "id": 10391,
+     "name": "Herynek Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1695,
+     "fide": 1817
+    },
+    {
+     "no": 5,
+     "id": 8917,
+     "name": "Petkov Andon",
+     "types": [],
+     "rtg": null,
+     "nat": 1640,
+     "fide": 1768
+    },
+    {
+     "no": 6,
+     "id": 55048,
+     "name": "Pejša Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1680,
+     "fide": 1701
+    },
+    {
+     "no": 7,
+     "id": 14252,
+     "name": "Pejša Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1629,
+     "fide": 1797
+    },
+    {
+     "no": 8,
+     "id": 8918,
+     "name": "Šedivý Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1577,
+     "fide": 1696
+    },
+    {
+     "no": 9,
+     "id": 1689,
+     "name": "Šlajs Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": 1553,
+     "fide": 1679
+    },
+    {
+     "no": 10,
+     "id": 57442,
+     "name": "Gabriel Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1409,
+     "fide": 1638
+    },
+    {
+     "no": 11,
+     "id": 44039,
+     "name": "Slabý Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1355,
+     "fide": 1526
+    },
+    {
+     "no": 12,
+     "id": 49502,
+     "name": "Vondruška Leoš",
+     "types": [],
+     "rtg": null,
+     "nat": 1297,
+     "fide": 1549
+    },
+    {
+     "no": 13,
+     "id": 57321,
+     "name": "Dvořák Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": 1042,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 55047,
+     "name": "Dvořák Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1194,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 44040,
+     "name": "Rajt Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1015,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 62608,
+     "name": "Šenolt Radim",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 62687,
+     "name": "Kratochvíl Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 62686,
+     "name": "Kratochvíl Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 8916,
+     "name": "Vondrášek František",
+     "types": [],
+     "rtg": null,
+     "nat": 1566,
+     "fide": 1751
+    },
+    {
+     "no": 20,
+     "id": 29289,
+     "name": "Rychlík Luboš",
+     "types": [],
+     "rtg": null,
+     "nat": 1450,
+     "fide": null
+    }
+   ],
+   "venue": "Zimní stadión Soběslav, Nová 401; klubovna ve 2. patře",
+   "mail": ""
+  },
+  {
    "name": "QCC České Budějovice D",
-   "cz": 219496,
+   "cz": 220200,
    "captain": "",
    "players": [
     {
@@ -1129,7 +1129,7 @@
   },
   {
    "name": "Chess Club Písek E",
-   "cz": 219502,
+   "cz": 220206,
    "captain": "",
    "players": [
     {

@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "OAZA Praha B",
-   "cz": 218074,
+   "cz": 219899,
    "captain": "",
    "players": [
     {
@@ -208,7 +208,7 @@
   },
   {
    "name": "Unichess Sekáček",
-   "cz": 218064,
+   "cz": 219889,
    "captain": "",
    "players": [
     {
@@ -400,8 +400,352 @@
    "mail": "sachy.splichal@seznam.cz"
   },
   {
+   "name": "ŠK Líně A",
+   "cz": 219897,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 246,
+     "name": "Michálek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 2167,
+     "fide": 2194
+    },
+    {
+     "no": 2,
+     "id": 44780,
+     "name": "Vilímek Vít",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2188,
+     "fide": 2262
+    },
+    {
+     "no": 3,
+     "id": 26171,
+     "name": "Klement Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2219,
+     "fide": 2234
+    },
+    {
+     "no": 4,
+     "id": 15959,
+     "name": "Petrová Kristýna",
+     "types": [],
+     "rtg": null,
+     "nat": 2238,
+     "fide": 2239
+    },
+    {
+     "no": 5,
+     "id": 12169,
+     "name": "Šimůnek Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 2160,
+     "fide": 2182
+    },
+    {
+     "no": 6,
+     "id": 371,
+     "name": "Folk Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 2079,
+     "fide": 2103
+    },
+    {
+     "no": 7,
+     "id": 842,
+     "name": "Folková Martina",
+     "types": [],
+     "rtg": null,
+     "nat": 1981,
+     "fide": 2053
+    },
+    {
+     "no": 8,
+     "id": 365,
+     "name": "Šimůnek Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 2074,
+     "fide": 2094
+    },
+    {
+     "no": 9,
+     "id": 147,
+     "name": "Ježek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 2065,
+     "fide": 2108
+    },
+    {
+     "no": 10,
+     "id": 4159,
+     "name": "Blecha Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 2027,
+     "fide": 2045
+    },
+    {
+     "no": 11,
+     "id": 1048,
+     "name": "Novák Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 2003,
+     "fide": 2011
+    },
+    {
+     "no": 12,
+     "id": 30091,
+     "name": "Bartoníček Zdeněk",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2035,
+     "fide": 2001
+    },
+    {
+     "no": 13,
+     "id": 36429,
+     "name": "Hosnedl Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1950,
+     "fide": 1986
+    },
+    {
+     "no": 14,
+     "id": 12434,
+     "name": "Bartoníček Zdeněk",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1888,
+     "fide": 1948
+    },
+    {
+     "no": 15,
+     "id": 600,
+     "name": "Janoušek Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2108,
+     "fide": 2114
+    },
+    {
+     "no": 16,
+     "id": 46581,
+     "name": "Janoušková Eliška",
+     "types": [],
+     "rtg": null,
+     "nat": 1765,
+     "fide": 1782
+    },
+    {
+     "no": 17,
+     "id": 4663,
+     "name": "Mička Vladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1820,
+     "fide": 1897
+    },
+    {
+     "no": 18,
+     "id": 1971,
+     "name": "Pech Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1877,
+     "fide": 1887
+    }
+   ],
+   "venue": "Obecní dům Líně, Hornická 848, 330 21 Líně",
+   "mail": "mblecha@seznam.cz"
+  },
+  {
+   "name": "Sokol Tábor",
+   "cz": 219892,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 39629,
+     "name": "Hák David",
+     "types": [],
+     "rtg": null,
+     "nat": 2274,
+     "fide": 2322
+    },
+    {
+     "no": 2,
+     "id": 633,
+     "name": "Vybíral Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 2131,
+     "fide": 2161
+    },
+    {
+     "no": 3,
+     "id": 579,
+     "name": "Borkovec Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 2156,
+     "fide": 2181
+    },
+    {
+     "no": 4,
+     "id": 33783,
+     "name": "Žilavý Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 2138,
+     "fide": 2162
+    },
+    {
+     "no": 5,
+     "id": 49755,
+     "name": "Slabý Matěj",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1949,
+     "fide": 2087
+    },
+    {
+     "no": 6,
+     "id": 1122,
+     "name": "Janda Pavel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2029,
+     "fide": 2049
+    },
+    {
+     "no": 7,
+     "id": 51557,
+     "name": "Kotleška Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1950,
+     "fide": 1960
+    },
+    {
+     "no": 8,
+     "id": 45757,
+     "name": "Martinkovič Adam",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1895,
+     "fide": 1951
+    },
+    {
+     "no": 9,
+     "id": 15112,
+     "name": "Trepka Jan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2111,
+     "fide": 2125
+    },
+    {
+     "no": 10,
+     "id": 6279,
+     "name": "Hrubý Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1924,
+     "fide": 1947
+    },
+    {
+     "no": 11,
+     "id": 1628,
+     "name": "Mindl Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1917,
+     "fide": 1976
+    },
+    {
+     "no": 12,
+     "id": 793,
+     "name": "Rosenzweig Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1981,
+     "fide": 1990
+    },
+    {
+     "no": 13,
+     "id": 284,
+     "name": "Mészáros Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": 1926,
+     "fide": 2019
+    },
+    {
+     "no": 14,
+     "id": 1251,
+     "name": "Bartoš Alois",
+     "types": [],
+     "rtg": null,
+     "nat": 1894,
+     "fide": 1927
+    },
+    {
+     "no": 15,
+     "id": 2475,
+     "name": "Havlůj Zdeněk",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1749,
+     "fide": 1837
+    },
+    {
+     "no": 16,
+     "id": 1268,
+     "name": "Chalupecký Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1796,
+     "fide": 1873
+    }
+   ],
+   "venue": "Tábor Fugnerova 822 sokolovna 2. Patro vchod seshora od budovy KB",
+   "mail": "milanborkovec@centrum.cz"
+  },
+  {
    "name": "QCC České Budějovice",
-   "cz": 218073,
+   "cz": 219898,
    "captain": "",
    "players": [
     {
@@ -595,189 +939,207 @@
    "mail": "chval@zsf.jcu.cz"
   },
   {
-   "name": "ŠK Líně A",
-   "cz": 218072,
+   "name": "ŠK DP Praha B - EA Hotels",
+   "cz": 219896,
    "captain": "",
    "players": [
     {
      "no": 1,
-     "id": 246,
-     "name": "Michálek Jan",
-     "types": [],
+     "id": 32717,
+     "name": "Hrabuša Matej",
+     "types": [
+      "C"
+     ],
      "rtg": null,
-     "nat": 2167,
-     "fide": 2194
+     "nat": null,
+     "fide": 2367
     },
     {
      "no": 2,
-     "id": 44780,
-     "name": "Vilímek Vít",
+     "id": 42259,
+     "name": "Burdalev Kirill",
      "types": [
-      "H"
+      "V"
      ],
      "rtg": null,
-     "nat": 2188,
-     "fide": 2262
+     "nat": 2300,
+     "fide": 2309
     },
     {
      "no": 3,
-     "id": 26171,
-     "name": "Klement Lukáš",
-     "types": [],
+     "id": 46381,
+     "name": "Plischki Sebastian",
+     "types": [
+      "C"
+     ],
      "rtg": null,
-     "nat": 2219,
-     "fide": 2234
+     "nat": null,
+     "fide": 2249
     },
     {
      "no": 4,
-     "id": 15959,
-     "name": "Petrová Kristýna",
-     "types": [],
+     "id": 127,
+     "name": "Pachmann Aleš",
+     "types": [
+      "V"
+     ],
      "rtg": null,
-     "nat": 2238,
-     "fide": 2239
+     "nat": 2235,
+     "fide": 2257
     },
     {
      "no": 5,
-     "id": 12169,
-     "name": "Šimůnek Filip",
+     "id": 26169,
+     "name": "Tuma Jakub",
      "types": [],
      "rtg": null,
-     "nat": 2160,
-     "fide": 2182
+     "nat": 2168,
+     "fide": 2139
     },
     {
      "no": 6,
-     "id": 371,
-     "name": "Folk Petr",
+     "id": 575,
+     "name": "Adámek Zdeněk",
      "types": [],
      "rtg": null,
-     "nat": 2079,
-     "fide": 2103
+     "nat": 2072,
+     "fide": 2109
     },
     {
      "no": 7,
-     "id": 842,
-     "name": "Folková Martina",
+     "id": 55310,
+     "name": "Mikhno Artem",
      "types": [],
      "rtg": null,
-     "nat": 1981,
-     "fide": 2053
+     "nat": 1953,
+     "fide": 2063
     },
     {
      "no": 8,
-     "id": 365,
-     "name": "Šimůnek Aleš",
+     "id": 39967,
+     "name": "Hrbek Tomáš",
      "types": [],
      "rtg": null,
-     "nat": 2074,
-     "fide": 2094
+     "nat": 1988,
+     "fide": 1992
     },
     {
      "no": 9,
-     "id": 147,
-     "name": "Ježek Jan",
+     "id": 63601,
+     "name": "Derypasko Oleksii",
      "types": [],
      "rtg": null,
-     "nat": 2065,
-     "fide": 2108
+     "nat": null,
+     "fide": 1951
     },
     {
      "no": 10,
-     "id": 4159,
-     "name": "Blecha Miroslav",
-     "types": [],
+     "id": 53592,
+     "name": "Hajiyev Kanan",
+     "types": [
+      "C"
+     ],
      "rtg": null,
-     "nat": 2027,
-     "fide": 2045
+     "nat": null,
+     "fide": 2239
     },
     {
      "no": 11,
-     "id": 1048,
-     "name": "Novák Michal",
+     "id": 55008,
+     "name": "Jakir Dino",
      "types": [],
      "rtg": null,
-     "nat": 2003,
-     "fide": 2011
+     "nat": 1961,
+     "fide": 2101
     },
     {
      "no": 12,
-     "id": 30091,
-     "name": "Bartoníček Zdeněk",
-     "types": [
-      "H"
-     ],
+     "id": 5425,
+     "name": "Buksa Jaromír",
+     "types": [],
      "rtg": null,
-     "nat": 2035,
-     "fide": 2001
+     "nat": 1968,
+     "fide": 1997
     },
     {
      "no": 13,
-     "id": 36429,
-     "name": "Hosnedl Jiří",
-     "types": [
-      "H"
-     ],
+     "id": 5330,
+     "name": "Fikr Lukáš",
+     "types": [],
      "rtg": null,
-     "nat": 1950,
-     "fide": 1986
+     "nat": 1954,
+     "fide": 1970
     },
     {
      "no": 14,
-     "id": 12434,
-     "name": "Bartoníček Zdeněk",
-     "types": [
-      "H"
-     ],
+     "id": 1549,
+     "name": "Budinský Petr",
+     "types": [],
      "rtg": null,
-     "nat": 1888,
-     "fide": 1948
+     "nat": 1914,
+     "fide": 1960
     },
     {
      "no": 15,
-     "id": 600,
-     "name": "Janoušek Petr",
-     "types": [
-      "H"
-     ],
+     "id": 47813,
+     "name": "Bára Jan",
+     "types": [],
      "rtg": null,
-     "nat": 2108,
-     "fide": 2114
+     "nat": 2093,
+     "fide": 1931
     },
     {
      "no": 16,
-     "id": 46581,
-     "name": "Janoušková Eliška",
+     "id": 29204,
+     "name": "Sova Ondřej",
      "types": [],
      "rtg": null,
-     "nat": 1765,
-     "fide": 1782
+     "nat": 1821,
+     "fide": 1910
     },
     {
      "no": 17,
-     "id": 4663,
-     "name": "Mička Vladislav",
+     "id": 47694,
+     "name": "Kolbušovský Michal",
      "types": [],
      "rtg": null,
-     "nat": 1820,
-     "fide": 1897
+     "nat": 1851,
+     "fide": 1899
     },
     {
      "no": 18,
-     "id": 1971,
-     "name": "Pech Václav",
+     "id": 53809,
+     "name": "Horáček Vojtěch",
      "types": [],
      "rtg": null,
-     "nat": 1877,
-     "fide": 1887
+     "nat": 1793,
+     "fide": 1860
+    },
+    {
+     "no": 19,
+     "id": 16876,
+     "name": "Rous Dominik",
+     "types": [],
+     "rtg": null,
+     "nat": 1716,
+     "fide": 1760
+    },
+    {
+     "no": 20,
+     "id": 47815,
+     "name": "Dubský Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1735,
+     "fide": 1771
     }
    ],
-   "venue": "Obecní dům Líně, Hornická 848, 330 21 Líně",
-   "mail": "mblecha@seznam.cz"
+   "venue": "Praha 3 EA Hotel Populus, U Staré cihelny 2182/11",
+   "mail": "zadamek@gmail.com"
   },
   {
    "name": "ŠK Dvorec",
-   "cz": 218066,
+   "cz": 219891,
    "captain": "",
    "players": [
     {
@@ -976,7 +1338,7 @@
   },
   {
    "name": "Chess club Písek A",
-   "cz": 218075,
+   "cz": 219900,
    "captain": "",
    "players": [
     {
@@ -1163,567 +1525,8 @@
    "mail": "grill@karlov.mff.cuni.cz"
   },
   {
-   "name": "Sokol Tábor",
-   "cz": 218067,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 39629,
-     "name": "Hák David",
-     "types": [],
-     "rtg": null,
-     "nat": 2274,
-     "fide": 2322
-    },
-    {
-     "no": 2,
-     "id": 633,
-     "name": "Vybíral Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 2131,
-     "fide": 2161
-    },
-    {
-     "no": 3,
-     "id": 579,
-     "name": "Borkovec Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 2156,
-     "fide": 2181
-    },
-    {
-     "no": 4,
-     "id": 33783,
-     "name": "Žilavý Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 2138,
-     "fide": 2162
-    },
-    {
-     "no": 5,
-     "id": 49755,
-     "name": "Slabý Matěj",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1949,
-     "fide": 2087
-    },
-    {
-     "no": 6,
-     "id": 1122,
-     "name": "Janda Pavel",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2029,
-     "fide": 2049
-    },
-    {
-     "no": 7,
-     "id": 51557,
-     "name": "Kotleška Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1950,
-     "fide": 1960
-    },
-    {
-     "no": 8,
-     "id": 45757,
-     "name": "Martinkovič Adam",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1895,
-     "fide": 1951
-    },
-    {
-     "no": 9,
-     "id": 15112,
-     "name": "Trepka Jan",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2111,
-     "fide": 2125
-    },
-    {
-     "no": 10,
-     "id": 6279,
-     "name": "Hrubý Milan",
-     "types": [],
-     "rtg": null,
-     "nat": 1924,
-     "fide": 1947
-    },
-    {
-     "no": 11,
-     "id": 1628,
-     "name": "Mindl Josef",
-     "types": [],
-     "rtg": null,
-     "nat": 1917,
-     "fide": 1976
-    },
-    {
-     "no": 12,
-     "id": 793,
-     "name": "Rosenzweig Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1981,
-     "fide": 1990
-    },
-    {
-     "no": 13,
-     "id": 284,
-     "name": "Mészáros Luděk",
-     "types": [],
-     "rtg": null,
-     "nat": 1926,
-     "fide": 2019
-    },
-    {
-     "no": 14,
-     "id": 1251,
-     "name": "Bartoš Alois",
-     "types": [],
-     "rtg": null,
-     "nat": 1894,
-     "fide": 1927
-    },
-    {
-     "no": 15,
-     "id": 2475,
-     "name": "Havlůj Zdeněk",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1749,
-     "fide": 1837
-    },
-    {
-     "no": 16,
-     "id": 1268,
-     "name": "Chalupecký Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1796,
-     "fide": 1873
-    }
-   ],
-   "venue": "Tábor Fugnerova 822 sokolovna 2. Patro vchod seshora od budovy KB",
-   "mail": "milanborkovec@centrum.cz"
-  },
-  {
-   "name": "ŠK DP Praha B - EA Hotels",
-   "cz": 218071,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 32717,
-     "name": "Hrabuša Matej",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2367
-    },
-    {
-     "no": 2,
-     "id": 42259,
-     "name": "Burdalev Kirill",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2300,
-     "fide": 2309
-    },
-    {
-     "no": 3,
-     "id": 46381,
-     "name": "Plischki Sebastian",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2249
-    },
-    {
-     "no": 4,
-     "id": 127,
-     "name": "Pachmann Aleš",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2235,
-     "fide": 2257
-    },
-    {
-     "no": 5,
-     "id": 26169,
-     "name": "Tuma Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 2168,
-     "fide": 2139
-    },
-    {
-     "no": 6,
-     "id": 575,
-     "name": "Adámek Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 2072,
-     "fide": 2109
-    },
-    {
-     "no": 7,
-     "id": 55310,
-     "name": "Mikhno Artem",
-     "types": [],
-     "rtg": null,
-     "nat": 1953,
-     "fide": 2063
-    },
-    {
-     "no": 8,
-     "id": 39967,
-     "name": "Hrbek Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1988,
-     "fide": 1992
-    },
-    {
-     "no": 9,
-     "id": 63601,
-     "name": "Derypasko Oleksii",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": 1951
-    },
-    {
-     "no": 10,
-     "id": 53592,
-     "name": "Hajiyev Kanan",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2239
-    },
-    {
-     "no": 11,
-     "id": 55008,
-     "name": "Jakir Dino",
-     "types": [],
-     "rtg": null,
-     "nat": 1961,
-     "fide": 2101
-    },
-    {
-     "no": 12,
-     "id": 5425,
-     "name": "Buksa Jaromír",
-     "types": [],
-     "rtg": null,
-     "nat": 1968,
-     "fide": 1997
-    },
-    {
-     "no": 13,
-     "id": 5330,
-     "name": "Fikr Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1954,
-     "fide": 1970
-    },
-    {
-     "no": 14,
-     "id": 1549,
-     "name": "Budinský Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1914,
-     "fide": 1960
-    },
-    {
-     "no": 15,
-     "id": 47813,
-     "name": "Bára Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 2093,
-     "fide": 1931
-    },
-    {
-     "no": 16,
-     "id": 29204,
-     "name": "Sova Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1821,
-     "fide": 1910
-    },
-    {
-     "no": 17,
-     "id": 47694,
-     "name": "Kolbušovský Michal",
-     "types": [],
-     "rtg": null,
-     "nat": 1851,
-     "fide": 1899
-    },
-    {
-     "no": 18,
-     "id": 53809,
-     "name": "Horáček Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1793,
-     "fide": 1860
-    },
-    {
-     "no": 19,
-     "id": 16876,
-     "name": "Rous Dominik",
-     "types": [],
-     "rtg": null,
-     "nat": 1716,
-     "fide": 1760
-    },
-    {
-     "no": 20,
-     "id": 47815,
-     "name": "Dubský Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1735,
-     "fide": 1771
-    }
-   ],
-   "venue": "Praha 3 EA Hotel Populus, U Staré cihelny 2182/11",
-   "mail": "zadamek@gmail.com"
-  },
-  {
-   "name": "TJ Spartak Vlašim B",
-   "cz": 218065,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 41593,
-     "name": "Zvolenský David",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2198,
-     "fide": 2212
-    },
-    {
-     "no": 2,
-     "id": 47759,
-     "name": "Zeman Daniel Nikolas",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2196,
-     "fide": 2077
-    },
-    {
-     "no": 3,
-     "id": 44839,
-     "name": "Křížek Kryštof",
-     "types": [],
-     "rtg": null,
-     "nat": 2054,
-     "fide": 2061
-    },
-    {
-     "no": 4,
-     "id": 32055,
-     "name": "Pýchová Nela",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2080,
-     "fide": 2086
-    },
-    {
-     "no": 5,
-     "id": 45327,
-     "name": "Hrbek Jáchym",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2040,
-     "fide": 2133
-    },
-    {
-     "no": 6,
-     "id": 46264,
-     "name": "Stein Michael",
-     "types": [],
-     "rtg": null,
-     "nat": 1991,
-     "fide": 1982
-    },
-    {
-     "no": 7,
-     "id": 44678,
-     "name": "Mlýnek Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 1994,
-     "fide": 2056
-    },
-    {
-     "no": 8,
-     "id": 526,
-     "name": "Vojta Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 2307,
-     "fide": 2325
-    },
-    {
-     "no": 9,
-     "id": 25744,
-     "name": "Zvára David",
-     "types": [],
-     "rtg": null,
-     "nat": 2114,
-     "fide": 2124
-    },
-    {
-     "no": 10,
-     "id": 25924,
-     "name": "Hrdina Robin",
-     "types": [],
-     "rtg": null,
-     "nat": 2176,
-     "fide": 2192
-    },
-    {
-     "no": 11,
-     "id": 36584,
-     "name": "Voříšek Jakub",
-     "types": [],
-     "rtg": null,
-     "nat": 2083,
-     "fide": 2103
-    },
-    {
-     "no": 12,
-     "id": 41444,
-     "name": "Dudek Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 2102,
-     "fide": 2100
-    },
-    {
-     "no": 13,
-     "id": 35141,
-     "name": "Vlková Anežka",
-     "types": [],
-     "rtg": null,
-     "nat": 1931,
-     "fide": 1993
-    },
-    {
-     "no": 14,
-     "id": 8627,
-     "name": "Hradecký Ivo",
-     "types": [],
-     "rtg": null,
-     "nat": 2024,
-     "fide": 2027
-    },
-    {
-     "no": 15,
-     "id": 50686,
-     "name": "Petrášek Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1804,
-     "fide": 1829
-    },
-    {
-     "no": 16,
-     "id": 48122,
-     "name": "Slánský Jáchym",
-     "types": [],
-     "rtg": null,
-     "nat": 1884,
-     "fide": 1919
-    },
-    {
-     "no": 17,
-     "id": 1852,
-     "name": "Matějovský Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1992,
-     "fide": 2011
-    },
-    {
-     "no": 18,
-     "id": 26242,
-     "name": "Vávra Stanislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1913,
-     "fide": 1964
-    },
-    {
-     "no": 19,
-     "id": 10967,
-     "name": "Staněk Ondřej",
-     "types": [],
-     "rtg": null,
-     "nat": 1901,
-     "fide": 1974
-    },
-    {
-     "no": 20,
-     "id": 57498,
-     "name": "Babický Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1767,
-     "fide": 1841
-    }
-   ],
-   "venue": "Vlašim Sportovní 1570 Sporthotel klubovna",
-   "mail": "ondrej.matejovsky@centrum.cz"
-  },
-  {
    "name": "TJ Sokol Plzeň Letná",
-   "cz": 218069,
+   "cz": 219894,
    "captain": "",
    "players": [
     {
@@ -1921,8 +1724,205 @@
    "mail": "kchalus@centrum.cz"
   },
   {
+   "name": "TJ Spartak Vlašim B",
+   "cz": 219890,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 41593,
+     "name": "Zvolenský David",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 2198,
+     "fide": 2212
+    },
+    {
+     "no": 2,
+     "id": 47759,
+     "name": "Zeman Daniel Nikolas",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 2196,
+     "fide": 2077
+    },
+    {
+     "no": 3,
+     "id": 44839,
+     "name": "Křížek Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": 2054,
+     "fide": 2061
+    },
+    {
+     "no": 4,
+     "id": 32055,
+     "name": "Pýchová Nela",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 2080,
+     "fide": 2086
+    },
+    {
+     "no": 5,
+     "id": 45327,
+     "name": "Hrbek Jáchym",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2040,
+     "fide": 2133
+    },
+    {
+     "no": 6,
+     "id": 46264,
+     "name": "Stein Michael",
+     "types": [],
+     "rtg": null,
+     "nat": 1991,
+     "fide": 1982
+    },
+    {
+     "no": 7,
+     "id": 44678,
+     "name": "Mlýnek Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1994,
+     "fide": 2056
+    },
+    {
+     "no": 8,
+     "id": 526,
+     "name": "Vojta Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2307,
+     "fide": 2325
+    },
+    {
+     "no": 9,
+     "id": 25744,
+     "name": "Zvára David",
+     "types": [],
+     "rtg": null,
+     "nat": 2114,
+     "fide": 2124
+    },
+    {
+     "no": 10,
+     "id": 25924,
+     "name": "Hrdina Robin",
+     "types": [],
+     "rtg": null,
+     "nat": 2176,
+     "fide": 2192
+    },
+    {
+     "no": 11,
+     "id": 36584,
+     "name": "Voříšek Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 2083,
+     "fide": 2103
+    },
+    {
+     "no": 12,
+     "id": 41444,
+     "name": "Dudek Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 2102,
+     "fide": 2100
+    },
+    {
+     "no": 13,
+     "id": 35141,
+     "name": "Vlková Anežka",
+     "types": [],
+     "rtg": null,
+     "nat": 1931,
+     "fide": 1993
+    },
+    {
+     "no": 14,
+     "id": 8627,
+     "name": "Hradecký Ivo",
+     "types": [],
+     "rtg": null,
+     "nat": 2024,
+     "fide": 2027
+    },
+    {
+     "no": 15,
+     "id": 50686,
+     "name": "Petrášek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1804,
+     "fide": 1829
+    },
+    {
+     "no": 16,
+     "id": 48122,
+     "name": "Slánský Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": 1884,
+     "fide": 1919
+    },
+    {
+     "no": 17,
+     "id": 1852,
+     "name": "Matějovský Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1992,
+     "fide": 2011
+    },
+    {
+     "no": 18,
+     "id": 26242,
+     "name": "Vávra Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1913,
+     "fide": 1964
+    },
+    {
+     "no": 19,
+     "id": 10967,
+     "name": "Staněk Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1901,
+     "fide": 1974
+    },
+    {
+     "no": 20,
+     "id": 57498,
+     "name": "Babický Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1767,
+     "fide": 1841
+    }
+   ],
+   "venue": "Vlašim Sportovní 1570 Sporthotel klubovna",
+   "mail": "ondrej.matejovsky@centrum.cz"
+  },
+  {
    "name": "ŠK Líně B",
-   "cz": 218070,
+   "cz": 219895,
    "captain": "",
    "players": [
     {
@@ -2092,7 +2092,7 @@
   },
   {
    "name": "Chess club Písek B",
-   "cz": 218068,
+   "cz": 219893,
    "captain": "",
    "players": [
     {

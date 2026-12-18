@@ -12,7 +12,7 @@
  "teams": [
   {
    "name": "Šachový klub Vsetín D",
-   "cz": 218304,
+   "cz": 220114,
    "captain": "Dančák Stanislav",
    "players": [
     {
@@ -163,6 +163,15 @@
      "rtg": null,
      "nat": null,
      "fide": null
+    },
+    {
+     "no": 17,
+     "id": 63449,
+     "name": "Petrčka Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
     }
    ],
    "venue": "",
@@ -170,7 +179,7 @@
   },
   {
    "name": "TJ Sokol Huslenky C",
-   "cz": 218300,
+   "cz": 220110,
    "captain": "Múdrý Jan",
    "players": [
     {
@@ -260,7 +269,7 @@
   },
   {
    "name": "Šachy Hošťálková D",
-   "cz": 218302,
+   "cz": 220112,
    "captain": "Veselský František",
    "players": [
     {
@@ -433,7 +442,7 @@
   },
   {
    "name": "Sokol Bystřička B",
-   "cz": 218298,
+   "cz": 220108,
    "captain": "Černotík Jaroslav",
    "players": [
     {
@@ -555,142 +564,8 @@
    "mail": ""
   },
   {
-   "name": "ŠO TJ Karolinka B",
-   "cz": 218301,
-   "captain": "Křenek Roman",
-   "players": [
-    {
-     "no": 1,
-     "id": 42929,
-     "name": "Křenek Roman",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1540,
-     "fide": 1592
-    },
-    {
-     "no": 2,
-     "id": 42930,
-     "name": "Křenek Jakub",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1410,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 50539,
-     "name": "Alfeldij Rostislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1269,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 11361,
-     "name": "Rapant Vlastimil",
-     "types": [],
-     "rtg": null,
-     "nat": 1455,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 63453,
-     "name": "Koňařík Šimon",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 57415,
-     "name": "Koňařík Jan",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 58741,
-     "name": "Koňařík Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": 1067,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 41265,
-     "name": "Křupala Vladimír",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1457,
-     "fide": 1525
-    },
-    {
-     "no": 9,
-     "id": 7492,
-     "name": "Bambušek Vladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1460,
-     "fide": 1584
-    },
-    {
-     "no": 10,
-     "id": 9860,
-     "name": "Maňák Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1356,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 61781,
-     "name": "Křenek Martin",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 64115,
-     "name": "Krzystek Arley George",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 64114,
-     "name": "Koňařík František",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "",
-   "mail": ""
-  },
-  {
    "name": "TJ Sokol Huslenky B",
-   "cz": 218299,
+   "cz": 220109,
    "captain": "Hrbáček Pavel",
    "players": [
     {
@@ -788,7 +663,7 @@
   },
   {
    "name": "TJ Valašské Meziříčí C",
-   "cz": 218303,
+   "cz": 220113,
    "captain": "Křižák Eduard",
    "players": [
     {
@@ -934,6 +809,140 @@
      "no": 15,
      "id": 64107,
      "name": "Mykoliuk Sviatoslav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠO TJ Karolinka B",
+   "cz": 220111,
+   "captain": "Křenek Roman",
+   "players": [
+    {
+     "no": 1,
+     "id": 42929,
+     "name": "Křenek Roman",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1540,
+     "fide": 1592
+    },
+    {
+     "no": 2,
+     "id": 42930,
+     "name": "Křenek Jakub",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1410,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 50539,
+     "name": "Alfeldij Rostislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1269,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 11361,
+     "name": "Rapant Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": 1455,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 63453,
+     "name": "Koňařík Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 57415,
+     "name": "Koňařík Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 58741,
+     "name": "Koňařík Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1067,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 41265,
+     "name": "Křupala Vladimír",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1457,
+     "fide": 1525
+    },
+    {
+     "no": 9,
+     "id": 7492,
+     "name": "Bambušek Vladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1460,
+     "fide": 1584
+    },
+    {
+     "no": 10,
+     "id": 9860,
+     "name": "Maňák Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1356,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 61781,
+     "name": "Křenek Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 64115,
+     "name": "Krzystek Arley George",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 64114,
+     "name": "Koňařík František",
      "types": [],
      "rtg": null,
      "nat": null,

@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "100 let Kobylisy \"B\"",
-   "cz": 219532,
+   "cz": 220032,
    "captain": "",
    "players": [
     {
@@ -176,7 +176,7 @@
   },
   {
    "name": "TJ Pankrác",
-   "cz": 219527,
+   "cz": 220027,
    "captain": "",
    "players": [
     {
@@ -333,7 +333,7 @@
   },
   {
    "name": "TJ Sokol Údlice",
-   "cz": 219526,
+   "cz": 220026,
    "captain": "",
    "players": [
     {
@@ -533,180 +533,8 @@
    "mail": "janslampa@atlas.cz"
   },
   {
-   "name": "Karlovarský šachklub Tietz \"A\"",
-   "cz": 219525,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 4318,
-     "name": "Soukup Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 2268,
-     "fide": 2315
-    },
-    {
-     "no": 2,
-     "id": 63515,
-     "name": "Hagara Eduard",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2348
-    },
-    {
-     "no": 3,
-     "id": 17697,
-     "name": "Hagarová Zuzana",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2249
-    },
-    {
-     "no": 4,
-     "id": 54476,
-     "name": "Novotný Dominik",
-     "types": [],
-     "rtg": null,
-     "nat": 2095,
-     "fide": 2217
-    },
-    {
-     "no": 5,
-     "id": 398,
-     "name": "Procházka Dalibor",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2177,
-     "fide": 2159
-    },
-    {
-     "no": 6,
-     "id": 49914,
-     "name": "Zrůst Lukáš",
-     "types": [],
-     "rtg": null,
-     "nat": 2001,
-     "fide": 2067
-    },
-    {
-     "no": 7,
-     "id": 1290,
-     "name": "Fryč Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 2156,
-     "fide": 2176
-    },
-    {
-     "no": 8,
-     "id": 1047,
-     "name": "Čontoš Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 2006,
-     "fide": 2035
-    },
-    {
-     "no": 9,
-     "id": 13234,
-     "name": "Bicek Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 2055,
-     "fide": 2076
-    },
-    {
-     "no": 10,
-     "id": 45839,
-     "name": "Tegda Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1888,
-     "fide": 1942
-    },
-    {
-     "no": 11,
-     "id": 38855,
-     "name": "Novák Petr",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2100,
-     "fide": 2153
-    },
-    {
-     "no": 12,
-     "id": 43822,
-     "name": "Šedá Michaela",
-     "types": [],
-     "rtg": null,
-     "nat": 1732,
-     "fide": 1790
-    },
-    {
-     "no": 13,
-     "id": 50845,
-     "name": "Ugrenovich Jaroslav",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1859,
-     "fide": 1920
-    },
-    {
-     "no": 14,
-     "id": 36175,
-     "name": "Krejnický Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1722,
-     "fide": 1889
-    },
-    {
-     "no": 15,
-     "id": 5321,
-     "name": "Hajšman Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1652,
-     "fide": 1797
-    },
-    {
-     "no": 16,
-     "id": 39354,
-     "name": "Skokov Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1426,
-     "fide": 1861
-    },
-    {
-     "no": 17,
-     "id": 37328,
-     "name": "Kubánek Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1261,
-     "fide": null
-    }
-   ],
-   "venue": "Studentská 328/64, 360 07 Karlovy Vary – VODAKVA",
-   "mail": "vaclav.contos@seznam.cz"
-  },
-  {
    "name": "ŠK Slavoj Litoměřice \"C\"",
-   "cz": 219530,
+   "cz": 220030,
    "captain": "",
    "players": [
     {
@@ -906,8 +734,344 @@
    "mail": "xhokep@centrum.cz"
   },
   {
+   "name": "Karlovarský šachklub Tietz \"A\"",
+   "cz": 220025,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 4318,
+     "name": "Soukup Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 2268,
+     "fide": 2315
+    },
+    {
+     "no": 2,
+     "id": 63515,
+     "name": "Hagara Eduard",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2348
+    },
+    {
+     "no": 3,
+     "id": 17697,
+     "name": "Hagarová Zuzana",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2249
+    },
+    {
+     "no": 4,
+     "id": 54476,
+     "name": "Novotný Dominik",
+     "types": [],
+     "rtg": null,
+     "nat": 2095,
+     "fide": 2217
+    },
+    {
+     "no": 5,
+     "id": 398,
+     "name": "Procházka Dalibor",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2177,
+     "fide": 2159
+    },
+    {
+     "no": 6,
+     "id": 49914,
+     "name": "Zrůst Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2001,
+     "fide": 2067
+    },
+    {
+     "no": 7,
+     "id": 1290,
+     "name": "Fryč Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 2156,
+     "fide": 2176
+    },
+    {
+     "no": 8,
+     "id": 1047,
+     "name": "Čontoš Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 2006,
+     "fide": 2035
+    },
+    {
+     "no": 9,
+     "id": 13234,
+     "name": "Bicek Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 2055,
+     "fide": 2076
+    },
+    {
+     "no": 10,
+     "id": 45839,
+     "name": "Tegda Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1888,
+     "fide": 1942
+    },
+    {
+     "no": 11,
+     "id": 38855,
+     "name": "Novák Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2100,
+     "fide": 2153
+    },
+    {
+     "no": 12,
+     "id": 43822,
+     "name": "Šedá Michaela",
+     "types": [],
+     "rtg": null,
+     "nat": 1732,
+     "fide": 1790
+    },
+    {
+     "no": 13,
+     "id": 50845,
+     "name": "Ugrenovich Jaroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1859,
+     "fide": 1920
+    },
+    {
+     "no": 14,
+     "id": 36175,
+     "name": "Krejnický Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1722,
+     "fide": 1889
+    },
+    {
+     "no": 15,
+     "id": 5321,
+     "name": "Hajšman Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1652,
+     "fide": 1797
+    },
+    {
+     "no": 16,
+     "id": 39354,
+     "name": "Skokov Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1426,
+     "fide": 1861
+    },
+    {
+     "no": 17,
+     "id": 37328,
+     "name": "Kubánek Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1261,
+     "fide": null
+    }
+   ],
+   "venue": "Studentská 328/64, 360 07 Karlovy Vary – VODAKVA",
+   "mail": "vaclav.contos@seznam.cz"
+  },
+  {
+   "name": "ŠK Aurora",
+   "cz": 220034,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 51646,
+     "name": "Shagbazyan Taron",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2401,
+     "fide": 2410
+    },
+    {
+     "no": 2,
+     "id": 53792,
+     "name": "Pogorelskiy Boris",
+     "types": [],
+     "rtg": null,
+     "nat": 2176,
+     "fide": 2207
+    },
+    {
+     "no": 3,
+     "id": 55402,
+     "name": "Migalko Dmitriy",
+     "types": [],
+     "rtg": null,
+     "nat": 2087,
+     "fide": 2082
+    },
+    {
+     "no": 4,
+     "id": 46919,
+     "name": "Chernyy Andrey",
+     "types": [],
+     "rtg": null,
+     "nat": 2018,
+     "fide": 2105
+    },
+    {
+     "no": 5,
+     "id": 58017,
+     "name": "Lupik Marina",
+     "types": [],
+     "rtg": null,
+     "nat": 2128,
+     "fide": 2115
+    },
+    {
+     "no": 6,
+     "id": 53009,
+     "name": "Markina Sofiia",
+     "types": [],
+     "rtg": null,
+     "nat": 1867,
+     "fide": 1972
+    },
+    {
+     "no": 7,
+     "id": 57686,
+     "name": "Temirbek Amirali",
+     "types": [],
+     "rtg": null,
+     "nat": 1905,
+     "fide": 2007
+    },
+    {
+     "no": 8,
+     "id": 53473,
+     "name": "Bukovský Dmitri",
+     "types": [],
+     "rtg": null,
+     "nat": 1745,
+     "fide": 1880
+    },
+    {
+     "no": 9,
+     "id": 37017,
+     "name": "Anaškin Arsenij",
+     "types": [],
+     "rtg": null,
+     "nat": 2153,
+     "fide": 2162
+    },
+    {
+     "no": 10,
+     "id": 40714,
+     "name": "Mukashev Assan",
+     "types": [],
+     "rtg": null,
+     "nat": 2188,
+     "fide": 2180
+    },
+    {
+     "no": 11,
+     "id": 47755,
+     "name": "Sboev Kirill",
+     "types": [],
+     "rtg": null,
+     "nat": 1804,
+     "fide": 1869
+    },
+    {
+     "no": 12,
+     "id": 2204,
+     "name": "Sargsyan Karen",
+     "types": [],
+     "rtg": null,
+     "nat": 1794,
+     "fide": 1858
+    },
+    {
+     "no": 13,
+     "id": 55401,
+     "name": "Rubin Andrej",
+     "types": [],
+     "rtg": null,
+     "nat": 1803,
+     "fide": 1919
+    },
+    {
+     "no": 14,
+     "id": 55611,
+     "name": "Menkov Ivan",
+     "types": [],
+     "rtg": null,
+     "nat": 1855,
+     "fide": 1860
+    },
+    {
+     "no": 15,
+     "id": 49992,
+     "name": "Kravchenko Andrey",
+     "types": [],
+     "rtg": null,
+     "nat": 1713,
+     "fide": 1848
+    },
+    {
+     "no": 16,
+     "id": 55462,
+     "name": "Hrubý Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1408,
+     "fide": 1651
+    },
+    {
+     "no": 17,
+     "id": 53699,
+     "name": "Osipyan David",
+     "types": [],
+     "rtg": null,
+     "nat": 1546,
+     "fide": 1696
+    }
+   ],
+   "venue": "EA Hotel Populus, U Staré Cihelny 2182/11, Praha 3",
+   "mail": "chess@skaurora.cz"
+  },
+  {
    "name": "TJ Neratovice",
-   "cz": 219535,
+   "cz": 220035,
    "captain": "",
    "players": [
     {
@@ -1086,7 +1250,7 @@
   },
   {
    "name": "TJ Bohemians Praha \"B\"",
-   "cz": 219528,
+   "cz": 220028,
    "captain": "",
    "players": [
     {
@@ -1276,172 +1440,8 @@
    "mail": "ondra2001@volny.cz"
   },
   {
-   "name": "ŠK Aurora",
-   "cz": 219534,
-   "captain": "",
-   "players": [
-    {
-     "no": 1,
-     "id": 51646,
-     "name": "Shagbazyan Taron",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2401,
-     "fide": 2410
-    },
-    {
-     "no": 2,
-     "id": 53792,
-     "name": "Pogorelskiy Boris",
-     "types": [],
-     "rtg": null,
-     "nat": 2176,
-     "fide": 2207
-    },
-    {
-     "no": 3,
-     "id": 55402,
-     "name": "Migalko Dmitriy",
-     "types": [],
-     "rtg": null,
-     "nat": 2087,
-     "fide": 2082
-    },
-    {
-     "no": 4,
-     "id": 46919,
-     "name": "Chernyy Andrey",
-     "types": [],
-     "rtg": null,
-     "nat": 2018,
-     "fide": 2105
-    },
-    {
-     "no": 5,
-     "id": 58017,
-     "name": "Lupik Marina",
-     "types": [],
-     "rtg": null,
-     "nat": 2128,
-     "fide": 2115
-    },
-    {
-     "no": 6,
-     "id": 53009,
-     "name": "Markina Sofiia",
-     "types": [],
-     "rtg": null,
-     "nat": 1867,
-     "fide": 1972
-    },
-    {
-     "no": 7,
-     "id": 57686,
-     "name": "Temirbek Amirali",
-     "types": [],
-     "rtg": null,
-     "nat": 1905,
-     "fide": 2007
-    },
-    {
-     "no": 8,
-     "id": 53473,
-     "name": "Bukovský Dmitri",
-     "types": [],
-     "rtg": null,
-     "nat": 1745,
-     "fide": 1880
-    },
-    {
-     "no": 9,
-     "id": 37017,
-     "name": "Anaškin Arsenij",
-     "types": [],
-     "rtg": null,
-     "nat": 2153,
-     "fide": 2162
-    },
-    {
-     "no": 10,
-     "id": 40714,
-     "name": "Mukashev Assan",
-     "types": [],
-     "rtg": null,
-     "nat": 2188,
-     "fide": 2180
-    },
-    {
-     "no": 11,
-     "id": 47755,
-     "name": "Sboev Kirill",
-     "types": [],
-     "rtg": null,
-     "nat": 1804,
-     "fide": 1869
-    },
-    {
-     "no": 12,
-     "id": 2204,
-     "name": "Sargsyan Karen",
-     "types": [],
-     "rtg": null,
-     "nat": 1794,
-     "fide": 1858
-    },
-    {
-     "no": 13,
-     "id": 55401,
-     "name": "Rubin Andrej",
-     "types": [],
-     "rtg": null,
-     "nat": 1803,
-     "fide": 1919
-    },
-    {
-     "no": 14,
-     "id": 55611,
-     "name": "Menkov Ivan",
-     "types": [],
-     "rtg": null,
-     "nat": 1855,
-     "fide": 1860
-    },
-    {
-     "no": 15,
-     "id": 49992,
-     "name": "Kravchenko Andrey",
-     "types": [],
-     "rtg": null,
-     "nat": 1713,
-     "fide": 1848
-    },
-    {
-     "no": 16,
-     "id": 55462,
-     "name": "Hrubý Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1408,
-     "fide": 1651
-    },
-    {
-     "no": 17,
-     "id": 53699,
-     "name": "Osipyan David",
-     "types": [],
-     "rtg": null,
-     "nat": 1546,
-     "fide": 1696
-    }
-   ],
-   "venue": "EA Hotel Populus, U Staré Cihelny 2182/11, Praha 3",
-   "mail": "chess@skaurora.cz"
-  },
-  {
    "name": "ŠK Slavoj Litoměřice \"B\"",
-   "cz": 219531,
+   "cz": 220031,
    "captain": "",
    "players": [
     {
@@ -1646,7 +1646,7 @@
   },
   {
    "name": "Teplice Chess Club",
-   "cz": 219533,
+   "cz": 220033,
    "captain": "",
    "players": [
     {
@@ -1798,7 +1798,7 @@
   },
   {
    "name": "Karlovarský šachklub Tietz \"B\"",
-   "cz": 219536,
+   "cz": 220036,
    "captain": "",
    "players": [
     {
@@ -1930,7 +1930,7 @@
   },
   {
    "name": "SK Děčín",
-   "cz": 219529,
+   "cz": 220029,
    "captain": "",
    "players": [
     {

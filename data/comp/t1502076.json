@@ -13,7 +13,7 @@
  "teams": [
   {
    "name": "Slavia Kroměříž F",
-   "cz": 218366,
+   "cz": 220090,
    "captain": "Coufalík Jakub",
    "players": [
     {
@@ -146,7 +146,7 @@
   },
   {
    "name": "ŠK Loukov",
-   "cz": 218369,
+   "cz": 220093,
    "captain": "Dvořák Miroslav",
    "players": [
     {
@@ -234,252 +234,8 @@
    "mail": "dvorak.loukov@seznam.cz"
   },
   {
-   "name": "ŠO TJ Zborovice B",
-   "cz": 218365,
-   "captain": "Slavík Miroslav",
-   "players": [
-    {
-     "no": 1,
-     "id": 27626,
-     "name": "Prachař David",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1617,
-     "fide": null
-    },
-    {
-     "no": 2,
-     "id": 14948,
-     "name": "Indrák Jiří",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1582,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 14946,
-     "name": "Šebestík Roman",
-     "types": [],
-     "rtg": null,
-     "nat": 1556,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 59726,
-     "name": "Slavík Miroslav",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1408,
-     "fide": null
-    },
-    {
-     "no": 5,
-     "id": 28800,
-     "name": "Kucián Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1282,
-     "fide": null
-    },
-    {
-     "no": 6,
-     "id": 52027,
-     "name": "Vrána Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1170,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 14933,
-     "name": "Nezdařil Vlastimil",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1474,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 25596,
-     "name": "Dostál Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1111,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 52611,
-     "name": "Štěpánek Ondřej",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 54600,
-     "name": "Slavíková Nina",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Sokolovna, Sokolská 230, Zborovice",
-   "mail": "miroslavslavik68@gmail.com"
-  },
-  {
-   "name": "TJ Sokol Postoupky C",
-   "cz": 218371,
-   "captain": "Kucián Miloš",
-   "players": [
-    {
-     "no": 1,
-     "id": 46336,
-     "name": "Charčenko Valerij",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1821,
-     "fide": 1888
-    },
-    {
-     "no": 2,
-     "id": 5240,
-     "name": "Kucián Miloš",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 1679,
-     "fide": null
-    },
-    {
-     "no": 3,
-     "id": 51587,
-     "name": "Navrátil Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 1477,
-     "fide": null
-    },
-    {
-     "no": 4,
-     "id": 39521,
-     "name": "Vaňharová Lucie",
-     "types": [],
-     "rtg": null,
-     "nat": 1269,
-     "fide": 1518
-    },
-    {
-     "no": 5,
-     "id": 44609,
-     "name": "Huňa Rostislav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1411,
-     "fide": 1631
-    },
-    {
-     "no": 6,
-     "id": 34299,
-     "name": "Šimčák Marek",
-     "types": [],
-     "rtg": null,
-     "nat": 1131,
-     "fide": null
-    },
-    {
-     "no": 7,
-     "id": 53944,
-     "name": "Baček Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 8,
-     "id": 49743,
-     "name": "Vejtasa Adam",
-     "types": [],
-     "rtg": null,
-     "nat": 1061,
-     "fide": null
-    },
-    {
-     "no": 9,
-     "id": 62735,
-     "name": "Turek Josef",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 10,
-     "id": 62736,
-     "name": "Turek Jindřich",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 11,
-     "id": 62734,
-     "name": "Herman Michal",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 12,
-     "id": 61884,
-     "name": "Maceja Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    },
-    {
-     "no": 13,
-     "id": 62275,
-     "name": "Kadlčík Tomáš",
-     "types": [],
-     "rtg": null,
-     "nat": null,
-     "fide": null
-    }
-   ],
-   "venue": "Sokolovna v Postoupkách, Postoupky 67",
-   "mail": "miloskucian@seznam.cz"
-  },
-  {
    "name": "SK EMKaD Holešov B",
-   "cz": 218367,
+   "cz": 220091,
    "captain": "Tomeček Marián",
    "players": [
     {
@@ -646,8 +402,252 @@
    "mail": "mariantomi@seznam.cz"
   },
   {
+   "name": "ŠO TJ Zborovice B",
+   "cz": 220089,
+   "captain": "Slavík Miroslav",
+   "players": [
+    {
+     "no": 1,
+     "id": 27626,
+     "name": "Prachař David",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1617,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 14948,
+     "name": "Indrák Jiří",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1582,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 14946,
+     "name": "Šebestík Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1556,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 59726,
+     "name": "Slavík Miroslav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1408,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 28800,
+     "name": "Kucián Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1282,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 52027,
+     "name": "Vrána Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1170,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 14933,
+     "name": "Nezdařil Vlastimil",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1474,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 25596,
+     "name": "Dostál Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1111,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 52611,
+     "name": "Štěpánek Ondřej",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 54600,
+     "name": "Slavíková Nina",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Sokolovna, Sokolská 230, Zborovice",
+   "mail": "miroslavslavik68@gmail.com"
+  },
+  {
+   "name": "TJ Sokol Postoupky C",
+   "cz": 220095,
+   "captain": "Kucián Miloš",
+   "players": [
+    {
+     "no": 1,
+     "id": 46336,
+     "name": "Charčenko Valerij",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1821,
+     "fide": 1888
+    },
+    {
+     "no": 2,
+     "id": 5240,
+     "name": "Kucián Miloš",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1679,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 51587,
+     "name": "Navrátil Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 1477,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 39521,
+     "name": "Vaňharová Lucie",
+     "types": [],
+     "rtg": null,
+     "nat": 1269,
+     "fide": 1518
+    },
+    {
+     "no": 5,
+     "id": 44609,
+     "name": "Huňa Rostislav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1411,
+     "fide": 1631
+    },
+    {
+     "no": 6,
+     "id": 34299,
+     "name": "Šimčák Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1131,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 53944,
+     "name": "Baček Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 49743,
+     "name": "Vejtasa Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1061,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62735,
+     "name": "Turek Josef",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62736,
+     "name": "Turek Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 62734,
+     "name": "Herman Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 61884,
+     "name": "Maceja Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 62275,
+     "name": "Kadlčík Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Sokolovna v Postoupkách, Postoupky 67",
+   "mail": "miloskucian@seznam.cz"
+  },
+  {
    "name": "T.J. Sokol Morkovice B",
-   "cz": 218370,
+   "cz": 220094,
    "captain": "Pavlík František",
    "players": [
     {
@@ -816,7 +816,7 @@
   },
   {
    "name": "ŠK RAPOS Sulimov C",
-   "cz": 218368,
+   "cz": 220092,
    "captain": "Kováč Martin",
    "players": [
     {
@@ -1007,7 +1007,7 @@
   },
   {
    "name": "ŠK Bystřice pod Hostýnem C",
-   "cz": 218372,
+   "cz": 220096,
    "captain": "Zbranek Martin",
    "players": [
     {
