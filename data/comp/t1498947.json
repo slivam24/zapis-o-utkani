@@ -12,383 +12,8 @@
  "leaderMail": "latislav@volny.cz",
  "teams": [
   {
-   "name": "Karlovarský šach klub Tietz C",
-   "cz": 219004,
-   "captain": "Čontoš Václav",
-   "players": [
-    {
-     "no": 1,
-     "id": 17697,
-     "name": "Hagarová Zuzana",
-     "types": [
-      "C"
-     ],
-     "rtg": null,
-     "nat": null,
-     "fide": 2249
-    },
-    {
-     "no": 2,
-     "id": 45839,
-     "name": "Tegda Vojtěch",
-     "types": [],
-     "rtg": null,
-     "nat": 1888,
-     "fide": 1942
-    },
-    {
-     "no": 3,
-     "id": 49164,
-     "name": "Dvořák Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1965,
-     "fide": 1983
-    },
-    {
-     "no": 4,
-     "id": 1290,
-     "name": "Fryč Miroslav",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2156,
-     "fide": 2176
-    },
-    {
-     "no": 5,
-     "id": 1047,
-     "name": "Čontoš Václav",
-     "types": [
-      "V",
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2006,
-     "fide": 2035
-    },
-    {
-     "no": 6,
-     "id": 7537,
-     "name": "Fric Pavel",
-     "types": [
-      "V",
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1971,
-     "fide": 2024
-    },
-    {
-     "no": 7,
-     "id": 9763,
-     "name": "Tichý Štěpán",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 2122,
-     "fide": 2145
-    },
-    {
-     "no": 8,
-     "id": 13234,
-     "name": "Bicek Richard",
-     "types": [],
-     "rtg": null,
-     "nat": 2055,
-     "fide": 2076
-    },
-    {
-     "no": 9,
-     "id": 3499,
-     "name": "Molnár Ladislav",
-     "types": [],
-     "rtg": null,
-     "nat": 1691,
-     "fide": 1771
-    },
-    {
-     "no": 10,
-     "id": 43822,
-     "name": "Šedá Michaela",
-     "types": [],
-     "rtg": null,
-     "nat": 1732,
-     "fide": 1790
-    },
-    {
-     "no": 11,
-     "id": 14203,
-     "name": "Postl Petr",
-     "types": [
-      "V"
-     ],
-     "rtg": null,
-     "nat": 1925,
-     "fide": 1938
-    },
-    {
-     "no": 12,
-     "id": 36175,
-     "name": "Krejnický Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1722,
-     "fide": 1889
-    },
-    {
-     "no": 13,
-     "id": 5321,
-     "name": "Hajšman Martin",
-     "types": [],
-     "rtg": null,
-     "nat": 1652,
-     "fide": 1797
-    },
-    {
-     "no": 14,
-     "id": 39354,
-     "name": "Skokov Jaroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1426,
-     "fide": 1861
-    },
-    {
-     "no": 15,
-     "id": 37328,
-     "name": "Kubánek Aleš",
-     "types": [],
-     "rtg": null,
-     "nat": 1261,
-     "fide": null
-    },
-    {
-     "no": 16,
-     "id": 16075,
-     "name": "Vlasák Marcel",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1681,
-     "fide": 1758
-    },
-    {
-     "no": 17,
-     "id": 17601,
-     "name": "Kočí Vladimír",
-     "types": [],
-     "rtg": null,
-     "nat": 1533,
-     "fide": 1741
-    }
-   ],
-   "venue": "Karlovy Vary-Stará Role, Školní 7 - Lidový dům (2.patro)",
-   "mail": "vaclav.contos@seznam.cz"
-  },
-  {
-   "name": "ŠK Hartenberg A",
-   "cz": 219006,
-   "captain": "Hroch Jiří",
-   "players": [
-    {
-     "no": 1,
-     "id": 1357,
-     "name": "Pokrupa Marek",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 1966,
-     "fide": 2103
-    },
-    {
-     "no": 2,
-     "id": 5460,
-     "name": "Hroch Jiří",
-     "types": [
-      "K"
-     ],
-     "rtg": null,
-     "nat": 2063,
-     "fide": 2088
-    },
-    {
-     "no": 3,
-     "id": 4519,
-     "name": "Veselský Michal",
-     "types": [
-      "H"
-     ],
-     "rtg": null,
-     "nat": 2067,
-     "fide": 2067
-    },
-    {
-     "no": 4,
-     "id": 7372,
-     "name": "Ungr Daniel",
-     "types": [],
-     "rtg": null,
-     "nat": 2042,
-     "fide": 2033
-    },
-    {
-     "no": 5,
-     "id": 5442,
-     "name": "Dub Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1876,
-     "fide": 1955
-    },
-    {
-     "no": 6,
-     "id": 796,
-     "name": "Procházka Bedřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1860,
-     "fide": 1922
-    },
-    {
-     "no": 7,
-     "id": 2981,
-     "name": "Pokora Lubomír",
-     "types": [],
-     "rtg": null,
-     "nat": 1731,
-     "fide": 1819
-    },
-    {
-     "no": 8,
-     "id": 5462,
-     "name": "Chlebuš Miroslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1968,
-     "fide": 1980
-    },
-    {
-     "no": 9,
-     "id": 5441,
-     "name": "Doležálek Čestmír",
-     "types": [
-      "ZK"
-     ],
-     "rtg": null,
-     "nat": 1762,
-     "fide": 1828
-    },
-    {
-     "no": 10,
-     "id": 26278,
-     "name": "Tomaščín Petr",
-     "types": [],
-     "rtg": null,
-     "nat": 1733,
-     "fide": 1816
-    },
-    {
-     "no": 11,
-     "id": 535,
-     "name": "Most Zdeněk",
-     "types": [],
-     "rtg": null,
-     "nat": 1932,
-     "fide": 1980
-    },
-    {
-     "no": 12,
-     "id": 5531,
-     "name": "Vachulka Miloslav",
-     "types": [],
-     "rtg": null,
-     "nat": 1729,
-     "fide": 1796
-    },
-    {
-     "no": 13,
-     "id": 51283,
-     "name": "Belko Miloš",
-     "types": [],
-     "rtg": null,
-     "nat": 1638,
-     "fide": 1787
-    },
-    {
-     "no": 14,
-     "id": 31496,
-     "name": "Vachulka Václav",
-     "types": [],
-     "rtg": null,
-     "nat": 1559,
-     "fide": 1746
-    },
-    {
-     "no": 15,
-     "id": 46173,
-     "name": "Křížek Pavel",
-     "types": [],
-     "rtg": null,
-     "nat": 1491,
-     "fide": 1757
-    },
-    {
-     "no": 16,
-     "id": 51281,
-     "name": "Loos Bedřich",
-     "types": [],
-     "rtg": null,
-     "nat": 1626,
-     "fide": 1708
-    },
-    {
-     "no": 17,
-     "id": 57532,
-     "name": "Jakobec Karel",
-     "types": [],
-     "rtg": null,
-     "nat": 1515,
-     "fide": 1597
-    },
-    {
-     "no": 18,
-     "id": 44754,
-     "name": "Hroch Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1258,
-     "fide": 1499
-    },
-    {
-     "no": 19,
-     "id": 27168,
-     "name": "Kužvart Jan",
-     "types": [],
-     "rtg": null,
-     "nat": 1371,
-     "fide": null
-    },
-    {
-     "no": 20,
-     "id": 58627,
-     "name": "Novotný Jiří",
-     "types": [],
-     "rtg": null,
-     "nat": 1126,
-     "fide": null
-    }
-   ],
-   "venue": "Josefov 100, 357 09 Josefov",
-   "mail": "jhrochsn@gmail.com"
-  },
-  {
    "name": "Valdštejn Cheb A",
-   "cz": 219008,
+   "cz": 220342,
    "captain": "Míšek Jan",
    "players": [
     {
@@ -594,8 +219,383 @@
    "mail": ""
   },
   {
+   "name": "Karlovarský šach klub Tietz C",
+   "cz": 220338,
+   "captain": "Čontoš Václav",
+   "players": [
+    {
+     "no": 1,
+     "id": 17697,
+     "name": "Hagarová Zuzana",
+     "types": [
+      "C"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": 2249
+    },
+    {
+     "no": 2,
+     "id": 45839,
+     "name": "Tegda Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1888,
+     "fide": 1942
+    },
+    {
+     "no": 3,
+     "id": 49164,
+     "name": "Dvořák Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1965,
+     "fide": 1983
+    },
+    {
+     "no": 4,
+     "id": 1290,
+     "name": "Fryč Miroslav",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 2156,
+     "fide": 2176
+    },
+    {
+     "no": 5,
+     "id": 1047,
+     "name": "Čontoš Václav",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2006,
+     "fide": 2035
+    },
+    {
+     "no": 6,
+     "id": 7537,
+     "name": "Fric Pavel",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1971,
+     "fide": 2024
+    },
+    {
+     "no": 7,
+     "id": 9763,
+     "name": "Tichý Štěpán",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 2122,
+     "fide": 2145
+    },
+    {
+     "no": 8,
+     "id": 13234,
+     "name": "Bicek Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 2055,
+     "fide": 2076
+    },
+    {
+     "no": 9,
+     "id": 3499,
+     "name": "Molnár Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1691,
+     "fide": 1771
+    },
+    {
+     "no": 10,
+     "id": 43822,
+     "name": "Šedá Michaela",
+     "types": [],
+     "rtg": null,
+     "nat": 1732,
+     "fide": 1790
+    },
+    {
+     "no": 11,
+     "id": 14203,
+     "name": "Postl Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1925,
+     "fide": 1938
+    },
+    {
+     "no": 12,
+     "id": 36175,
+     "name": "Krejnický Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1722,
+     "fide": 1889
+    },
+    {
+     "no": 13,
+     "id": 5321,
+     "name": "Hajšman Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1652,
+     "fide": 1797
+    },
+    {
+     "no": 14,
+     "id": 39354,
+     "name": "Skokov Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1426,
+     "fide": 1861
+    },
+    {
+     "no": 15,
+     "id": 37328,
+     "name": "Kubánek Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1261,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 16075,
+     "name": "Vlasák Marcel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1681,
+     "fide": 1758
+    },
+    {
+     "no": 17,
+     "id": 17601,
+     "name": "Kočí Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1533,
+     "fide": 1741
+    }
+   ],
+   "venue": "Karlovy Vary-Stará Role, Školní 7 - Lidový dům (2.patro)",
+   "mail": "vaclav.contos@seznam.cz"
+  },
+  {
+   "name": "ŠK Hartenberg A",
+   "cz": 220340,
+   "captain": "Hroch Jiří",
+   "players": [
+    {
+     "no": 1,
+     "id": 1357,
+     "name": "Pokrupa Marek",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1966,
+     "fide": 2103
+    },
+    {
+     "no": 2,
+     "id": 5460,
+     "name": "Hroch Jiří",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 2063,
+     "fide": 2088
+    },
+    {
+     "no": 3,
+     "id": 4519,
+     "name": "Veselský Michal",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 2067,
+     "fide": 2067
+    },
+    {
+     "no": 4,
+     "id": 7372,
+     "name": "Ungr Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": 2042,
+     "fide": 2033
+    },
+    {
+     "no": 5,
+     "id": 5442,
+     "name": "Dub Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1876,
+     "fide": 1955
+    },
+    {
+     "no": 6,
+     "id": 796,
+     "name": "Procházka Bedřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1860,
+     "fide": 1922
+    },
+    {
+     "no": 7,
+     "id": 2981,
+     "name": "Pokora Lubomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1731,
+     "fide": 1819
+    },
+    {
+     "no": 8,
+     "id": 5462,
+     "name": "Chlebuš Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1968,
+     "fide": 1980
+    },
+    {
+     "no": 9,
+     "id": 5441,
+     "name": "Doležálek Čestmír",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1762,
+     "fide": 1828
+    },
+    {
+     "no": 10,
+     "id": 26278,
+     "name": "Tomaščín Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1733,
+     "fide": 1816
+    },
+    {
+     "no": 11,
+     "id": 535,
+     "name": "Most Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1932,
+     "fide": 1980
+    },
+    {
+     "no": 12,
+     "id": 5531,
+     "name": "Vachulka Miloslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1729,
+     "fide": 1796
+    },
+    {
+     "no": 13,
+     "id": 51283,
+     "name": "Belko Miloš",
+     "types": [],
+     "rtg": null,
+     "nat": 1638,
+     "fide": 1787
+    },
+    {
+     "no": 14,
+     "id": 31496,
+     "name": "Vachulka Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1559,
+     "fide": 1746
+    },
+    {
+     "no": 15,
+     "id": 46173,
+     "name": "Křížek Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1491,
+     "fide": 1757
+    },
+    {
+     "no": 16,
+     "id": 51281,
+     "name": "Loos Bedřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1626,
+     "fide": 1708
+    },
+    {
+     "no": 17,
+     "id": 57532,
+     "name": "Jakobec Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1515,
+     "fide": 1597
+    },
+    {
+     "no": 18,
+     "id": 44754,
+     "name": "Hroch Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1258,
+     "fide": 1499
+    },
+    {
+     "no": 19,
+     "id": 27168,
+     "name": "Kužvart Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1371,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 58627,
+     "name": "Novotný Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1126,
+     "fide": null
+    }
+   ],
+   "venue": "Josefov 100, 357 09 Josefov",
+   "mail": "jhrochsn@gmail.com"
+  },
+  {
    "name": "ŠK Karlovy Vary A",
-   "cz": 219009,
+   "cz": 220343,
    "captain": "",
    "players": [
     {
@@ -794,7 +794,7 @@
   },
   {
    "name": "AVZO-STSČ Františkovy Lázně A",
-   "cz": 219010,
+   "cz": 220344,
    "captain": "Kaigl Arnošt",
    "players": [
     {
@@ -951,7 +951,7 @@
   },
   {
    "name": "TJ Olympie Hroznětín A",
-   "cz": 219002,
+   "cz": 220336,
    "captain": "Ornet Tomáš",
    "players": [
     {
@@ -1150,7 +1150,7 @@
   },
   {
    "name": "KD Chemie Sokolov A",
-   "cz": 219005,
+   "cz": 220339,
    "captain": "Zbořil Jaroslav",
    "players": [
     {
@@ -1302,7 +1302,7 @@
   },
   {
    "name": "TJ Sokol Teplá A",
-   "cz": 219003,
+   "cz": 220337,
    "captain": "Klepal Martin",
    "players": [
     {
@@ -1494,7 +1494,7 @@
   },
   {
    "name": "TJ Ostrov A",
-   "cz": 219007,
+   "cz": 220341,
    "captain": "Janecký Jaroslav",
    "players": [
     {

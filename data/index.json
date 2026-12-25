@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:17:45Z",
+ "generated": "2026-12-25T21:08:36Z",
  "source": "chess.cz, chess-results.com",
  "season": "2026/2027",
  "competitions": [
@@ -1873,6 +1873,23 @@
    "roundCount": 9,
    "firstRound": "9999-09-09",
    "lastRound": "9999-09-09"
+  },
+  {
+   "id": "c3494",
+   "short": "OP Bruntál",
+   "name": "Okresní přebor Bruntál",
+   "group": "",
+   "boards": 8,
+   "region": "MKSS",
+   "chesscz": 3494,
+   "season": "2026/2027",
+   "boardsUnverified": true,
+   "url": "https://www.chess.cz/soutez/3494/",
+   "leaderMail": "vladimir.pan@email.cz",
+   "teamCount": 3,
+   "roundCount": 6,
+   "firstRound": "2027-01-02",
+   "lastRound": "2027-03-27"
   }
  ]
 }
