@@ -13,13 +13,11 @@ const str = (x) => (typeof x === 'string' ? x : '');
 // podpis smí být jen obrázek vložený přímo v souboru, nic jiného se do <img> ani na plátno nedostane
 const sigOk = (x) => (typeof x === 'string' && /^data:image\/(png|jpeg);base64,[A-Za-z0-9+/=]+$/.test(x) ? x : '');
 
-function cleanSide(side) {
-  if (!isObj(side)) return null;
-  const lineup = Array.isArray(side.lineup) ? side.lineup.filter((p) => isObj(p) && Number.isFinite(p.no)) : [];
-  return {
-    team: str(side.team),
-    captain: str(side.captain),
-    lineup: lineup.map((p) => ({
+/** Hráči ze souboru (sestava, soupiska): čísla jsou čísla, texty texty, nic navíc. */
+export const cleanPlayers = (list) =>
+  (Array.isArray(list) ? list : [])
+    .filter((p) => isObj(p) && Number.isFinite(p.no))
+    .map((p) => ({
       no: p.no,
       name: str(p.name),
       types: Array.isArray(p.types) ? p.types.filter((t) => typeof t === 'string') : [],
@@ -28,8 +26,11 @@ function cleanSide(side) {
       nat: Number.isFinite(p.nat) ? p.nat : null,
       ...(Number.isInteger(p.id) && p.id > 0 ? { id: p.id } : {}),
       ...(p.manual ? { manual: true } : {}),
-    })),
-  };
+    }));
+
+function cleanSide(side) {
+  if (!isObj(side)) return null;
+  return { team: str(side.team), captain: str(side.captain), lineup: cleanPlayers(side.lineup) };
 }
 
 /** Zkontroluje a pročistí jeden zápis ze souboru. Vrací null, když to zápis není. */

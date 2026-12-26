@@ -38,7 +38,7 @@ jobs:
         run: |
           {
             echo "## Nové soutěže z chess.cz"
-            node scripts/import_chesscz.mjs --kraj vse | grep -v "už v aplikaci" || echo "Žádné nové."
+            node scripts/import_chesscz.mjs --kraj vse | grep -v -e "už v aplikaci" -e "dřív odebraná" || echo "Žádné nové."
           } >> "$GITHUB_STEP_SUMMARY"
         continue-on-error: true
       - name: Doplnit počet šachovnic, kde byl jen odhad
