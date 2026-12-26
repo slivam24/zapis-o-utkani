@@ -265,6 +265,9 @@ test('plátno: barvy s drobným šumem (Brave) projdou, zablokované plátno ne'
 test('zahození zápisu bez dotazu: jen prázdný nebo ve stejné verzi v archivu', () => {
   assert.ok(!isStarted(newMatch()));
   assert.ok(canDiscard(newMatch(), []));
+  const signed = newMatch();
+  signed.sig.ref = 'data:image/png;base64,AA==';
+  assert.ok(!canDiscard(signed, []), 'podpis se bez dotazu nezahodí');
   const s = match([1], [1]);
   s.updatedAt = '2026-12-26T10:00:00.000Z';
   assert.ok(!canDiscard(s, []), 'v archivu není');

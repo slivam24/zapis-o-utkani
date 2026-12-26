@@ -336,6 +336,7 @@ function setTeam(side, name) {
   S[side].team = name;
   S[side].lineup = [];
   S.results = {};
+  S.sig = { home: '', ref: '', away: '' }; // podpisy patří k předchozímu zápasu
   const t = teamOf(side);
   S[side].captain = L.defaultCaptain(t);
   if (autoVenue) S.venue = defaultVenue(name);
@@ -343,9 +344,10 @@ function setTeam(side, name) {
   S.logos = { ...L.logoFlags(S), [side]: P.defaultLogoFlags(profile(), { [side]: name })[side] };
 }
 
-/** Změna družstva nebo soutěže smaže sestavy i výsledky: když nějaké jsou, zeptá se. */
+/** Změna družstva nebo soutěže smaže sestavy, výsledky a podpisy: když nějaké jsou, zeptá se. */
 const okToClear = (sides = ['home', 'away']) =>
-  !sides.some((side) => S[side].lineup.length) || confirm('Změnou se smažou vybrané sestavy a zadané výsledky. Pokračovat?');
+  (!sides.some((side) => S[side].lineup.length) && !L.isSigned(S)) ||
+  confirm('Změnou se smažou vybrané sestavy, zadané výsledky a podpisy. Pokračovat?');
 
 function resetCompetition(id) {
   S.compId = id;
@@ -353,6 +355,7 @@ function resetCompetition(id) {
   S.home = { team: '', lineup: [], captain: '' };
   S.away = { team: '', lineup: [], captain: '' };
   S.results = {};
+  S.sig = { home: '', ref: '', away: '' };
 }
 
 // ---------- pohledy ----------
@@ -1861,7 +1864,7 @@ async function openFromLink() {
       return false;
     }
   }
-  const signed = S.sig?.home || S.sig?.ref || S.sig?.away;
+  const signed = L.isSigned(S);
   if (S.id === m.id) {
     if (signed && !confirm('Tento zápis už v zařízení je i s podpisy. Nahradit ho verzí z QR kódu? Podpisy se smažou.')) return false;
   } else if (!L.canDiscard(S, store.loadArchive()) && !confirm('Otevřít zápis z QR kódu? Rozpracovaný zápis v tomto zařízení nebo jeho poslední změny nejsou v archivu a zahodí se.')) {
@@ -2592,7 +2595,7 @@ view.addEventListener('click', (e) => {
     case 'delComp': {
       const id = el.dataset.id;
       const target = DATA.competitions.find((x) => x.id === id);
-      if (!confirm(`Opravdu odebrat soutěž ${target?.short ?? id} z tohoto zařízení?`)) return;
+      if (!confirm(`Opravdu odebrat soutěž ${target?.short ?? id} z tohoto zařízení?${S.compId === id && L.isStarted(S) ? ' Smažou se i vybrané sestavy, zadané výsledky a podpisy.' : ''}`)) return;
       store.deleteUserComp(id);
       DATA = reloadUserComps();
       if (S.compId === id) resetCompetition(DATA.competitions[0]?.id ?? '');
