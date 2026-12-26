@@ -114,3 +114,26 @@ test('profil: soubor přenese oblíbený vzhled zápisu, neznámý vzhled zahod�
   assert.equal(cleanSnapshot({ settings: { outputStyle: 'sscr' } }).settings.outputStyle, 'sscr');
   assert.equal(cleanSnapshot({ settings: { outputStyle: 'jiny' } }).settings.outputStyle, undefined);
 });
+
+test('profil: vlastní soutěž ze souboru nepropustí HTML místo čísel, platná zůstane celá', () => {
+  const evil = '<img src=x onerror=alert(1)>';
+  const player = { no: 1, name: 'Novák Jan', types: ['H'], rtg: null, fide: null, nat: 1800, id: 5 };
+  const good = {
+    id: 't1', short: 'KP', name: 'Přebor', group: '', tnr: 1, boards: 8, season: '2026/2027', url: 'https://chess-results.com/tnr1.aspx?lan=5',
+    teams: [{ name: 'A', captain: 'Novák Jan', players: [player] }],
+    rounds: [{ no: 1, date: '2026-10-18', matches: [{ home: 'A', away: 'B' }] }],
+    added: '2026-12-26T10:00:00.000Z', local: true,
+  };
+  assert.deepEqual(cleanSnapshot({ userComps: [good] }).userComps, [good]);
+  const bad = {
+    ...good, boards: evil, tnr: evil, extra: evil,
+    teams: [{ name: 'A', captain: '', players: [{ ...player, nat: evil, fide: evil, id: evil }, { ...player, no: evil }] }, null],
+    rounds: [{ no: evil, matches: [] }, { no: 2, date: evil, matches: [null] }],
+  };
+  const [c] = cleanSnapshot({ userComps: [bad] }).userComps;
+  assert.equal(c.boards, null);
+  assert.equal(c.tnr, null);
+  assert.ok(!('extra' in c));
+  assert.deepEqual(c.teams, [{ name: 'A', captain: '', players: [{ no: 1, name: 'Novák Jan', types: ['H'], rtg: null, fide: null, nat: null }] }]);
+  assert.deepEqual(c.rounds.map((r) => [r.no, r.matches]), [[2, []]]);
+});

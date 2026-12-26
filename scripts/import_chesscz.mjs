@@ -19,6 +19,7 @@ import { shorten, splitSeason, titleFromGrid } from '../js/parse.js';
 import { xlsxToGrid } from '../js/xlsx.js';
 import { fetchExport } from './chess_results.mjs';
 import { MAX_COMPETITIONS } from './add_competition.mjs';
+import { isRemoved } from './remove_competition.mjs';
 import {
   fetchHtml, toDoc, regionUrl, leaguesUrl, detailUrl, parseRegionPage, parseLeagues, parseDetail, detectBoards,
 } from './chesscz.mjs';
@@ -131,6 +132,10 @@ async function importRegion(cfg, code, year, report) {
       existing.region = existing.region ?? code;
       existing.chesscz = existing.chesscz ?? item.chesscz;
       report.push(`- ✔️ ${label}: už v aplikaci (${existing.short})`);
+      continue;
+    }
+    if (isRemoved(cfg, item.chesscz, detail.tnr)) {
+      report.push(`- 🚫 ${label}: dřív odebraná, nepřidáno`);
       continue;
     }
     if (cfg.competitions.length >= MAX_COMPETITIONS) {

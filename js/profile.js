@@ -2,7 +2,7 @@
 // Profil je jen v zařízení (jako všechno ostatní). Jde stáhnout do souboru i s logy, nastavením
 // a zapamatovanými údaji a nahrát na jiném zařízení. Tady jsou jen čisté funkce (bez localStorage),
 // ukládání je v store.js.
-import { BACKUP_APP } from './archive.js';
+import { BACKUP_APP, cleanPlayers } from './archive.js';
 import { DEFAULT_LOGOS } from './logic.js';
 
 export const PROFILE_KIND = 'profil';
@@ -122,8 +122,30 @@ const cleanVenues = (m) =>
       .filter(([k, v]) => k && v),
   );
 
-// vlastní soutěž (přidaná ze souborů z chess-results): jen základní kontrola tvaru
+// vlastní soutěž (přidaná ze souborů z chess-results)
 const compOk = (c) => isObj(c) && typeof c.id === 'string' && /^[A-Za-z0-9_-]{1,40}$/.test(c.id) && Array.isArray(c.teams);
+
+// jen známá pole ve správném typu: čísla (šachovnice, pořadí, ratingy) se do stránky vkládají bez escapování
+const cleanComp = (c) => ({
+  id: c.id,
+  short: str(c.short),
+  name: str(c.name),
+  group: str(c.group),
+  tnr: Number.isInteger(c.tnr) ? c.tnr : null,
+  boards: Number.isInteger(c.boards) ? c.boards : null,
+  season: str(c.season),
+  url: str(c.url),
+  teams: c.teams.filter(isObj).map((t) => ({ name: str(t.name), captain: str(t.captain), players: cleanPlayers(t.players) })),
+  rounds: (Array.isArray(c.rounds) ? c.rounds : [])
+    .filter((r) => isObj(r) && Number.isInteger(r.no))
+    .map((r) => ({
+      no: r.no,
+      date: str(r.date),
+      matches: (Array.isArray(r.matches) ? r.matches : []).filter(isObj).map((m) => ({ home: str(m.home), away: str(m.away) })),
+    })),
+  added: str(c.added),
+  local: true,
+});
 
 /** Pročistí snímek ze souboru. Co nejde použít, vynechá. */
 export function cleanSnapshot(s) {
@@ -137,7 +159,7 @@ export function cleanSnapshot(s) {
     cc: cleanCc(src.cc),
     referees: strList(src.referees).slice(0, 12),
     venues: cleanVenues(src.venues),
-    userComps: (Array.isArray(src.userComps) ? src.userComps : []).filter(compOk).map((c) => ({ ...c, local: true })),
+    userComps: (Array.isArray(src.userComps) ? src.userComps : []).filter(compOk).map(cleanComp),
   };
 }
 

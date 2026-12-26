@@ -130,3 +130,17 @@ test('odebrání: vyhledání soutěže podle zkratky, id, čísla turnaje a odk
   assert.equal(findCompetitions(list, 'neexistuje').length, 0);
   assert.equal(findCompetitions(list, '').length, 0);
 });
+
+test('odebraná soutěž se z chess.cz znovu nepřidá', async () => {
+  const { removeEntry, isRemoved } = await import('../scripts/remove_competition.mjs');
+  const cfg = { competitions: [{ id: 'c10', chesscz: 10, tnr: 500, name: 'X' }, { id: 't600', tnr: 600, name: 'Y' }, { id: 'c12', chesscz: 12, name: 'Z' }] };
+  assert.ok(!isRemoved(cfg, 10, 500));
+  removeEntry(cfg, cfg.competitions[0]);
+  removeEntry(cfg, cfg.competitions[0]);
+  assert.deepEqual(cfg.competitions.map((c) => c.id), ['c12']);
+  const saved = JSON.parse(JSON.stringify(cfg));
+  assert.ok(isRemoved(saved, 10, null));
+  assert.ok(isRemoved(saved, 11, 600), 'bez čísla chess.cz rozhodne číslo turnaje');
+  assert.ok(!isRemoved(saved, 99, 500), 'jiná soutěž, která jen odkazuje na stejný turnaj');
+  assert.ok(!isRemoved(saved, 12, null));
+});

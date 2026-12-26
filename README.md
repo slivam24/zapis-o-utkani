@@ -256,6 +256,8 @@ Soutěž, jejíž poslední kolo bylo před víc než 30 dny, je dole mezi ukon�
 Spustit to může jen ten, kdo má do repozitáře právo zápisu. Soutěž zmizí z nabídky všem, zápisy v archivech zůstanou,
 protože si údaje o soutěži nesou s sebou. Když zadání sedí na víc soutěží (stejná zkratka ve dvou krajích),
 nic se nesmaže a úloha je vypíše. Ukončené soutěže není potřeba mazat hned, v nabídce se odsunou samy.
+Odebraná soutěž se zapíše do seznamu `removed` v `scripts/competitions.json` a import z chess.cz ji už nepřidá.
+Když ji chceš vrátit, smaž její záznam z `removed` a spusť úlohu „Přidat soutěže z chess.cz“.
 
 Kdyby se stránky chess.cz nebo chess-results změnily a stahování přestalo fungovat, původní data zůstanou
 zachovaná. Stažené stránky se uloží jako příloha běhu v záložce Actions (artefakt `stazene-stranky`), podle nich
@@ -271,7 +273,7 @@ jde upravit čtení v `scripts/chesscz.mjs` (chess.cz) nebo `js/parse.js` (chess
 
 ```bash
 npm install                 # jen linkedom, pro parsování HTML v Node
-npm test                    # 149 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
+npm test                    # 151 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
 npm run serve               # lokální spuštění: http://localhost:8080
 ```
 
