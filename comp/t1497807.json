@@ -1,0 +1,1516 @@
+{
+ "id": "t1497807",
+ "short": "KS západ",
+ "name": "Krajská soutěž západ",
+ "group": "",
+ "tnr": 1497807,
+ "boards": 5,
+ "region": "PDSS",
+ "chesscz": 3451,
+ "season": "2026/2027",
+ "url": "https://www.chess.cz/soutez/3451/",
+ "leaderMail": "smajzr@email.cz",
+ "teams": [
+  {
+   "name": "ŠO Hlinsko B",
+   "cz": 219279,
+   "captain": "Indra Antonín",
+   "players": [
+    {
+     "no": 1,
+     "id": 40760,
+     "name": "Šulc Jiří",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1470,
+     "fide": 1692
+    },
+    {
+     "no": 2,
+     "id": 42293,
+     "name": "Pešek Martin Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1469,
+     "fide": 1703
+    },
+    {
+     "no": 3,
+     "id": 49540,
+     "name": "Blažek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1409,
+     "fide": 1675
+    },
+    {
+     "no": 4,
+     "id": 59045,
+     "name": "Michek Patrik",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1347,
+     "fide": 1608
+    },
+    {
+     "no": 5,
+     "id": 45513,
+     "name": "Schmidt Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1125,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 7101,
+     "name": "Vojanec Hynek",
+     "types": [],
+     "rtg": null,
+     "nat": 1587,
+     "fide": 1748
+    },
+    {
+     "no": 7,
+     "id": 26255,
+     "name": "Vacek Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1527,
+     "fide": 1721
+    },
+    {
+     "no": 8,
+     "id": 6577,
+     "name": "Londin Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1581,
+     "fide": 1732
+    },
+    {
+     "no": 9,
+     "id": 42255,
+     "name": "Severýn Jaromír",
+     "types": [],
+     "rtg": null,
+     "nat": 1472,
+     "fide": 1670
+    },
+    {
+     "no": 10,
+     "id": 38802,
+     "name": "Vašek Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1489,
+     "fide": 1681
+    },
+    {
+     "no": 11,
+     "id": 15201,
+     "name": "Indra Antonín",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1481,
+     "fide": 1623
+    },
+    {
+     "no": 12,
+     "id": 61921,
+     "name": "Odvárka Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 43649,
+     "name": "Říha Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1229,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 59578,
+     "name": "Luňáček Jaromír",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 38803,
+     "name": "Peňáz Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1246,
+     "fide": 1469
+    }
+   ],
+   "venue": "Dům dětí a mládeže, Hlinsko, Adámkova 1116",
+   "mail": "tognas@centrum.cz"
+  },
+  {
+   "name": "ŠO Hlinsko C",
+   "cz": 219272,
+   "captain": "Indrová Jana",
+   "players": [
+    {
+     "no": 1,
+     "id": 7925,
+     "name": "Dvořák Slavomil",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1870,
+     "fide": 1919
+    },
+    {
+     "no": 2,
+     "id": 39152,
+     "name": "Ročňák Michal",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1504,
+     "fide": 1727
+    },
+    {
+     "no": 3,
+     "id": 54707,
+     "name": "Kotek Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": 1222,
+     "fide": 1758
+    },
+    {
+     "no": 4,
+     "id": 50394,
+     "name": "Machovec Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1373,
+     "fide": 1573
+    },
+    {
+     "no": 5,
+     "id": 54706,
+     "name": "Dospěl Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1275,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 50693,
+     "name": "Žák Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1216,
+     "fide": 1627
+    },
+    {
+     "no": 7,
+     "id": 39155,
+     "name": "Ročňák Zdeněk",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1431,
+     "fide": 1647
+    },
+    {
+     "no": 8,
+     "id": 59047,
+     "name": "Klepek Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1036,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 56659,
+     "name": "Lédl Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1139,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 34038,
+     "name": "Indrová Jana",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1556,
+     "fide": 1715
+    },
+    {
+     "no": 11,
+     "id": 59042,
+     "name": "Vosmíková Barbora",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 59819,
+     "name": "Tomášek Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 51755,
+     "name": "Adámek Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1099,
+     "fide": 1406
+    },
+    {
+     "no": 14,
+     "id": 37100,
+     "name": "Vašková Marie",
+     "types": [],
+     "rtg": null,
+     "nat": 1455,
+     "fide": 1672
+    },
+    {
+     "no": 15,
+     "id": 59040,
+     "name": "Luňáčková Tereza",
+     "types": [],
+     "rtg": null,
+     "nat": 1014,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 63164,
+     "name": "Jirmásek Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 61059,
+     "name": "Novotná Rozálie",
+     "types": [],
+     "rtg": null,
+     "nat": 1001,
+     "fide": null
+    }
+   ],
+   "venue": "Dům dětí a mládeže, Hlinsko, Adámkova 1116",
+   "mail": "janka100@seznam.cz"
+  },
+  {
+   "name": "Sokol Lázně Bohdaneč",
+   "cz": 219273,
+   "captain": "Sekyrka Josef",
+   "players": [
+    {
+     "no": 1,
+     "id": 7867,
+     "name": "Sekyrka Josef",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1638,
+     "fide": 1747
+    },
+    {
+     "no": 2,
+     "id": 7871,
+     "name": "Zmek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1533,
+     "fide": 1689
+    },
+    {
+     "no": 3,
+     "id": 7872,
+     "name": "Binas Jindřich",
+     "types": [],
+     "rtg": null,
+     "nat": 1591,
+     "fide": 1730
+    },
+    {
+     "no": 4,
+     "id": 7869,
+     "name": "Svoboda Jiří",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1492,
+     "fide": 1678
+    },
+    {
+     "no": 5,
+     "id": 7873,
+     "name": "Mácha Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1456,
+     "fide": 1627
+    },
+    {
+     "no": 6,
+     "id": 7874,
+     "name": "Pištora Lubomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1308,
+     "fide": 1538
+    }
+   ],
+   "venue": "sokolovna Dr. Tyrše 262 Lázně Bohdaneč",
+   "mail": "sekyrka@volny.cz"
+  },
+  {
+   "name": "ŠK Rapid Pardubice E",
+   "cz": 219277,
+   "captain": "Kalhous Miroslav",
+   "players": [
+    {
+     "no": 1,
+     "id": 34727,
+     "name": "Nešpůrek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1690,
+     "fide": 1778
+    },
+    {
+     "no": 2,
+     "id": 57289,
+     "name": "Bunček Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1552,
+     "fide": 1744
+    },
+    {
+     "no": 3,
+     "id": 47864,
+     "name": "Macek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1499,
+     "fide": 1656
+    },
+    {
+     "no": 4,
+     "id": 9734,
+     "name": "Kalhous Miroslav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1414,
+     "fide": 1617
+    },
+    {
+     "no": 5,
+     "id": 7214,
+     "name": "Černý Zdeněk",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1565,
+     "fide": 1755
+    },
+    {
+     "no": 6,
+     "id": 51578,
+     "name": "Hývl Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1383,
+     "fide": 1779
+    },
+    {
+     "no": 7,
+     "id": 6321,
+     "name": "Janko Jan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1612,
+     "fide": 1746
+    },
+    {
+     "no": 8,
+     "id": 7962,
+     "name": "Sedlák Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1425,
+     "fide": 1636
+    },
+    {
+     "no": 9,
+     "id": 44575,
+     "name": "Štekl Filip",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1368,
+     "fide": 1601
+    },
+    {
+     "no": 10,
+     "id": 57287,
+     "name": "Kvapil Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1320,
+     "fide": 1576
+    },
+    {
+     "no": 11,
+     "id": 40278,
+     "name": "Vinš Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1359,
+     "fide": 1544
+    },
+    {
+     "no": 12,
+     "id": 61892,
+     "name": "Balcar Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Salónek Restaurace Pernštejnka, Odborářů 346, Pardubice II - Polabiny",
+   "mail": "mkalhous@centrum.cz"
+  },
+  {
+   "name": "2222 ŠK Polabiny E",
+   "cz": 219278,
+   "captain": "Krejčí Jan",
+   "players": [
+    {
+     "no": 1,
+     "id": 54986,
+     "name": "Těhan Albert",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1574,
+     "fide": 1660
+    },
+    {
+     "no": 2,
+     "id": 15199,
+     "name": "Škorpík František",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1638,
+     "fide": 1780
+    },
+    {
+     "no": 3,
+     "id": 7119,
+     "name": "Vorel Bohuslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1572,
+     "fide": 1631
+    },
+    {
+     "no": 4,
+     "id": 18976,
+     "name": "Kvapil Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1455,
+     "fide": 1630
+    },
+    {
+     "no": 5,
+     "id": 36775,
+     "name": "Melichar Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1407,
+     "fide": 1612
+    },
+    {
+     "no": 6,
+     "id": 3175,
+     "name": "Krejčí Jan",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1361,
+     "fide": 1534
+    },
+    {
+     "no": 7,
+     "id": 6139,
+     "name": "Dudek Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1661,
+     "fide": 1679
+    },
+    {
+     "no": 8,
+     "id": 61920,
+     "name": "Novotný Robin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1587
+    },
+    {
+     "no": 9,
+     "id": 37880,
+     "name": "Nešpůrek Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1166,
+     "fide": 1448
+    }
+   ],
+   "venue": "Resturace Rosignano, Ohrazenická 310, Pardubice",
+   "mail": "mtnkapara@gmail.com"
+  },
+  {
+   "name": "ŠO Miřetice",
+   "cz": 219271,
+   "captain": "Janoušek Ladislav",
+   "players": [
+    {
+     "no": 1,
+     "id": 18761,
+     "name": "Janoušek Petr",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1691,
+     "fide": 1837
+    },
+    {
+     "no": 2,
+     "id": 5989,
+     "name": "Bartoš Martin",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1637,
+     "fide": 1791
+    },
+    {
+     "no": 3,
+     "id": 59764,
+     "name": "Havran Bohuslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1407,
+     "fide": 1568
+    },
+    {
+     "no": 4,
+     "id": 14461,
+     "name": "Kůsová Jana",
+     "types": [],
+     "rtg": null,
+     "nat": 1464,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 35429,
+     "name": "Janoušek Ladislav",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1377,
+     "fide": 1556
+    },
+    {
+     "no": 6,
+     "id": 16684,
+     "name": "Samková Pavla",
+     "types": [],
+     "rtg": null,
+     "nat": 1321,
+     "fide": 1556
+    },
+    {
+     "no": 7,
+     "id": 18699,
+     "name": "Kůs Miroslav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1309,
+     "fide": 1532
+    },
+    {
+     "no": 8,
+     "id": 4746,
+     "name": "Šebek Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1325,
+     "fide": 1508
+    },
+    {
+     "no": 9,
+     "id": 46347,
+     "name": "Janoušek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1171,
+     "fide": 1451
+    },
+    {
+     "no": 10,
+     "id": 63580,
+     "name": "Bureš Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 57754,
+     "name": "Vrběcký Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 35428,
+     "name": "Hromek Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1411,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 4913,
+     "name": "Kubelka Libor",
+     "types": [],
+     "rtg": null,
+     "nat": 1427,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 63581,
+     "name": "Klein Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Miřetice 126 (vedle školy)",
+   "mail": "janousekladislav@seznam.cz"
+  },
+  {
+   "name": "TJ Sokol Krouna",
+   "cz": 219276,
+   "captain": "Jirmásek Vladimír",
+   "players": [
+    {
+     "no": 1,
+     "id": 11220,
+     "name": "Netolický Josef",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1436,
+     "fide": 1625
+    },
+    {
+     "no": 2,
+     "id": 46580,
+     "name": "Holík Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1393,
+     "fide": 1622
+    },
+    {
+     "no": 3,
+     "id": 10211,
+     "name": "Jirmásek Vladimír",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1466,
+     "fide": 1705
+    },
+    {
+     "no": 4,
+     "id": 16432,
+     "name": "Profousová Věra",
+     "types": [],
+     "rtg": null,
+     "nat": 1524,
+     "fide": 1663
+    },
+    {
+     "no": 5,
+     "id": 39970,
+     "name": "Dědič Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1145,
+     "fide": 1409
+    },
+    {
+     "no": 6,
+     "id": 58904,
+     "name": "Novotný Milan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Zasedací místnost Obecního úřadu Krouna",
+   "mail": "vladimir.jirmasek@seznam.cz"
+  },
+  {
+   "name": "ŠK Rapid Pardubice D",
+   "cz": 219275,
+   "captain": "Kurka Petr",
+   "players": [
+    {
+     "no": 1,
+     "id": 34185,
+     "name": "Svítil Radek",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1754,
+     "fide": 1810
+    },
+    {
+     "no": 2,
+     "id": 49774,
+     "name": "Lauryn Jakub",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1576,
+     "fide": 1710
+    },
+    {
+     "no": 3,
+     "id": 61845,
+     "name": "Zelený Petr",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1337,
+     "fide": 1644
+    },
+    {
+     "no": 4,
+     "id": 10203,
+     "name": "Jambor Ladislav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1672,
+     "fide": 1739
+    },
+    {
+     "no": 5,
+     "id": 59793,
+     "name": "Kratochvíl Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1322,
+     "fide": 1595
+    },
+    {
+     "no": 6,
+     "id": 62502,
+     "name": "Haken Zdislav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 47612,
+     "name": "Kurka Petr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1275,
+     "fide": 1498
+    },
+    {
+     "no": 8,
+     "id": 61846,
+     "name": "Tamchyna Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 59891,
+     "name": "Zedník Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    }
+   ],
+   "venue": "Salónek Restaurace Pernštejnka, Odborářů 346, Pardubice II - Polabiny",
+   "mail": "kuris25@seznam.cz"
+  },
+  {
+   "name": "TJ ŠO Chrudim C",
+   "cz": 219274,
+   "captain": "Veverka Radek",
+   "players": [
+    {
+     "no": 1,
+     "id": 61510,
+     "name": "Štursa Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1073,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 57138,
+     "name": "Drahošová Anna",
+     "types": [],
+     "rtg": null,
+     "nat": 1464,
+     "fide": 1538
+    },
+    {
+     "no": 3,
+     "id": 57137,
+     "name": "Žák Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1025,
+     "fide": 1404
+    },
+    {
+     "no": 4,
+     "id": 58699,
+     "name": "Veverka Martin Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1020,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 58709,
+     "name": "Drahošová Žofie",
+     "types": [],
+     "rtg": null,
+     "nat": 1189,
+     "fide": 1400
+    },
+    {
+     "no": 6,
+     "id": 56586,
+     "name": "Trunec Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1136,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 58706,
+     "name": "Šára Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 58696,
+     "name": "Ždímal Erik",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 54993,
+     "name": "Vítek Václav",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 54684,
+     "name": "Bujnoch Adam",
+     "types": [],
+     "rtg": null,
+     "nat": 1024,
+     "fide": 1604
+    },
+    {
+     "no": 11,
+     "id": 63742,
+     "name": "Bujnoch Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1540,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 57139,
+     "name": "Mrkvička Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 63330,
+     "name": "Veverka Radek",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 61312,
+     "name": "Veverková Lidia Rose",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 61636,
+     "name": "Lomoz Radovan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 63482,
+     "name": "Červinka Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 58818,
+     "name": "Mencl Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1015,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 63102,
+     "name": "Kučera Eduard",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Čs. partyzánů 13, Chrudim",
+   "mail": "radekveverka@seznam.cz"
+  },
+  {
+   "name": "ŠK Bohemia Pardubice C",
+   "cz": 219280,
+   "captain": "Stehlík Pavel",
+   "players": [
+    {
+     "no": 1,
+     "id": 59731,
+     "name": "Lim Marek Yu - Xuan",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1618,
+     "fide": 1796
+    },
+    {
+     "no": 2,
+     "id": 53966,
+     "name": "Macháček Ondřej",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1665,
+     "fide": 1782
+    },
+    {
+     "no": 3,
+     "id": 16386,
+     "name": "Stehlík Pavel",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1549,
+     "fide": 1678
+    },
+    {
+     "no": 4,
+     "id": 62029,
+     "name": "Hyža Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1340,
+     "fide": 1605
+    },
+    {
+     "no": 5,
+     "id": 47943,
+     "name": "Šindler Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1323,
+     "fide": 1516
+    },
+    {
+     "no": 6,
+     "id": 2785,
+     "name": "Laušman Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1894,
+     "fide": 1859
+    },
+    {
+     "no": 7,
+     "id": 27225,
+     "name": "Nyč Voldánová Barbora",
+     "types": [],
+     "rtg": null,
+     "nat": 1399,
+     "fide": 1564
+    },
+    {
+     "no": 8,
+     "id": 63669,
+     "name": "Štroffek Ivan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 18762,
+     "name": "Pražan Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62465,
+     "name": "Petráň Marek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 61707,
+     "name": "Marek Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1203,
+     "fide": 1421
+    },
+    {
+     "no": 12,
+     "id": 59631,
+     "name": "Laušman Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1101,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 61706,
+     "name": "Komárek Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1132,
+     "fide": 1571
+    },
+    {
+     "no": 14,
+     "id": 61708,
+     "name": "Metelka Vilém",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 62472,
+     "name": "Tran Xuan Loc",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 62027,
+     "name": "Odvárka Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 42072,
+     "name": "Horáčková Isabela",
+     "types": [],
+     "rtg": null,
+     "nat": 1249,
+     "fide": 1420
+    }
+   ],
+   "venue": "Štrossova 239, Pardubice, hotel Kristl (zadní vchod)",
+   "mail": "stehlik.pavel@volny.cz"
+  }
+ ],
+ "rounds": [
+  {
+   "no": 1,
+   "date": "2026-10-18",
+   "matches": [
+    {
+     "home": "2222 ŠK Polabiny E",
+     "away": "Sokol Lázně Bohdaneč"
+    },
+    {
+     "home": "ŠK Rapid Pardubice D",
+     "away": "ŠK Rapid Pardubice E"
+    },
+    {
+     "home": "ŠO Hlinsko B",
+     "away": "ŠO Hlinsko C"
+    },
+    {
+     "home": "ŠO Miřetice",
+     "away": "ŠK Bohemia Pardubice C"
+    },
+    {
+     "home": "TJ Sokol Krouna",
+     "away": "TJ ŠO Chrudim C"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "date": "2026-11-08",
+   "matches": [
+    {
+     "home": "ŠK Bohemia Pardubice C",
+     "away": "TJ Sokol Krouna"
+    },
+    {
+     "home": "ŠK Rapid Pardubice D",
+     "away": "2222 ŠK Polabiny E"
+    },
+    {
+     "home": "ŠK Rapid Pardubice E",
+     "away": "ŠO Hlinsko C"
+    },
+    {
+     "home": "Sokol Lázně Bohdaneč",
+     "away": "ŠO Miřetice"
+    },
+    {
+     "home": "TJ ŠO Chrudim C",
+     "away": "ŠO Hlinsko B"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "date": "2026-11-22",
+   "matches": [
+    {
+     "home": "2222 ŠK Polabiny E",
+     "away": "ŠK Rapid Pardubice E"
+    },
+    {
+     "home": "ŠO Hlinsko B",
+     "away": "ŠK Bohemia Pardubice C"
+    },
+    {
+     "home": "ŠO Hlinsko C",
+     "away": "TJ ŠO Chrudim C"
+    },
+    {
+     "home": "ŠO Miřetice",
+     "away": "ŠK Rapid Pardubice D"
+    },
+    {
+     "home": "TJ Sokol Krouna",
+     "away": "Sokol Lázně Bohdaneč"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "date": "2026-12-06",
+   "matches": [
+    {
+     "home": "2222 ŠK Polabiny E",
+     "away": "ŠO Miřetice"
+    },
+    {
+     "home": "ŠK Bohemia Pardubice C",
+     "away": "ŠO Hlinsko C"
+    },
+    {
+     "home": "ŠK Rapid Pardubice D",
+     "away": "TJ Sokol Krouna"
+    },
+    {
+     "home": "ŠK Rapid Pardubice E",
+     "away": "TJ ŠO Chrudim C"
+    },
+    {
+     "home": "Sokol Lázně Bohdaneč",
+     "away": "ŠO Hlinsko B"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "date": "2027-01-10",
+   "matches": [
+    {
+     "home": "ŠO Hlinsko B",
+     "away": "ŠK Rapid Pardubice D"
+    },
+    {
+     "home": "ŠO Hlinsko C",
+     "away": "Sokol Lázně Bohdaneč"
+    },
+    {
+     "home": "ŠO Miřetice",
+     "away": "ŠK Rapid Pardubice E"
+    },
+    {
+     "home": "TJ ŠO Chrudim C",
+     "away": "ŠK Bohemia Pardubice C"
+    },
+    {
+     "home": "TJ Sokol Krouna",
+     "away": "2222 ŠK Polabiny E"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "date": "2027-01-24",
+   "matches": [
+    {
+     "home": "2222 ŠK Polabiny E",
+     "away": "ŠO Hlinsko B"
+    },
+    {
+     "home": "ŠK Rapid Pardubice D",
+     "away": "ŠO Hlinsko C"
+    },
+    {
+     "home": "ŠK Rapid Pardubice E",
+     "away": "ŠK Bohemia Pardubice C"
+    },
+    {
+     "home": "ŠO Miřetice",
+     "away": "TJ Sokol Krouna"
+    },
+    {
+     "home": "Sokol Lázně Bohdaneč",
+     "away": "TJ ŠO Chrudim C"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "date": "2027-02-07",
+   "matches": [
+    {
+     "home": "ŠK Bohemia Pardubice C",
+     "away": "Sokol Lázně Bohdaneč"
+    },
+    {
+     "home": "ŠO Hlinsko B",
+     "away": "ŠO Miřetice"
+    },
+    {
+     "home": "ŠO Hlinsko C",
+     "away": "2222 ŠK Polabiny E"
+    },
+    {
+     "home": "TJ ŠO Chrudim C",
+     "away": "ŠK Rapid Pardubice D"
+    },
+    {
+     "home": "TJ Sokol Krouna",
+     "away": "ŠK Rapid Pardubice E"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "date": "2027-02-21",
+   "matches": [
+    {
+     "home": "2222 ŠK Polabiny E",
+     "away": "TJ ŠO Chrudim C"
+    },
+    {
+     "home": "ŠK Rapid Pardubice D",
+     "away": "ŠK Bohemia Pardubice C"
+    },
+    {
+     "home": "ŠK Rapid Pardubice E",
+     "away": "Sokol Lázně Bohdaneč"
+    },
+    {
+     "home": "ŠO Miřetice",
+     "away": "ŠO Hlinsko C"
+    },
+    {
+     "home": "TJ Sokol Krouna",
+     "away": "ŠO Hlinsko B"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "date": "2027-03-14",
+   "matches": [
+    {
+     "home": "ŠK Bohemia Pardubice C",
+     "away": "2222 ŠK Polabiny E"
+    },
+    {
+     "home": "ŠO Hlinsko B",
+     "away": "ŠK Rapid Pardubice E"
+    },
+    {
+     "home": "ŠO Hlinsko C",
+     "away": "TJ Sokol Krouna"
+    },
+    {
+     "home": "Sokol Lázně Bohdaneč",
+     "away": "ŠK Rapid Pardubice D"
+    },
+    {
+     "home": "TJ ŠO Chrudim C",
+     "away": "ŠO Miřetice"
+    }
+   ]
+  }
+ ]
+}

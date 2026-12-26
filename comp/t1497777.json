@@ -1,0 +1,2595 @@
+{
+ "id": "t1497777",
+ "short": "KP II východ",
+ "name": "Krajský přebor II východ",
+ "group": "",
+ "tnr": 1497777,
+ "boards": 8,
+ "region": "PDSS",
+ "chesscz": 3447,
+ "season": "2026/2027",
+ "url": "https://www.chess.cz/soutez/3447/",
+ "leaderMail": "smajzr@email.cz",
+ "teams": [
+  {
+   "name": "ŠK Ústí nad Orlicí D",
+   "cz": 219927,
+   "captain": "Leksová Soňa",
+   "players": [
+    {
+     "no": 1,
+     "id": 40790,
+     "name": "Leksová Soňa",
+     "types": [
+      "V",
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1746,
+     "fide": 1861
+    },
+    {
+     "no": 2,
+     "id": 44175,
+     "name": "Kobr Matěj",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1636,
+     "fide": 1791
+    },
+    {
+     "no": 3,
+     "id": 52534,
+     "name": "Pokorný Marian",
+     "types": [],
+     "rtg": null,
+     "nat": 1389,
+     "fide": 1671
+    },
+    {
+     "no": 4,
+     "id": 2094,
+     "name": "Mareš Petr",
+     "types": [
+      "V",
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1799,
+     "fide": 1911
+    },
+    {
+     "no": 5,
+     "id": 12167,
+     "name": "Šedaj Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1646,
+     "fide": 1787
+    },
+    {
+     "no": 6,
+     "id": 54943,
+     "name": "Dudlová Alexandra",
+     "types": [],
+     "rtg": null,
+     "nat": 1341,
+     "fide": 1746
+    },
+    {
+     "no": 7,
+     "id": 406,
+     "name": "Volf Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1838,
+     "fide": 1937
+    },
+    {
+     "no": 8,
+     "id": 60672,
+     "name": "Chmelař Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1498,
+     "fide": 1763
+    },
+    {
+     "no": 9,
+     "id": 6200,
+     "name": "Glembek Bohumír",
+     "types": [],
+     "rtg": null,
+     "nat": 1646,
+     "fide": 1786
+    },
+    {
+     "no": 10,
+     "id": 15082,
+     "name": "Pokorný Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1816,
+     "fide": 1922
+    },
+    {
+     "no": 11,
+     "id": 1434,
+     "name": "Smola Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1717,
+     "fide": 1853
+    },
+    {
+     "no": 12,
+     "id": 53976,
+     "name": "Skubi Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1286,
+     "fide": 1882
+    },
+    {
+     "no": 13,
+     "id": 56289,
+     "name": "Hejda Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1599,
+     "fide": 1746
+    },
+    {
+     "no": 14,
+     "id": 10163,
+     "name": "Taslar Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1598,
+     "fide": 1793
+    },
+    {
+     "no": 15,
+     "id": 11997,
+     "name": "Švec Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1465,
+     "fide": 1671
+    },
+    {
+     "no": 16,
+     "id": 40932,
+     "name": "Šmajzrová Dominika",
+     "types": [],
+     "rtg": null,
+     "nat": 1402,
+     "fide": 1629
+    },
+    {
+     "no": 17,
+     "id": 40617,
+     "name": "Doleček Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1337,
+     "fide": 1559
+    },
+    {
+     "no": 18,
+     "id": 30049,
+     "name": "Kokula Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1311,
+     "fide": 1533
+    },
+    {
+     "no": 19,
+     "id": 61880,
+     "name": "Kříž Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1325,
+     "fide": null
+    }
+   ],
+   "venue": "SBD UO, Letohradská 1359, Ústí nad Orlicí, 1. patro",
+   "mail": "yoyo.22269@seznam.cz"
+  },
+  {
+   "name": "ŠK Svitavy A",
+   "cz": 219926,
+   "captain": "Krušina Adolf",
+   "players": [
+    {
+     "no": 1,
+     "id": 39312,
+     "name": "Václavík Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": 1853,
+     "fide": 1940
+    },
+    {
+     "no": 2,
+     "id": 931,
+     "name": "Kotva Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1799,
+     "fide": 1880
+    },
+    {
+     "no": 3,
+     "id": 57146,
+     "name": "Polák Daniel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1617,
+     "fide": 1766
+    },
+    {
+     "no": 4,
+     "id": 56894,
+     "name": "Kursa Pavlo",
+     "types": [],
+     "rtg": null,
+     "nat": 1585,
+     "fide": 1764
+    },
+    {
+     "no": 5,
+     "id": 50131,
+     "name": "Vymazal Marek",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1542,
+     "fide": 1787
+    },
+    {
+     "no": 6,
+     "id": 3112,
+     "name": "Maděra Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1663,
+     "fide": 1768
+    },
+    {
+     "no": 7,
+     "id": 37406,
+     "name": "Křeček Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1617,
+     "fide": 1764
+    },
+    {
+     "no": 8,
+     "id": 50109,
+     "name": "Kopecký Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1387,
+     "fide": 1662
+    },
+    {
+     "no": 9,
+     "id": 42346,
+     "name": "Moravec Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1850,
+     "fide": 1888
+    },
+    {
+     "no": 10,
+     "id": 62357,
+     "name": "Neubauer Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1451,
+     "fide": 1656
+    },
+    {
+     "no": 11,
+     "id": 45710,
+     "name": "Kýr Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1261,
+     "fide": 1548
+    },
+    {
+     "no": 12,
+     "id": 45709,
+     "name": "Mráz Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1208,
+     "fide": 1526
+    },
+    {
+     "no": 13,
+     "id": 35675,
+     "name": "Vodička Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1393,
+     "fide": 1769
+    },
+    {
+     "no": 14,
+     "id": 31133,
+     "name": "Krušina Adolf",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1520,
+     "fide": 1717
+    },
+    {
+     "no": 15,
+     "id": 60330,
+     "name": "Brázda David",
+     "types": [],
+     "rtg": null,
+     "nat": 1053,
+     "fide": 1450
+    },
+    {
+     "no": 16,
+     "id": 62656,
+     "name": "Karpíšek Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 56748,
+     "name": "Kursa Mariia",
+     "types": [],
+     "rtg": null,
+     "nat": 1021,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 62956,
+     "name": "Bárta Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1203,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 55568,
+     "name": "Půlkrábek Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 42342,
+     "name": "Nahodilová Ludmila",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    }
+   ],
+   "venue": "Svitavy, Kapitána Nálepky 39",
+   "mail": "adolfkrusina@seznam.cz"
+  },
+  {
+   "name": "ŠK Litomyšl B",
+   "cz": 219929,
+   "captain": "Šváb Jiří",
+   "players": [
+    {
+     "no": 1,
+     "id": 47596,
+     "name": "Petrík Peter",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1798,
+     "fide": 1932
+    },
+    {
+     "no": 2,
+     "id": 1592,
+     "name": "Šváb Jiří",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1762,
+     "fide": 1864
+    },
+    {
+     "no": 3,
+     "id": 38075,
+     "name": "Nekvinda Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1702,
+     "fide": 1842
+    },
+    {
+     "no": 4,
+     "id": 12695,
+     "name": "Marinov Peter",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1738,
+     "fide": 1861
+    },
+    {
+     "no": 5,
+     "id": 1599,
+     "name": "Odstrčil Jaromír",
+     "types": [],
+     "rtg": null,
+     "nat": 1736,
+     "fide": 1827
+    },
+    {
+     "no": 6,
+     "id": 55298,
+     "name": "Juza Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1395,
+     "fide": 1677
+    },
+    {
+     "no": 7,
+     "id": 57091,
+     "name": "Rejman Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1332,
+     "fide": 1757
+    },
+    {
+     "no": 8,
+     "id": 15914,
+     "name": "Pešina Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": 1302,
+     "fide": 1763
+    },
+    {
+     "no": 9,
+     "id": 19078,
+     "name": "Bartošová Lucie",
+     "types": [],
+     "rtg": null,
+     "nat": 1866,
+     "fide": 1918
+    },
+    {
+     "no": 10,
+     "id": 28498,
+     "name": "Horák Libor",
+     "types": [],
+     "rtg": null,
+     "nat": 1729,
+     "fide": 1833
+    },
+    {
+     "no": 11,
+     "id": 61689,
+     "name": "Boštík Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1779
+    },
+    {
+     "no": 12,
+     "id": 54503,
+     "name": "Fila Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": 1297,
+     "fide": 1721
+    },
+    {
+     "no": 13,
+     "id": 7180,
+     "name": "Zeman Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1789,
+     "fide": 1871
+    },
+    {
+     "no": 14,
+     "id": 47597,
+     "name": "Petrík Jozef",
+     "types": [],
+     "rtg": null,
+     "nat": 1433,
+     "fide": 1613
+    },
+    {
+     "no": 15,
+     "id": 36746,
+     "name": "Odstrčil Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1413,
+     "fide": 1586
+    },
+    {
+     "no": 16,
+     "id": 57545,
+     "name": "Holub Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1182,
+     "fide": 1718
+    },
+    {
+     "no": 17,
+     "id": 54505,
+     "name": "Vopařil Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1225,
+     "fide": 1670
+    },
+    {
+     "no": 18,
+     "id": 27284,
+     "name": "Havlík Marek Rudolf",
+     "types": [],
+     "rtg": null,
+     "nat": 1457,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 54504,
+     "name": "Fila Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 6469,
+     "name": "Krejčí Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1601,
+     "fide": null
+    }
+   ],
+   "venue": "DPS - (Dům s pečovatelskou službou)",
+   "mail": "svab55@seznam.cz"
+  },
+  {
+   "name": "SK Žamberk",
+   "cz": 219925,
+   "captain": "Kalous Tomáš",
+   "players": [
+    {
+     "no": 1,
+     "id": 29424,
+     "name": "Wiesinger Wolfgang",
+     "types": [],
+     "rtg": null,
+     "nat": 1929,
+     "fide": 1958
+    },
+    {
+     "no": 2,
+     "id": 2538,
+     "name": "Popelka Pavel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1779,
+     "fide": 1862
+    },
+    {
+     "no": 3,
+     "id": 11656,
+     "name": "Brdíček David",
+     "types": [],
+     "rtg": null,
+     "nat": 1761,
+     "fide": 1872
+    },
+    {
+     "no": 4,
+     "id": 1145,
+     "name": "Mazura Miloš",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1828,
+     "fide": 1898
+    },
+    {
+     "no": 5,
+     "id": 7080,
+     "name": "Vencl Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1664,
+     "fide": 1784
+    },
+    {
+     "no": 6,
+     "id": 6365,
+     "name": "Kalous Tomáš",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1751,
+     "fide": 1817
+    },
+    {
+     "no": 7,
+     "id": 4379,
+     "name": "Martinec Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1574,
+     "fide": 1728
+    },
+    {
+     "no": 8,
+     "id": 6352,
+     "name": "Kacálek Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1741,
+     "fide": 1894
+    },
+    {
+     "no": 9,
+     "id": 1728,
+     "name": "Havrlík Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1783,
+     "fide": 1876
+    },
+    {
+     "no": 10,
+     "id": 14954,
+     "name": "Kopal Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1468,
+     "fide": 1676
+    },
+    {
+     "no": 11,
+     "id": 28673,
+     "name": "Bém Tomáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1389,
+     "fide": 1623
+    },
+    {
+     "no": 12,
+     "id": 27407,
+     "name": "Držmíšek Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1202,
+     "fide": 1625
+    },
+    {
+     "no": 13,
+     "id": 15944,
+     "name": "Šulc Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1562,
+     "fide": 1739
+    },
+    {
+     "no": 14,
+     "id": 14962,
+     "name": "Charvát Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1256,
+     "fide": 1544
+    },
+    {
+     "no": 15,
+     "id": 11650,
+     "name": "Mlynář Miroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1329,
+     "fide": 1519
+    },
+    {
+     "no": 16,
+     "id": 32003,
+     "name": "Uřičář Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1372,
+     "fide": 1548
+    },
+    {
+     "no": 17,
+     "id": 19174,
+     "name": "Mazura Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1319,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 49006,
+     "name": "Zucha Chaim Ilja",
+     "types": [],
+     "rtg": null,
+     "nat": 1108,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 47101,
+     "name": "Zucha Jonáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1087,
+     "fide": null
+    }
+   ],
+   "venue": "Pivovar Žamberk, Čs. armády 1400, Žamberk",
+   "mail": "kaloustomas@email.cz"
+  },
+  {
+   "name": "TJ Lokomotiva Česká Třebová",
+   "cz": 219934,
+   "captain": "Prax Ivo",
+   "players": [
+    {
+     "no": 1,
+     "id": 10910,
+     "name": "Hurt Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 2050,
+     "fide": 2067
+    },
+    {
+     "no": 2,
+     "id": 9540,
+     "name": "Prax Ivo",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1960,
+     "fide": 1992
+    },
+    {
+     "no": 3,
+     "id": 6037,
+     "name": "Borek Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1708,
+     "fide": 1810
+    },
+    {
+     "no": 4,
+     "id": 44946,
+     "name": "Flídr Robert",
+     "types": [],
+     "rtg": null,
+     "nat": 1492,
+     "fide": 1794
+    },
+    {
+     "no": 5,
+     "id": 53765,
+     "name": "Dlouhý Martin",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1608,
+     "fide": 1856
+    },
+    {
+     "no": 6,
+     "id": 52110,
+     "name": "Sixta Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1251,
+     "fide": 1713
+    },
+    {
+     "no": 7,
+     "id": 58735,
+     "name": "Jasanský Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1441,
+     "fide": 1679
+    },
+    {
+     "no": 8,
+     "id": 39078,
+     "name": "Nikolinko Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1423,
+     "fide": 1668
+    },
+    {
+     "no": 9,
+     "id": 53766,
+     "name": "Dlouhý Šimon",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1439,
+     "fide": 1671
+    },
+    {
+     "no": 10,
+     "id": 47347,
+     "name": "Marek Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": 1483,
+     "fide": 1661
+    },
+    {
+     "no": 11,
+     "id": 12682,
+     "name": "Bureš Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1516,
+     "fide": 1707
+    },
+    {
+     "no": 12,
+     "id": 1399,
+     "name": "Petrželka Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1719,
+     "fide": 1806
+    },
+    {
+     "no": 13,
+     "id": 51407,
+     "name": "Hudec Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1242,
+     "fide": 1569
+    },
+    {
+     "no": 14,
+     "id": 34125,
+     "name": "Kovář Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1596,
+     "fide": 1735
+    },
+    {
+     "no": 15,
+     "id": 44947,
+     "name": "Nikolinko Alexandr",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1179,
+     "fide": 1427
+    },
+    {
+     "no": 16,
+     "id": 12688,
+     "name": "Klatka Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1454,
+     "fide": 1627
+    },
+    {
+     "no": 17,
+     "id": 14952,
+     "name": "Drobný Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1212,
+     "fide": 1616
+    }
+   ],
+   "venue": "Ekocentrum Podorlicko, Podbranská 959, Česká Třebová",
+   "mail": "ivoprax@gmail.com"
+  },
+  {
+   "name": "ŠO Horní Čermná",
+   "cz": 219932,
+   "captain": "Večeř Martin",
+   "players": [
+    {
+     "no": 1,
+     "id": 50266,
+     "name": "Pusztai Radim",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1790,
+     "fide": 1887
+    },
+    {
+     "no": 2,
+     "id": 45379,
+     "name": "Lána Vincent",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1732,
+     "fide": 1847
+    },
+    {
+     "no": 3,
+     "id": 50262,
+     "name": "Cimprich Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1666,
+     "fide": 1808
+    },
+    {
+     "no": 4,
+     "id": 27576,
+     "name": "Pecháček Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1813,
+     "fide": 1884
+    },
+    {
+     "no": 5,
+     "id": 47256,
+     "name": "Večeř Martin",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1729,
+     "fide": 1839
+    },
+    {
+     "no": 6,
+     "id": 31158,
+     "name": "Kalousek Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1744,
+     "fide": 1861
+    },
+    {
+     "no": 7,
+     "id": 35090,
+     "name": "Dušek Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1675,
+     "fide": 1837
+    },
+    {
+     "no": 8,
+     "id": 11648,
+     "name": "Merta Michal",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1694,
+     "fide": 1816
+    },
+    {
+     "no": 9,
+     "id": 15921,
+     "name": "Cimprich Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1682,
+     "fide": 1829
+    },
+    {
+     "no": 10,
+     "id": 24614,
+     "name": "Soural Tomáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1593,
+     "fide": 1801
+    },
+    {
+     "no": 11,
+     "id": 54499,
+     "name": "Soják Rostislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1406,
+     "fide": 1641
+    },
+    {
+     "no": 12,
+     "id": 41931,
+     "name": "Balcar Vojtěch",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1452,
+     "fide": 1712
+    },
+    {
+     "no": 13,
+     "id": 10181,
+     "name": "Motl Ladislav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1549,
+     "fide": 1745
+    },
+    {
+     "no": 14,
+     "id": 12711,
+     "name": "Motl Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1559,
+     "fide": 1714
+    },
+    {
+     "no": 15,
+     "id": 10190,
+     "name": "Šilar Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1560,
+     "fide": 1712
+    },
+    {
+     "no": 16,
+     "id": 12714,
+     "name": "Šilar Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1561,
+     "fide": 1711
+    },
+    {
+     "no": 17,
+     "id": 43958,
+     "name": "Balcar Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1410,
+     "fide": 1700
+    },
+    {
+     "no": 18,
+     "id": 14161,
+     "name": "Vacek Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1384,
+     "fide": 1594
+    },
+    {
+     "no": 19,
+     "id": 49034,
+     "name": "Večeřová Hana",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1138,
+     "fide": 1560
+    },
+    {
+     "no": 20,
+     "id": 57339,
+     "name": "Buriánek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1175,
+     "fide": 1577
+    }
+   ],
+   "venue": "Šachová klubovna v Sokolovně Horní Čermná č.p. 79 - vchod zezadu",
+   "mail": "motlj@tiscali.cz"
+  },
+  {
+   "name": "ŠK Svitavy B",
+   "cz": 219928,
+   "captain": "Bulva František",
+   "players": [
+    {
+     "no": 1,
+     "id": 42349,
+     "name": "Bulva František",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1738,
+     "fide": 1822
+    },
+    {
+     "no": 2,
+     "id": 37350,
+     "name": "Kalousová Julie Antonie",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1779,
+     "fide": 1879
+    },
+    {
+     "no": 3,
+     "id": 46122,
+     "name": "Brázda Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1627,
+     "fide": 1780
+    },
+    {
+     "no": 4,
+     "id": 57776,
+     "name": "Maiwald Arnošt",
+     "types": [],
+     "rtg": null,
+     "nat": 1774,
+     "fide": 1894
+    },
+    {
+     "no": 5,
+     "id": 27602,
+     "name": "Riedl Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1686,
+     "fide": 1792
+    },
+    {
+     "no": 6,
+     "id": 32920,
+     "name": "Velešík Marian",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1672,
+     "fide": 1801
+    },
+    {
+     "no": 7,
+     "id": 52044,
+     "name": "Pospíšil Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1574,
+     "fide": 1732
+    },
+    {
+     "no": 8,
+     "id": 60144,
+     "name": "Fafílek Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1278,
+     "fide": 1615
+    },
+    {
+     "no": 9,
+     "id": 31134,
+     "name": "Krušina Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": 1865,
+     "fide": 1916
+    },
+    {
+     "no": 10,
+     "id": 47988,
+     "name": "Bednář Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1461,
+     "fide": 1631
+    },
+    {
+     "no": 11,
+     "id": 58608,
+     "name": "Bečvář Antonín",
+     "types": [],
+     "rtg": null,
+     "nat": 1324,
+     "fide": 1606
+    },
+    {
+     "no": 12,
+     "id": 61177,
+     "name": "Vodičková Adriana",
+     "types": [],
+     "rtg": null,
+     "nat": 1085,
+     "fide": 1551
+    },
+    {
+     "no": 13,
+     "id": 44244,
+     "name": "Václavíková Adriana",
+     "types": [],
+     "rtg": null,
+     "nat": 1260,
+     "fide": 1713
+    },
+    {
+     "no": 14,
+     "id": 44246,
+     "name": "Bohuňovská Tereza",
+     "types": [],
+     "rtg": null,
+     "nat": 1171,
+     "fide": 1490
+    },
+    {
+     "no": 15,
+     "id": 62520,
+     "name": "Slanina Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 53951,
+     "name": "Vojta Patrik",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 60329,
+     "name": "Kořístek Richard",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 62406,
+     "name": "Houser Erik",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 63144,
+     "name": "Weiss Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 61178,
+     "name": "Vodička Andreas",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    }
+   ],
+   "venue": "Svitavy, Kapitána Nálepky 39",
+   "mail": "bulva.fa@centrum.cz"
+  },
+  {
+   "name": "TJ Sokol Nekoř",
+   "cz": 219931,
+   "captain": "Langr Petr",
+   "players": [
+    {
+     "no": 1,
+     "id": 37521,
+     "name": "Bouchal Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1770,
+     "fide": 1876
+    },
+    {
+     "no": 2,
+     "id": 48604,
+     "name": "Knizner Michal",
+     "types": [],
+     "rtg": null,
+     "nat": 1588,
+     "fide": 1757
+    },
+    {
+     "no": 3,
+     "id": 43259,
+     "name": "Bouchal Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1626,
+     "fide": 1773
+    },
+    {
+     "no": 4,
+     "id": 51060,
+     "name": "Beneš David",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1576,
+     "fide": 1743
+    },
+    {
+     "no": 5,
+     "id": 10166,
+     "name": "Černohous Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1699,
+     "fide": 1792
+    },
+    {
+     "no": 6,
+     "id": 51931,
+     "name": "Knizner Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1389,
+     "fide": 1701
+    },
+    {
+     "no": 7,
+     "id": 12706,
+     "name": "Vohník Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1606,
+     "fide": 1736
+    },
+    {
+     "no": 8,
+     "id": 12692,
+     "name": "Langr Petr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1503,
+     "fide": 1676
+    },
+    {
+     "no": 9,
+     "id": 12701,
+     "name": "Špinler Bronislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": 1659
+    },
+    {
+     "no": 10,
+     "id": 12693,
+     "name": "Marek Ladislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1522,
+     "fide": 1682
+    },
+    {
+     "no": 11,
+     "id": 48605,
+     "name": "Kubíček Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1474,
+     "fide": 1836
+    },
+    {
+     "no": 12,
+     "id": 49043,
+     "name": "Bednařík Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1330,
+     "fide": 1648
+    },
+    {
+     "no": 13,
+     "id": 48608,
+     "name": "Šípek Vladimír",
+     "types": [],
+     "rtg": null,
+     "nat": 1469,
+     "fide": 1713
+    },
+    {
+     "no": 14,
+     "id": 53115,
+     "name": "Šípek Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1232,
+     "fide": 1510
+    },
+    {
+     "no": 15,
+     "id": 43258,
+     "name": "Ježek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1559,
+     "fide": 1705
+    },
+    {
+     "no": 16,
+     "id": 55146,
+     "name": "Černohous Radim",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 54326,
+     "name": "Adamec Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 18,
+     "id": 51061,
+     "name": "Sibera Radim",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "zimní stadion bez p. č. - vedle Nekoř 132",
+   "mail": "langrnekor@seznam.cz"
+  },
+  {
+   "name": "TJ Spartak Letohrad B",
+   "cz": 219933,
+   "captain": "Lorencová Jitka",
+   "players": [
+    {
+     "no": 1,
+     "id": 14156,
+     "name": "Mikyska Kamil",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1907,
+     "fide": 1966
+    },
+    {
+     "no": 2,
+     "id": 9132,
+     "name": "Kameník David",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1830,
+     "fide": 1901
+    },
+    {
+     "no": 3,
+     "id": 48582,
+     "name": "Sysr Vojtěch",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1661,
+     "fide": 1808
+    },
+    {
+     "no": 4,
+     "id": 45077,
+     "name": "Pulkrábek Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1581,
+     "fide": 1711
+    },
+    {
+     "no": 5,
+     "id": 10189,
+     "name": "Sysr Pavel",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1582,
+     "fide": 1678
+    },
+    {
+     "no": 6,
+     "id": 31186,
+     "name": "Lorenc Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1460,
+     "fide": 1709
+    },
+    {
+     "no": 7,
+     "id": 59658,
+     "name": "Novotný Radovan",
+     "types": [],
+     "rtg": null,
+     "nat": 1290,
+     "fide": 1690
+    },
+    {
+     "no": 8,
+     "id": 58891,
+     "name": "Fabo Oldřich",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 12044,
+     "name": "Janeček Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1848,
+     "fide": 1922
+    },
+    {
+     "no": 10,
+     "id": 9535,
+     "name": "Veselý Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1966,
+     "fide": 1960
+    },
+    {
+     "no": 11,
+     "id": 2506,
+     "name": "Řehák Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1681,
+     "fide": 1786
+    },
+    {
+     "no": 12,
+     "id": 10184,
+     "name": "Petráček Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1621,
+     "fide": 1761
+    },
+    {
+     "no": 13,
+     "id": 27196,
+     "name": "Janota Jiří",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1489,
+     "fide": 1676
+    },
+    {
+     "no": 14,
+     "id": 12699,
+     "name": "Řehák Miroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1257,
+     "fide": 1556
+    },
+    {
+     "no": 15,
+     "id": 63332,
+     "name": "Smejkal Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 61438,
+     "name": "Dvořáček Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 16600,
+     "name": "Lorencová Jitka",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1343,
+     "fide": 1554
+    },
+    {
+     "no": 18,
+     "id": 12043,
+     "name": "Janeček Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1404,
+     "fide": 1622
+    }
+   ],
+   "venue": "tělocvična TJ Spartak, Jilemnického 341, Letohrad",
+   "mail": "jitkalorencova@seznam.cz"
+  },
+  {
+   "name": "TJ Lanškroun C",
+   "cz": 219935,
+   "captain": "Krištof Jiří",
+   "players": [
+    {
+     "no": 1,
+     "id": 54244,
+     "name": "Dušánek Filip",
+     "types": [],
+     "rtg": null,
+     "nat": 1765,
+     "fide": 1897
+    },
+    {
+     "no": 2,
+     "id": 59034,
+     "name": "Teichmann Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1666,
+     "fide": 1820
+    },
+    {
+     "no": 3,
+     "id": 53796,
+     "name": "Horáčková Eliška",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1629,
+     "fide": 1816
+    },
+    {
+     "no": 4,
+     "id": 20204,
+     "name": "Horáček Petr",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1621,
+     "fide": 1769
+    },
+    {
+     "no": 5,
+     "id": 53723,
+     "name": "Horáček Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1489,
+     "fide": 1636
+    },
+    {
+     "no": 6,
+     "id": 28684,
+     "name": "Vaculík Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1654,
+     "fide": 1767
+    },
+    {
+     "no": 7,
+     "id": 47923,
+     "name": "Senko Ján",
+     "types": [],
+     "rtg": null,
+     "nat": 1476,
+     "fide": 1760
+    },
+    {
+     "no": 8,
+     "id": 61173,
+     "name": "Nesporá Vanessa",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 6754,
+     "name": "Palla Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1516,
+     "fide": 1654
+    },
+    {
+     "no": 10,
+     "id": 11664,
+     "name": "Křivohlávek Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1381,
+     "fide": 1582
+    },
+    {
+     "no": 11,
+     "id": 35794,
+     "name": "Halmazňa Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1653,
+     "fide": 1770
+    },
+    {
+     "no": 12,
+     "id": 57607,
+     "name": "Košťál Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1175,
+     "fide": 1488
+    },
+    {
+     "no": 13,
+     "id": 50177,
+     "name": "Komárek Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1102,
+     "fide": 1443
+    },
+    {
+     "no": 14,
+     "id": 60717,
+     "name": "Šimon Prokop",
+     "types": [],
+     "rtg": null,
+     "nat": 1029,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 55313,
+     "name": "Telehin Ivan",
+     "types": [],
+     "rtg": null,
+     "nat": 1176,
+     "fide": 1507
+    },
+    {
+     "no": 16,
+     "id": 60938,
+     "name": "Horáčková Markéta",
+     "types": [],
+     "rtg": null,
+     "nat": 1044,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 29170,
+     "name": "Pilný Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1350,
+     "fide": 1634
+    },
+    {
+     "no": 18,
+     "id": 56786,
+     "name": "Pilný Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1000,
+     "fide": null
+    },
+    {
+     "no": 19,
+     "id": 56785,
+     "name": "Pilný Marek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 20,
+     "id": 10159,
+     "name": "Krištof Jiří",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1610,
+     "fide": null
+    }
+   ],
+   "venue": "Dělnický dům, Lanškroun, Dobrovského 41",
+   "mail": "jirikristof@seznam.cz"
+  },
+  {
+   "name": "SK Řetůvka",
+   "cz": 219936,
+   "captain": "Švéda Lubomír",
+   "players": [
+    {
+     "no": 1,
+     "id": 2103,
+     "name": "Švéda Lubomír",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1867,
+     "fide": 1949
+    },
+    {
+     "no": 2,
+     "id": 6751,
+     "name": "Pail Milan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1758,
+     "fide": 1844
+    },
+    {
+     "no": 3,
+     "id": 26079,
+     "name": "Kapoun Vít",
+     "types": [],
+     "rtg": null,
+     "nat": 1813,
+     "fide": 1875
+    },
+    {
+     "no": 4,
+     "id": 6528,
+     "name": "Kylar Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1649,
+     "fide": 1813
+    },
+    {
+     "no": 5,
+     "id": 6840,
+     "name": "Pěkník Milan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1779,
+     "fide": 1911
+    },
+    {
+     "no": 6,
+     "id": 35603,
+     "name": "Vaníček Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1606,
+     "fide": 1781
+    },
+    {
+     "no": 7,
+     "id": 12725,
+     "name": "Dudla Martin",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1583,
+     "fide": 1756
+    },
+    {
+     "no": 8,
+     "id": 16625,
+     "name": "Řehák Josef",
+     "types": [],
+     "rtg": null,
+     "nat": 1408,
+     "fide": 1608
+    },
+    {
+     "no": 9,
+     "id": 51287,
+     "name": "Branda Zdeněk",
+     "types": [],
+     "rtg": null,
+     "nat": 1311,
+     "fide": 1503
+    },
+    {
+     "no": 10,
+     "id": 51367,
+     "name": "Bartoš Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1290,
+     "fide": 1490
+    },
+    {
+     "no": 11,
+     "id": 54293,
+     "name": "Němeček David",
+     "types": [],
+     "rtg": null,
+     "nat": 1084,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 51366,
+     "name": "Slanina Matěj",
+     "types": [],
+     "rtg": null,
+     "nat": 1204,
+     "fide": 1443
+    },
+    {
+     "no": 13,
+     "id": 17827,
+     "name": "Ungrád Kryštof",
+     "types": [],
+     "rtg": null,
+     "nat": 1217,
+     "fide": 1586
+    },
+    {
+     "no": 14,
+     "id": 51285,
+     "name": "Mikulecký Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1270,
+     "fide": 1619
+    },
+    {
+     "no": 15,
+     "id": 51414,
+     "name": "Bělovský Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1274,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 63538,
+     "name": "Kašpar Vlastimil",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 51388,
+     "name": "Navrátil Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "Hospůdka na konci světa, Řetůvka 31",
+   "mail": "lubano.b@seznam.cz"
+  },
+  {
+   "name": "ŠO K a. s. Kunvald",
+   "cz": 219930,
+   "captain": "Vymetálek Petr",
+   "players": [
+    {
+     "no": 1,
+     "id": 344,
+     "name": "Buráň Jaroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1922,
+     "fide": 1951
+    },
+    {
+     "no": 2,
+     "id": 12014,
+     "name": "Vymetálek Petr",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1728,
+     "fide": 1820
+    },
+    {
+     "no": 3,
+     "id": 10171,
+     "name": "Hodek Roman",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1593,
+     "fide": 1739
+    },
+    {
+     "no": 4,
+     "id": 11647,
+     "name": "Krčmář Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1546,
+     "fide": 1713
+    },
+    {
+     "no": 5,
+     "id": 53924,
+     "name": "Štěpánek Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1405,
+     "fide": 1738
+    },
+    {
+     "no": 6,
+     "id": 61967,
+     "name": "Kalous Michal",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": 1690
+    },
+    {
+     "no": 7,
+     "id": 40772,
+     "name": "Šejnoha Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1210,
+     "fide": 1673
+    },
+    {
+     "no": 8,
+     "id": 12698,
+     "name": "Rusz Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1441,
+     "fide": 1650
+    },
+    {
+     "no": 9,
+     "id": 55101,
+     "name": "Thér Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1641,
+     "fide": 1802
+    },
+    {
+     "no": 10,
+     "id": 15930,
+     "name": "Hejl Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1547,
+     "fide": 1706
+    },
+    {
+     "no": 11,
+     "id": 61978,
+     "name": "Kolovratník Robin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 45041,
+     "name": "Hejkrlík Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1357,
+     "fide": 1630
+    },
+    {
+     "no": 13,
+     "id": 12707,
+     "name": "Vymetálek Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": 1628
+    },
+    {
+     "no": 14,
+     "id": 10193,
+     "name": "Štěpán Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1515,
+     "fide": 1723
+    },
+    {
+     "no": 15,
+     "id": 10169,
+     "name": "Dvořák Eduard",
+     "types": [],
+     "rtg": null,
+     "nat": 1516,
+     "fide": 1672
+    },
+    {
+     "no": 16,
+     "id": 39051,
+     "name": "Matoulek Václav",
+     "types": [],
+     "rtg": null,
+     "nat": 1471,
+     "fide": 1719
+    },
+    {
+     "no": 17,
+     "id": 11668,
+     "name": "Tobiška Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1467,
+     "fide": 1698
+    },
+    {
+     "no": 18,
+     "id": 45645,
+     "name": "Novotný Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": 1245,
+     "fide": null
+    }
+   ],
+   "venue": "Hospůdka Na Salaši Kunvald (vedle fotbalového hřiště)",
+   "mail": "vymetalekpetr@seznam.cz"
+  }
+ ],
+ "rounds": [
+  {
+   "no": 1,
+   "date": "2026-10-11",
+   "matches": [
+    {
+     "home": "SK Řetůvka",
+     "away": "ŠK Svitavy B"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "TJ Lanškroun C"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "SK Žamberk"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "ŠK Litomyšl B"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "ŠO Horní Čermná"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "date": "2026-11-01",
+   "matches": [
+    {
+     "home": "ŠK Svitavy B",
+     "away": "ŠK Svitavy A"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "ŠO K a. s. Kunvald"
+    },
+    {
+     "home": "SK Žamberk",
+     "away": "ŠK Litomyšl B"
+    },
+    {
+     "home": "ŠO Horní Čermná",
+     "away": "TJ Lokomotiva Česká Třebová"
+    },
+    {
+     "home": "TJ Lanškroun C",
+     "away": "TJ Sokol Nekoř"
+    },
+    {
+     "home": "TJ Spartak Letohrad B",
+     "away": "SK Řetůvka"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "date": "2026-11-15",
+   "matches": [
+    {
+     "home": "ŠK Litomyšl B",
+     "away": "ŠO Horní Čermná"
+    },
+    {
+     "home": "SK Řetůvka",
+     "away": "ŠK Ústí nad Orlicí D"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "SK Žamberk"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "TJ Lanškroun C"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "ŠK Svitavy B"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "date": "2026-11-29",
+   "matches": [
+    {
+     "home": "ŠK Svitavy B",
+     "away": "TJ Lokomotiva Česká Třebová"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "ŠK Svitavy A"
+    },
+    {
+     "home": "SK Žamberk",
+     "away": "ŠO Horní Čermná"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "SK Řetůvka"
+    },
+    {
+     "home": "TJ Lanškroun C",
+     "away": "ŠK Litomyšl B"
+    },
+    {
+     "home": "TJ Spartak Letohrad B",
+     "away": "TJ Sokol Nekoř"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "date": "2026-12-13",
+   "matches": [
+    {
+     "home": "ŠK Litomyšl B",
+     "away": "ŠK Svitavy B"
+    },
+    {
+     "home": "SK Řetůvka",
+     "away": "SK Žamberk"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "ŠO K a. s. Kunvald"
+    },
+    {
+     "home": "ŠO Horní Čermná",
+     "away": "TJ Lanškroun C"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "ŠK Ústí nad Orlicí D"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "date": "2027-01-17",
+   "matches": [
+    {
+     "home": "SK Řetůvka",
+     "away": "ŠK Svitavy A"
+    },
+    {
+     "home": "ŠK Svitavy B",
+     "away": "ŠO Horní Čermná"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "TJ Lokomotiva Česká Třebová"
+    },
+    {
+     "home": "SK Žamberk",
+     "away": "TJ Lanškroun C"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "TJ Sokol Nekoř"
+    },
+    {
+     "home": "TJ Spartak Letohrad B",
+     "away": "ŠK Litomyšl B"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "date": "2027-01-31",
+   "matches": [
+    {
+     "home": "ŠK Litomyšl B",
+     "away": "ŠK Ústí nad Orlicí D"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "SK Žamberk"
+    },
+    {
+     "home": "ŠO Horní Čermná",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "TJ Lanškroun C",
+     "away": "ŠK Svitavy B"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "ŠO K a. s. Kunvald"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "SK Řetůvka"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "date": "2027-02-14",
+   "matches": [
+    {
+     "home": "SK Řetůvka",
+     "away": "TJ Lokomotiva Česká Třebová"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "TJ Sokol Nekoř"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "ŠO Horní Čermná"
+    },
+    {
+     "home": "SK Žamberk",
+     "away": "ŠK Svitavy B"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "ŠK Litomyšl B"
+    },
+    {
+     "home": "TJ Spartak Letohrad B",
+     "away": "TJ Lanškroun C"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "date": "2027-02-28",
+   "matches": [
+    {
+     "home": "ŠK Litomyšl B",
+     "away": "SK Řetůvka"
+    },
+    {
+     "home": "ŠK Svitavy B",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "ŠO Horní Čermná",
+     "away": "ŠO K a. s. Kunvald"
+    },
+    {
+     "home": "TJ Lanškroun C",
+     "away": "ŠK Ústí nad Orlicí D"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "ŠK Svitavy A"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "SK Žamberk"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "date": "2027-03-21",
+   "matches": [
+    {
+     "home": "SK Řetůvka",
+     "away": "ŠO Horní Čermná"
+    },
+    {
+     "home": "ŠK Svitavy A",
+     "away": "ŠK Litomyšl B"
+    },
+    {
+     "home": "ŠK Ústí nad Orlicí D",
+     "away": "ŠK Svitavy B"
+    },
+    {
+     "home": "SK Žamberk",
+     "away": "TJ Spartak Letohrad B"
+    },
+    {
+     "home": "ŠO K a. s. Kunvald",
+     "away": "TJ Lanškroun C"
+    },
+    {
+     "home": "TJ Sokol Nekoř",
+     "away": "TJ Lokomotiva Česká Třebová"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "date": "2027-04-11",
+   "matches": [
+    {
+     "home": "ŠK Litomyšl B",
+     "away": "TJ Sokol Nekoř"
+    },
+    {
+     "home": "ŠK Svitavy B",
+     "away": "ŠO K a. s. Kunvald"
+    },
+    {
+     "home": "ŠO Horní Čermná",
+     "away": "ŠK Svitavy A"
+    },
+    {
+     "home": "TJ Lanškroun C",
+     "away": "SK Řetůvka"
+    },
+    {
+     "home": "TJ Lokomotiva Česká Třebová",
+     "away": "SK Žamberk"
+    },
+    {
+     "home": "TJ Spartak Letohrad B",
+     "away": "ŠK Ústí nad Orlicí D"
+    }
+   ]
+  }
+ ]
+}

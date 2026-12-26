@@ -1,0 +1,1114 @@
+{
+ "id": "c3492",
+ "short": "OP Vyškov",
+ "name": "Okresní přebor Vyškov",
+ "group": "",
+ "boards": 5,
+ "region": "JmSS",
+ "chesscz": 3492,
+ "season": "2026/2027",
+ "url": "https://www.chess.cz/soutez/3492/",
+ "leaderMail": "mcermaak@gmail.com",
+ "teams": [
+  {
+   "name": "ŠK Svornost Rousínovec",
+   "cz": 219474,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 45364,
+     "name": "Mikulášek Ondřej",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1778,
+     "fide": 1871
+    },
+    {
+     "no": 2,
+     "id": 3997,
+     "name": "Blažek Pavel",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1775,
+     "fide": 1849
+    },
+    {
+     "no": 3,
+     "id": 26246,
+     "name": "Matzner Radomil",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1678,
+     "fide": 1827
+    },
+    {
+     "no": 4,
+     "id": 48217,
+     "name": "Procházka Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1275,
+     "fide": 1659
+    },
+    {
+     "no": 5,
+     "id": 38580,
+     "name": "Švejnoha Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1389,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 39634,
+     "name": "Hvozdovič Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1648,
+     "fide": 1802
+    },
+    {
+     "no": 7,
+     "id": 38585,
+     "name": "Švejnoha Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": 1400,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 40649,
+     "name": "Hvozdovič Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1290,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 57568,
+     "name": "Macháč Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": 1335,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 26293,
+     "name": "Zabloudil Ivo",
+     "types": [],
+     "rtg": null,
+     "nat": 1512,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 41404,
+     "name": "Chelík Andreas",
+     "types": [],
+     "rtg": null,
+     "nat": 1320,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 43926,
+     "name": "Boba Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1135,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 47191,
+     "name": "Pokorný Šimon",
+     "types": [],
+     "rtg": null,
+     "nat": 1086,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 52498,
+     "name": "Daněk Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1095,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 62476,
+     "name": "Savchuk Anastasiia",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 61624,
+     "name": "Dokonal Matyáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠK Maják Vyškov",
+   "cz": 219477,
+   "captain": "Slepánek Jan",
+   "players": [
+    {
+     "no": 1,
+     "id": 50152,
+     "name": "Pukowietz Marek",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1753,
+     "fide": 1774
+    },
+    {
+     "no": 2,
+     "id": 58950,
+     "name": "Navrátil Marek",
+     "types": [],
+     "rtg": null,
+     "nat": 1007,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 59922,
+     "name": "Kropáč Lukáš",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1021,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 62210,
+     "name": "Klajbl Jáchym",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 59944,
+     "name": "Šimeček Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 58946,
+     "name": "Kovář Petr",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1365,
+     "fide": 1543
+    },
+    {
+     "no": 7,
+     "id": 3396,
+     "name": "Slepánek Jan",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1531,
+     "fide": 1686
+    },
+    {
+     "no": 8,
+     "id": 59067,
+     "name": "Petr Roman",
+     "types": [],
+     "rtg": null,
+     "nat": 1085,
+     "fide": 1462
+    },
+    {
+     "no": 9,
+     "id": 62211,
+     "name": "Kadlec Luboš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 52518,
+     "name": "Pukowietzová Miroslava",
+     "types": [],
+     "rtg": null,
+     "nat": 1151,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠK Merta Slavkov B",
+   "cz": 219476,
+   "captain": "Dvořák Jakub",
+   "players": [
+    {
+     "no": 1,
+     "id": 11906,
+     "name": "Duda Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1443,
+     "fide": 1720
+    },
+    {
+     "no": 2,
+     "id": 43220,
+     "name": "Hornoch Lukáš",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1258,
+     "fide": 1676
+    },
+    {
+     "no": 3,
+     "id": 29930,
+     "name": "Hejdušek Ondřej",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1641,
+     "fide": 1832
+    },
+    {
+     "no": 4,
+     "id": 4109,
+     "name": "Švestka Jiří",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1677,
+     "fide": 1769
+    },
+    {
+     "no": 5,
+     "id": 55164,
+     "name": "Kratochvíl Jan",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1325,
+     "fide": 1720
+    },
+    {
+     "no": 6,
+     "id": 50059,
+     "name": "Dvořák Jakub",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1335,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 5367,
+     "name": "Hebron Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1594,
+     "fide": 1692
+    },
+    {
+     "no": 8,
+     "id": 55163,
+     "name": "Kabela Aleš",
+     "types": [],
+     "rtg": null,
+     "nat": 1430,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 16606,
+     "name": "Kiša Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 62242,
+     "name": "Mareš Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 40616,
+     "name": "Červinka Luděk",
+     "types": [],
+     "rtg": null,
+     "nat": 1270,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 64225,
+     "name": "David Marek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠO MKS Vyškov S",
+   "cz": 219472,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 3171,
+     "name": "Kudlička Robert",
+     "types": [
+      "V"
+     ],
+     "rtg": null,
+     "nat": 1758,
+     "fide": 1846
+    },
+    {
+     "no": 2,
+     "id": 4481,
+     "name": "Hradil Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1826,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 11579,
+     "name": "Štípský Libor",
+     "types": [],
+     "rtg": null,
+     "nat": 1535,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 55032,
+     "name": "Kejík Radim",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1373,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 3496,
+     "name": "Kocman Richard",
+     "types": [],
+     "rtg": null,
+     "nat": 1609,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 7175,
+     "name": "Zbořil Radomír",
+     "types": [],
+     "rtg": null,
+     "nat": 1437,
+     "fide": 1595
+    },
+    {
+     "no": 7,
+     "id": 13725,
+     "name": "Jedlička Radek",
+     "types": [],
+     "rtg": null,
+     "nat": 1439,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 16117,
+     "name": "Dufek Jaroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1619,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 1220,
+     "name": "Šarhan Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1827,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 58768,
+     "name": "Fric Pavel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 4611,
+     "name": "Vémola Stanislav",
+     "types": [],
+     "rtg": null,
+     "nat": 1630,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "ŠK Merta Slavkov C",
+   "cz": 219475,
+   "captain": "Vykoukal Vít",
+   "players": [
+    {
+     "no": 1,
+     "id": 24870,
+     "name": "Weiss Martin",
+     "types": [
+      "ZK"
+     ],
+     "rtg": null,
+     "nat": 1359,
+     "fide": null
+    },
+    {
+     "no": 2,
+     "id": 63928,
+     "name": "Leitner Slavoj",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 63612,
+     "name": "Krobot David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 25487,
+     "name": "Vykoukal Vít",
+     "types": [
+      "K"
+     ],
+     "rtg": null,
+     "nat": 1292,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 41430,
+     "name": "Weiss Zbyšek",
+     "types": [],
+     "rtg": null,
+     "nat": 1297,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 14099,
+     "name": "Suchý Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1510,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 64223,
+     "name": "Kučerňák Vojtěch",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 60398,
+     "name": "Komárek Lukáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 62331,
+     "name": "Mráz Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 56201,
+     "name": "Malý Jan",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": 1063,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 60341,
+     "name": "Suchý Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": 1072,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 56233,
+     "name": "Malý Jaroslav",
+     "types": [
+      "H"
+     ],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 9924,
+     "name": "Jeřábek Petr",
+     "types": [],
+     "rtg": null,
+     "nat": 1389,
+     "fide": 1595
+    },
+    {
+     "no": 14,
+     "id": 64226,
+     "name": "Smutný Adam Roman",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 64224,
+     "name": "Schwarz Richard",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 62666,
+     "name": "Weiss Samuel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 17,
+     "id": 11335,
+     "name": "Merta Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1490,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "Šachy Vyškov B",
+   "cz": 219473,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 50453,
+     "name": "Kolba Jiří",
+     "types": [],
+     "rtg": null,
+     "nat": 1476,
+     "fide": 1746
+    },
+    {
+     "no": 2,
+     "id": 52086,
+     "name": "Střelec Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1032,
+     "fide": null
+    },
+    {
+     "no": 3,
+     "id": 60522,
+     "name": "Hégr David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 54020,
+     "name": "Majetič Radek",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 61535,
+     "name": "Skýpala Daniel",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 62025,
+     "name": "Geryk Jan",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 63649,
+     "name": "Holub Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63909,
+     "name": "Soural Adam",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 63646,
+     "name": "Hanáková Nikol",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 10,
+     "id": 63647,
+     "name": "Neveselý Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 11,
+     "id": 33177,
+     "name": "Čermák Milan",
+     "types": [],
+     "rtg": null,
+     "nat": 1477,
+     "fide": 1696
+    },
+    {
+     "no": 12,
+     "id": 50147,
+     "name": "Hlaváčiková Lucia",
+     "types": [],
+     "rtg": null,
+     "nat": 1425,
+     "fide": 1660
+    },
+    {
+     "no": 13,
+     "id": 64365,
+     "name": "Zvara Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 45962,
+     "name": "Hruška Karel",
+     "types": [],
+     "rtg": null,
+     "nat": 1144,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 51910,
+     "name": "Malík Jakub",
+     "types": [],
+     "rtg": null,
+     "nat": 1039,
+     "fide": null
+    },
+    {
+     "no": 16,
+     "id": 53977,
+     "name": "Malík David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  },
+  {
+   "name": "Šachy Vyškov C",
+   "cz": 219478,
+   "captain": "",
+   "players": [
+    {
+     "no": 1,
+     "id": 55330,
+     "name": "Slava Vladyslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1378,
+     "fide": 1536
+    },
+    {
+     "no": 2,
+     "id": 50452,
+     "name": "Kočí Aneta",
+     "types": [],
+     "rtg": null,
+     "nat": 1123,
+     "fide": 1423
+    },
+    {
+     "no": 3,
+     "id": 64210,
+     "name": "Večeře Václav",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 4,
+     "id": 55488,
+     "name": "Maršál David",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 5,
+     "id": 57924,
+     "name": "Kubík Martin",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 6,
+     "id": 63908,
+     "name": "Němec Štěpán",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 7,
+     "id": 63910,
+     "name": "Viezbický Filip",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 8,
+     "id": 63907,
+     "name": "Davídek Eduard",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 9,
+     "id": 51101,
+     "name": "Snopek Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1199,
+     "fide": 1666
+    },
+    {
+     "no": 10,
+     "id": 51102,
+     "name": "Snopek Jan",
+     "types": [],
+     "rtg": null,
+     "nat": 1244,
+     "fide": 1457
+    },
+    {
+     "no": 11,
+     "id": 54103,
+     "name": "Snopek Miroslav",
+     "types": [],
+     "rtg": null,
+     "nat": 1131,
+     "fide": null
+    },
+    {
+     "no": 12,
+     "id": 58355,
+     "name": "Kubík Martin",
+     "types": [],
+     "rtg": null,
+     "nat": 1470,
+     "fide": null
+    },
+    {
+     "no": 13,
+     "id": 64106,
+     "name": "Šrotíř Ondřej",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 14,
+     "id": 62023,
+     "name": "Brunclík Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    },
+    {
+     "no": 15,
+     "id": 62609,
+     "name": "Halas Tomáš",
+     "types": [],
+     "rtg": null,
+     "nat": null,
+     "fide": null
+    }
+   ],
+   "venue": "",
+   "mail": ""
+  }
+ ],
+ "rounds": [
+  {
+   "no": 1,
+   "date": "2026-11-22",
+   "matches": [
+    {
+     "home": "Šachy Vyškov B",
+     "away": "Šachy Vyškov C"
+    },
+    {
+     "home": "ŠK Merta Slavkov C",
+     "away": "ŠK Merta Slavkov B"
+    },
+    {
+     "home": "ŠK Svornost Rousínovec",
+     "away": "ŠK Maják Vyškov"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "date": "2026-12-06",
+   "matches": [
+    {
+     "home": "Šachy Vyškov C",
+     "away": "ŠK Svornost Rousínovec"
+    },
+    {
+     "home": "ŠK Maják Vyškov",
+     "away": "ŠK Merta Slavkov C"
+    },
+    {
+     "home": "ŠO MKS Vyškov S",
+     "away": "Šachy Vyškov B"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "date": "2027-01-10",
+   "matches": [
+    {
+     "home": "ŠK Merta Slavkov B",
+     "away": "ŠK Maják Vyškov"
+    },
+    {
+     "home": "ŠK Merta Slavkov C",
+     "away": "Šachy Vyškov C"
+    },
+    {
+     "home": "ŠK Svornost Rousínovec",
+     "away": "ŠO MKS Vyškov S"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "date": "2027-01-24",
+   "matches": [
+    {
+     "home": "Šachy Vyškov B",
+     "away": "ŠK Svornost Rousínovec"
+    },
+    {
+     "home": "Šachy Vyškov C",
+     "away": "ŠK Merta Slavkov B"
+    },
+    {
+     "home": "ŠO MKS Vyškov S",
+     "away": "ŠK Merta Slavkov C"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "date": "2027-02-07",
+   "matches": [
+    {
+     "home": "ŠK Maják Vyškov",
+     "away": "Šachy Vyškov C"
+    },
+    {
+     "home": "ŠK Merta Slavkov B",
+     "away": "ŠO MKS Vyškov S"
+    },
+    {
+     "home": "ŠK Merta Slavkov C",
+     "away": "Šachy Vyškov B"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "date": "2027-02-21",
+   "matches": [
+    {
+     "home": "Šachy Vyškov B",
+     "away": "ŠK Merta Slavkov B"
+    },
+    {
+     "home": "ŠK Svornost Rousínovec",
+     "away": "ŠK Merta Slavkov C"
+    },
+    {
+     "home": "ŠO MKS Vyškov S",
+     "away": "ŠK Maják Vyškov"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "date": "2027-03-14",
+   "matches": [
+    {
+     "home": "Šachy Vyškov C",
+     "away": "ŠO MKS Vyškov S"
+    },
+    {
+     "home": "ŠK Maják Vyškov",
+     "away": "Šachy Vyškov B"
+    },
+    {
+     "home": "ŠK Merta Slavkov B",
+     "away": "ŠK Svornost Rousínovec"
+    }
+   ]
+  }
+ ]
+}
