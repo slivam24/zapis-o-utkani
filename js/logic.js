@@ -193,6 +193,14 @@ export function newMatch({ today } = {}) {
   };
 }
 
+/** Je v zápisu vybrané družstvo nebo hráč? */
+export const isStarted = (state) =>
+  !!(state.home.team || state.away.team || state.home.lineup.length || state.away.lineup.length);
+
+/** Jde zápis zahodit bez dotazu? Jen prázdný, nebo když archiv nese tutéž (či novější) verzi. */
+export const canDiscard = (state, archive) =>
+  !isStarted(state) || archive.some((m) => m.id === state.id && String(m.updatedAt) >= String(state.updatedAt));
+
 /**
  * Loga v zápisu: šachový svaz, krajský svaz, domácí, hosté. Tady je jen, která se mají použít;
  * obrázky se drží v zařízení (store.js) a logo, ke kterému obrázek není, se vynechá.

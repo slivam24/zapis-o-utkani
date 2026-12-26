@@ -1,5 +1,7 @@
 // Service worker: aplikace funguje bez internetu. Data (soupisky) se berou přednostně ze sítě.
-const CACHE = 'zapis-v34';
+const CACHE = 'zapis-v35';
+// Stažené soupisky mají vlastní mezipaměť, kterou nová verze aplikace nemaže.
+const DATA = 'zapis-data';
 const SHELL = [
   './',
   'index.html',
@@ -46,12 +48,27 @@ self.addEventListener('install', (e) => {
   );
 });
 
+const isDataPath = (path) => /\/data\/.+\.json$/.test(path);
+
+/** Do verze 34 byly soupisky v mezipaměti aplikace: před jejím smazáním se přenesou. */
+async function keepData(name) {
+  const [old, data] = await Promise.all([caches.open(name), caches.open(DATA)]);
+  for (const req of await old.keys()) {
+    if (isDataPath(new URL(req.url).pathname) && !(await data.match(req))) await data.put(req, await old.match(req));
+  }
+}
+
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+    (async () => {
+      // jen vlastní mezipaměti: na stejné adrese (github.io) běží i jiné aplikace
+      for (const k of await caches.keys()) {
+        if (!k.startsWith('zapis-') || k === CACHE || k === DATA) continue;
+        await keepData(k).catch(() => {}); // plné úložiště nesmí zastavit aktualizaci
+        await caches.delete(k);
+      }
+      await self.clients.claim();
+    })(),
   );
 });
 
@@ -63,19 +80,18 @@ self.addEventListener('fetch', (e) => {
 
   // data (seznam soutěží a jednotlivé soutěže): síť napřed, při selhání poslední uložená verze;
   // ukládá se bez ?t=…, aby obnovení vynucené z aplikace přepsalo tutéž položku
-  const isData = /\/data\/.+\.json$/.test(url.pathname);
-  if (isData) {
+  if (isDataPath(url.pathname)) {
     const key = new Request(`${url.origin}${url.pathname}`);
     e.respondWith(
       fetch(req)
         .then((res) => {
           if (res.ok) {
             const copy = res.clone();
-            caches.open(CACHE).then((c) => c.put(key, copy));
+            caches.open(DATA).then((c) => c.put(key, copy));
           }
           return res;
         })
-        .catch(() => caches.match(key).then((hit) => hit ?? Response.error())),
+        .catch(async () => (await (await caches.open(DATA)).match(key)) ?? (await caches.match(key)) ?? Response.error()),
     );
     return;
   }
