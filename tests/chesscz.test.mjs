@@ -155,7 +155,8 @@ test('import: soutěž jen na chess.cz dostane id podle chess.cz', () => {
 
 test('chess.cz: hrací místnost ze stránky družstva', () => {
   assert.equal(parseVenue(toDoc(fixture('druzstvo.html'))), 'Pernerova 18, 180 00 Praha 8');
-  assert.equal(parseVenue(toDoc('<table><tr><td>Kapitán družstva</td><td>X</td></tr></table>')), '');
+  assert.equal(parseVenue(toDoc('<table><tr><td>Hrací místnost</td><td></td></tr></table>')), '', 'oddíl ji nezadal');
+  assert.equal(parseVenue(toDoc('<table><tr><td>Kapitán družstva</td><td>X</td></tr></table>')), null, 'řádek chybí');
 });
 
 test('chess.cz: e-mail kapitána ze stránky družstva, bez telefonu', () => {
@@ -164,15 +165,20 @@ test('chess.cz: e-mail kapitána ze stránky družstva, bez telefonu', () => {
   // kapitán bez e-mailu: e-mail zástupce
   const noCap = `<table>${row('Kapitán družstva', 'Jan Novák, 606144420')}${row('Zástupce / Org. pracovník', 'Ivan H, Hrabal.I@Seznam.cz')}</table>`;
   assert.equal(parseTeamMail(toDoc(noCap)), 'hrabal.i@seznam.cz');
-  assert.equal(parseTeamMail(toDoc(`<table>${row('Kapitán družstva', 'Jan Novák, 606144420')}</table>`)), '');
+  const captain = row('Kapitán družstva', 'Jan Novák, 606144420');
+  const deputy = row('Zástupce / Org. pracovník', 'Ivan H, i@h.cz');
+  assert.equal(parseTeamMail(toDoc(`<table>${captain}${row('Zástupce / Org. pracovník', '')}</table>`)), '', 'nikdo ho nezadal');
+  assert.equal(parseTeamMail(toDoc(`<table>${captain}</table>`)), null, 'řádek zástupce chybí');
+  assert.equal(parseTeamMail(toDoc(`<table>${deputy}</table>`)), null, 'bez řádku kapitána se nebere zástupce');
   assert.equal(findMail('Pavel Chrz, pavel.chrz@sachyusti.cz, 606144420'), 'pavel.chrz@sachyusti.cz');
   assert.equal(findMail('nic'), '');
 });
 
 test('chess.cz: e-mail vedoucího soutěže z detailu soutěže', () => {
   assert.equal(parseLeaderMail(toDoc(fixture('soutez.html'))), 'simonperoutka05@gmail.com');
-  assert.equal(parseLeaderMail(toDoc('<ul><li>Vedoucí: X</li><li>Telefon: 1</li></ul>')), '');
-  assert.equal(parseLeaderMail(toDoc('<ul><li>Email: <a href="mailto:a@b.cz">a@b.cz</a></li></ul>')), '');
+  assert.equal(parseLeaderMail(toDoc('<ul><li>Vedoucí: X</li><li>Telefon: 1</li></ul>')), null, 'položka chybí');
+  assert.equal(parseLeaderMail(toDoc('<ul><li>Vedoucí: X</li><li>Email:</li></ul>')), '', 'nevyplněný');
+  assert.equal(parseLeaderMail(toDoc('<ul><li>Email: <a href="mailto:a@b.cz">a@b.cz</a></li></ul>')), null);
 });
 
 test('chess.cz: úklid textu hrací místnosti (chess.cz ho zkracuje na 70 znaků)', () => {

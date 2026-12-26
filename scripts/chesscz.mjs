@@ -48,16 +48,17 @@ export function parseLeagues(doc) {
 const MAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/;
 export const findMail = (s) => (MAIL_RE.exec(String(s ?? ''))?.[0] ?? '').toLowerCase();
 
-/** E-mail vedoucího soutěže z detailu soutěže (položka „Email:“ v seznamu s „Vedoucí:“), '' když není. */
+/** E-mail vedoucího soutěže z detailu soutěže (položka „Email:“ v seznamu s „Vedoucí:“). '' = nevyplněný, null = položka na stránce chybí. */
 export function parseLeaderMail(doc) {
   for (const ul of doc.querySelectorAll('ul')) {
     const items = [...ul.querySelectorAll('li')];
     if (!items.some((li) => /^Vedoucí\s*:/i.test(text(li)))) continue;
     const li = items.find((x) => /^E-?mail\s*:/i.test(text(x)));
-    const href = li?.querySelector('a[href^="mailto:"]')?.getAttribute('href') ?? '';
+    if (!li) return null;
+    const href = li.querySelector('a[href^="mailto:"]')?.getAttribute('href') ?? '';
     return findMail(decodeURIComponent(href.slice(7))) || findMail(text(li));
   }
-  return '';
+  return null;
 }
 
 /** Detail soutěže: číslo turnaje na chess-results a počet kol s výsledky po šachovnicích. */
@@ -217,24 +218,33 @@ const weekNo = (now = Date.now()) => Math.floor(now / (7 * 864e5));
 /** Má se hrací místnost družstva ověřit tento týden? */
 export const venueDue = (teamId, now = Date.now()) => teamId % VENUE_ROTATION === weekNo(now) % VENUE_ROTATION;
 
-/** Řádek tabulky na stránce družstva podle popisku v prvním sloupci ('' když není). */
+/** Řádek tabulky na stránce družstva podle popisku v prvním sloupci. Nevyplněný údaj má
+ * řádek prázdný (''), null = řádek chybí, tedy se změnila stránka a zůstat má údaj z minula. */
 function teamRow(doc, label) {
   for (const tr of doc.querySelectorAll('tr')) {
     const cells = [...tr.querySelectorAll('td,th')];
     if (cells.length >= 2 && label.test(text(cells[0]))) return text(cells[1]);
   }
-  return '';
+  return null;
 }
 
-/** Hrací místnost ze stránky družstva ('' když ji oddíl nezadal). */
-export const parseVenue = (doc) => cleanVenue(teamRow(doc, /^Hrací místnost$/));
+/** Hrací místnost ze stránky družstva ('' když ji oddíl nezadal, null když řádek chybí). */
+export function parseVenue(doc) {
+  const raw = teamRow(doc, /^Hrací místnost$/);
+  return raw === null ? null : cleanVenue(raw);
+}
 
 /**
  * E-mail kapitána družstva ze stránky družstva („Jméno, e-mail, telefon“). Když ho kapitán nemá,
- * vezme se e-mail zástupce / organizačního pracovníka. Telefon se nebere. '' když tam žádný není.
+ * vezme se e-mail zástupce / organizačního pracovníka. Telefon se nebere. '' když tam žádný není,
+ * null když potřebný řádek chybí.
  */
-export const parseTeamMail = (doc) =>
-  findMail(teamRow(doc, /^Kapitán družstva$/)) || findMail(teamRow(doc, /^Zástupce/));
+export function parseTeamMail(doc) {
+  const captain = teamRow(doc, /^Kapitán družstva$/);
+  if (captain === null) return null;
+  const deputy = teamRow(doc, /^Zástupce/);
+  return findMail(captain) || (deputy === null ? null : findMail(deputy));
+}
 
 /** Stránka „Rozpis“ (kompletní): [{ no, date, time, matches: [{ home, away }] }]. */
 export function parseSchedule(doc) {
