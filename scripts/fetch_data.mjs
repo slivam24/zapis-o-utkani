@@ -64,8 +64,11 @@ async function addTeamInfo(compId, teams, oldTeams = [], { force = false } = {})
     }
     try {
       const doc = toDoc(await fetchHtml(teamUrl(compId, t.cz)));
-      t.venue = parseVenue(doc);
-      t.mail = parseTeamMail(doc);
+      const venue = parseVenue(doc);
+      const mail = parseTeamMail(doc);
+      if (venue === null || mail === null) console.error(`  ! stránka družstva ${t.name}: chybí řádek s místností nebo kapitánem, zůstává údaj z minula`);
+      t.venue = venue ?? old?.venue ?? '';
+      t.mail = mail ?? old?.mail ?? '';
       fetched++;
     } catch (e) {
       keepOld();
@@ -75,10 +78,12 @@ async function addTeamInfo(compId, teams, oldTeams = [], { force = false } = {})
   return fetched;
 }
 
-/** E-mail vedoucího soutěže z detailu soutěže; když stránka nevyjde, zůstane ten z minula. */
+/** E-mail vedoucího soutěže z detailu soutěže; když stránka nevyjde nebo na ní chybí, zůstane ten z minula. */
 async function leaderMail(chesscz, old) {
   try {
-    return parseLeaderMail(toDoc(await fetchHtml(detailUrl(chesscz))));
+    const mail = parseLeaderMail(toDoc(await fetchHtml(detailUrl(chesscz))));
+    if (mail === null) throw new Error('na stránce chybí e-mail, zůstává údaj z minula');
+    return mail;
   } catch (e) {
     console.error(`  ! vedoucí soutěže: ${e.message}`);
     return typeof old === 'string' ? old : '';
