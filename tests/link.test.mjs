@@ -1,14 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
 import { encodeLink, decodeLink, hasLink, linkPayload } from '../js/link.js';
 import { newMatch, setBoardResult, totals } from '../js/logic.js';
 import qrcode from '../js/vendor/qrcode.js';
 
 const BASE = 'https://slivam24.github.io/zapis-o-utkani/';
-// sdílená data: seznam a soubor pro každou soutěž (viz scripts/data_store.mjs)
-const read = (f) => JSON.parse(fs.readFileSync(new URL(`../data/${f}`, import.meta.url)));
-const DATA = { competitions: read('index.json').competitions.map((c) => read(`comp/${c.id}.json`)) };
+// vymyšlená soutěž ve tvaru data/comp/<id>.json (ostrá data jsou ve větvi data)
+const player = (t) => (_, i) => ({
+  no: i + 1, id: 20000 + t * 100 + i, name: `Příjmení${t}${i} Jméno`, types: i === 1 ? ['K'] : i === 5 ? ['H'] : [],
+  rtg: null, nat: 1900 - i * 17, fide: i % 3 ? 1850 - i * 13 : null,
+});
+const team = (t) => ({ name: `ŠK Družstvo ${t} "A"`, cz: 219100 + t, captain: '', players: Array.from({ length: 14 }, player(t)) });
+const DATA = {
+  competitions: [{ id: 'kp', short: 'KP', name: 'Krajský přebor', group: '', tnr: 1507857, boards: 8, region: 'UKSS', season: '2026/2027', teams: [1, 2, 3, 4].map(team), rounds: [] }],
+};
 const clone = (x) => JSON.parse(JSON.stringify(x));
 
 /** Skutečné utkání ze soupisek: 8 šachovnic, výsledky, rozhodčí, záznam, podpisy. */
