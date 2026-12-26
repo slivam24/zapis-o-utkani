@@ -10,6 +10,7 @@ export const CHANGES = [
       'Oprava: klepnutí na už vybraný zápas <b>nesmaže sestavy a výsledky</b>. Před změnou zápasu, družstva nebo soutěže se aplikace zeptá a změna počtu šachovnic výsledky nechá.',
       'Oprava: když upravíš zápis otevřený <b>z archivu</b>, aplikace se před jeho zahozením zeptá.',
       'Oprava: stažené soupisky zůstanou v zařízení i po aktualizaci aplikace, takže jsou dál <b>bez internetu</b>.',
+      'Oprava: při změně zápasu, družstva nebo soutěže se smažou i <b>podpisy</b>, aby nezůstaly v zápisu jiného zápasu.',
       'Bezpečnost: ze souboru <b>s profilem</b> se z vlastních soutěží načtou jen platné údaje, upravený soubor už nemůže v aplikaci spustit cizí kód.',
     ],
   },

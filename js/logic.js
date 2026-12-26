@@ -193,9 +193,11 @@ export function newMatch({ today } = {}) {
   };
 }
 
-/** Je v zápisu vybrané družstvo nebo hráč? */
+export const isSigned = (state) => Object.values(state.sig ?? {}).some(Boolean);
+
+/** Je v zápisu vybrané družstvo, hráč nebo podpis? */
 export const isStarted = (state) =>
-  !!(state.home.team || state.away.team || state.home.lineup.length || state.away.lineup.length);
+  !!(state.home.team || state.away.team || state.home.lineup.length || state.away.lineup.length || isSigned(state));
 
 /** Jde zápis zahodit bez dotazu? Jen prázdný, nebo když archiv nese tutéž (či novější) verzi. */
 export const canDiscard = (state, archive) =>
