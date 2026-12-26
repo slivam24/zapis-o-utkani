@@ -1,0 +1,46 @@
+name: Nasazení webu
+
+# Složí web z kódu (hlavní větev) a soupisek (větev data) a nasadí ho na GitHub Pages.
+# Zápisy, které dělají samy úlohy, událost push nespustí, proto se nasazuje i po doběhnutí úloh s daty.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Aktualizace soupisek, Přidání soutěže z hlášení, Odebrat soutěž, Přidat soutěže z chess.cz]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  nasadit:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - name: Složit web
+        run: |
+          mkdir web
+          cp -r index.html manifest.webmanifest sw.js css icons img js data web/
+          rm -rf web/data/.git
+          test -s web/data/index.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v5

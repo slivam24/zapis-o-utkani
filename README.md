@@ -139,8 +139,8 @@ Typy hráčů: **K** kapitán, **ZK** zástupce kapitána, **H** host, **V** vol
 
 ## Data (soupisky a rozlosování)
 
-Soupisky a rozlosování soutěží ze `scripts/competitions.json` jsou v adresáři `data/`, rozdělené,
-aby aplikace nestahovala soupisky celé republiky (`scripts/data_store.mjs`):
+Soupisky a rozlosování soutěží ze `scripts/competitions.json` jsou v samostatné větvi **`data`** (na webu a při
+úlohách v adresáři `data/`), rozdělené, aby aplikace nestahovala soupisky celé republiky (`scripts/data_store.mjs`):
 
 - `data/index.json`: seznam soutěží bez soupisek (název, kraj, šachovnice, první a poslední kolo), desítky kB;
 - `data/comp/<id>.json`: jedna soutěž celá. Aplikace ji stáhne, až když se soutěž vybere. S nastaveným krajem
@@ -152,6 +152,10 @@ Obnova se spouští také po přidání soutěže z hlášení
 a kdykoli ručně přes **Actions → Aktualizace soupisek → Run workflow**. Nový soubor se uloží jen tehdy,
 když se soupisky nebo rozlosování opravdu změnily. V aplikaci se pak projeví po otevření s internetem
 nebo tlačítkem pro obnovení dat.
+
+**Kolik verzí se drží.** Větev `data` má jen 4 poslední verze, starší se při každém uložení zahodí
+(`scripts/save_data.mjs`). Kdo zmizí z listiny LOK nebo ze soupisek na chess.cz, zmizí po nejbližší aktualizaci z webu
+a po dalších čtyřech uloženích i z historie větve. Do hlavní větve se `data/` neukládá (je v `.gitignore`).
 
 GitHub vypíná plánované úlohy v repozitáři, kde se 60 dní nic nezměnilo. Pak stačí úlohu v záložce
 Actions znovu povolit (**Enable workflow**).
@@ -266,14 +270,17 @@ jde upravit čtení v `scripts/chesscz.mjs` (chess.cz) nebo `js/parse.js` (chess
 ## Nasazení (GitHub Pages)
 
 1. Repozitář → **Settings → Pages**.
-2. **Build and deployment → Source: Deploy from a branch**, větev `main`, složka `/ (root)`.
-3. Aplikace pak běží na `https://<účet>.github.io/zapis-o-utkani/`.
+2. **Build and deployment → Source: GitHub Actions**.
+3. Web skládá úloha **Nasazení webu** (`.github/workflows/nasazeni.yml`) z hlavní větve a z větve `data`. Spustí se
+   po každé změně hlavní větve a po každé úloze s daty, ručně přes **Actions → Nasazení webu → Run workflow**.
+4. Aplikace pak běží na `https://<účet>.github.io/zapis-o-utkani/`.
 
 ## Vývoj a testy
 
 ```bash
 npm install                 # jen linkedom, pro parsování HTML v Node
-npm test                    # 158 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
+git worktree add data data  # soupisky z větve data (jen pro lokální spuštění a stahování dat)
+npm test                    # 159 testů: logika zápisu, profil, PGN, svazový originál, hledání v LOK, parser, hrací místnosti, čtečky .xlsx a .xls, ratingy z LOK, přidávání soutěží, archiv, PDF, odkaz s QR
 npm run serve               # lokální spuštění: http://localhost:8080
 ```
 

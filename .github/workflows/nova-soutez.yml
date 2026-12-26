@@ -23,6 +23,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -55,16 +60,9 @@ jobs:
       - name: Uložit změny
         if: steps.add.outputs.code == '0'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A scripts/competitions.json data
-          if git diff --cached --quiet; then
-            echo "Beze změn."
-          else
-            git commit -m "Přidána soutěž z hlášení #${{ github.event.issue.number }}"
-            git pull --rebase --autostash
-            git push
-          fi
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/save_data.mjs "Přidána soutěž z hlášení #${{ github.event.issue.number }}"
 
       - name: Odpovědět do hlášení
         if: steps.add.outputs.code != '2'
