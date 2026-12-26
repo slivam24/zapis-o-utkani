@@ -48,7 +48,7 @@ const readJson = async (file, fallback = null) => {
  * Doplní družstvům z chess.cz hrací místnost (team.venue) a e-mail kapitána (team.mail);
  * '' = oddíl údaj nezadal. Telefony se neukládají. Vrací počet dotazů.
  */
-async function addTeamInfo(compId, teams, oldTeams = [], { force = false } = {}) {
+export async function addTeamInfo(compId, teams, oldTeams = [], { force = false, get = fetchHtml } = {}) {
   let fetched = 0;
   for (const t of teams) {
     if (!t.cz) continue;
@@ -63,7 +63,7 @@ async function addTeamInfo(compId, teams, oldTeams = [], { force = false } = {})
       continue;
     }
     try {
-      const doc = toDoc(await fetchHtml(teamUrl(compId, t.cz)));
+      const doc = toDoc(await get(teamUrl(compId, t.cz)));
       const venue = parseVenue(doc);
       const mail = parseTeamMail(doc);
       if (venue === null || mail === null) console.error(`  ! stránka družstva ${t.name}: chybí řádek s místností nebo kapitánem, zůstává údaj z minula`);
@@ -251,4 +251,4 @@ async function main() {
   return 0;
 }
 
-process.exit(await main());
+if (process.argv[1] === fileURLToPath(import.meta.url)) process.exit(await main());

@@ -27,13 +27,6 @@ function write(key, value) {
 
 export const loadDraft = () => read(KEY_DRAFT, null);
 export const saveDraft = (s) => write(KEY_DRAFT, s);
-export const clearDraft = () => {
-  try {
-    localStorage.removeItem(KEY_DRAFT);
-  } catch {
-    /* nic */
-  }
-};
 
 export const loadArchive = () => read(KEY_ARCHIVE, []);
 export const saveArchive = (list) => write(KEY_ARCHIVE, list);

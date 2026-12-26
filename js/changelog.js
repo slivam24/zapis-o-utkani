@@ -11,6 +11,7 @@ export const CHANGES = [
       'Oprava: když upravíš zápis otevřený <b>z archivu</b>, aplikace se před jeho zahozením zeptá.',
       'Oprava: stažené soupisky zůstanou v zařízení i po aktualizaci aplikace, takže jsou dál <b>bez internetu</b>.',
       'Oprava: při změně zápasu, družstva nebo soutěže se smažou i <b>podpisy</b>, aby nezůstaly v zápisu jiného zápasu.',
+      'Oprava: k vlastní soutěži jde doplnit <b>rozlosování i z uložené stránky</b> (.html) a soutěž nejde přidat bez počtu šachovnic.',
       'Bezpečnost: ze souboru <b>s profilem</b> se z vlastních soutěží načtou jen platné údaje, upravený soubor už nemůže v aplikaci spustit cizí kód.',
     ],
   },

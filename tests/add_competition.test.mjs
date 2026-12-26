@@ -144,3 +144,12 @@ test('odebraná soutěž se z chess.cz znovu nepřidá', async () => {
   assert.ok(!isRemoved(saved, 99, 500), 'jiná soutěž, která jen odkazuje na stejný turnaj');
   assert.ok(!isRemoved(saved, 12, null));
 });
+
+test('skripty se spustí i na Windows: nesmyslné zadání skončí chybou, ne tiše', async () => {
+  const { spawnSync } = await import('node:child_process');
+  for (const [script, ...args] of [['add_competition'], ['import_chesscz', '--kraj', 'nic'], ['remove_competition', 'neexistuje']]) {
+    const r = spawnSync(process.execPath, [path.join(ROOT, 'scripts', `${script}.mjs`), ...args], { encoding: 'utf8' });
+    assert.equal(r.status, 1, script);
+    assert.ok(r.stderr.length > 0, script);
+  }
+});

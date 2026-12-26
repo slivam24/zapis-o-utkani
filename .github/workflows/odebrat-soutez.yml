@@ -16,6 +16,7 @@ permissions:
 concurrency:
   group: data-update
   cancel-in-progress: false
+  queue: max # jinak by čekala jen jedna úloha a každá další by ji zrušila
 
 jobs:
   odebrat:
