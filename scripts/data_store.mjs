@@ -9,7 +9,6 @@ import path from 'node:path';
 
 const INDEX = 'index.json';
 const COMP_DIR = 'comp';
-const LEGACY = 'competitions.json';
 
 const readJson = async (file, fallback = null) => {
   try {
@@ -36,33 +35,22 @@ export function indexEntry(comp) {
   };
 }
 
-/**
- * Načte data z adresáře data/: { season, generated, comps: Map(id → celá soutěž) }.
- * Když nový tvar ještě není, vezme starý soubor data/competitions.json (jednorázový převod).
- */
+/** Načte data z adresáře data/: { season, generated, comps: Map(id → celá soutěž) }. */
 export async function readData(dir) {
   const index = await readJson(path.join(dir, INDEX));
-  if (!index) {
-    const legacy = await readJson(path.join(dir, LEGACY), { competitions: [] });
-    return {
-      season: legacy.season ?? null,
-      generated: legacy.generated ?? null,
-      comps: new Map((legacy.competitions ?? []).map((c) => [c.id, c])),
-    };
-  }
   const comps = new Map();
-  for (const e of index.competitions ?? []) {
+  for (const e of index?.competitions ?? []) {
     const full = await readJson(path.join(dir, COMP_DIR, `${safeId(e.id)}.json`));
     if (full) comps.set(e.id, full);
   }
-  return { season: index.season ?? null, generated: index.generated ?? null, comps };
+  return { season: index?.season ?? null, generated: index?.generated ?? null, comps };
 }
 
 const json = (x) => `${JSON.stringify(x, null, 1)}\n`;
 
 /**
- * Zapíše data: soubor soutěže jen když se změnil, seznam, smaže soubory odebraných soutěží a starý
- * data/competitions.json. Vrací seznam změněných souborů (prázdný = beze změn).
+ * Zapíše data: soubor soutěže jen když se změnil, seznam, smaže soubory odebraných soutěží.
+ * Vrací seznam změněných souborů (prázdný = beze změn).
  */
 export async function writeData(dir, { season, comps }, { now = new Date() } = {}) {
   const changed = [];
@@ -89,12 +77,6 @@ export async function writeData(dir, { season, comps }, { now = new Date() } = {
       await fs.rm(path.join(dir, COMP_DIR, f));
       changed.push(`${COMP_DIR}/${f} (smazáno)`);
     }
-  }
-  try {
-    await fs.rm(path.join(dir, LEGACY));
-    changed.push(`${LEGACY} (nahrazeno)`);
-  } catch {
-    /* už není */
   }
   const oldIndex = await readJson(path.join(dir, INDEX));
   const list = comps.map(indexEntry);

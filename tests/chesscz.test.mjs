@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { toDoc, parseRegionPage, parseLeagues, parseDetail, parseBoards, detectBoards, boardsUrl, parseAllRosters, parseSchedule, fetchCompetition, fetchHtml, rostersUrl, scheduleUrl, parseVenue, cleanVenue, venueDue, teamUrl, parseTeamMail, parseLeaderMail, findMail } from '../scripts/chesscz.mjs';
 import { parseKraj, seasonYear, makeEntry, otherSeason } from '../scripts/import_chesscz.mjs';
+import { addTeamInfo } from '../scripts/fetch_data.mjs';
 import { readData, writeData, indexEntry } from '../scripts/data_store.mjs';
 
 const fixture = (f) => fs.readFileSync(new URL(`./fixtures/chesscz/${f}`, import.meta.url), 'utf8');
@@ -202,4 +203,19 @@ test('chess.cz: hrací místnosti se ověřují po čtvrtinách, za čtyři týd
     const due = [0, 1, 2, 3].filter((w) => venueDue(id, w * week));
     assert.equal(due.length, 1, String(id));
   }
+});
+
+test('stránky družstev: údaj z minula zůstane, když řádek chybí nebo stránka nejde stáhnout', async () => {
+  const page = (venue, captain) => `<table>${venue}${captain}<tr><td>Zástupce</td><td></td></tr></table>`;
+  const row = (label, v) => `<tr><td>${label}</td><td>${v}</td></tr>`;
+  const run = async (html) => {
+    const team = { cz: 1, name: 'A' };
+    const get = async () => html ?? Promise.reject(new Error('HTTP 500'));
+    await addTeamInfo(10, [team], [{ cz: 1, name: 'A', venue: 'Stará 1', mail: 'stary@a.cz' }], { force: true, get });
+    return [team.venue, team.mail];
+  };
+  assert.deepEqual(await run(page(row('Hrací místnost', 'Nová 2'), row('Kapitán družstva', 'X, novy@a.cz'))), ['Nová 2', 'novy@a.cz']);
+  assert.deepEqual(await run(page(row('Hrací místnost', ''), row('Kapitán družstva', ''))), ['', ''], 'oddíl údaje smazal');
+  assert.deepEqual(await run(page(row('Místo', 'Nová 2'), row('Vedoucí družstva', 'X'))), ['Stará 1', 'stary@a.cz'], 'přejmenované popisky');
+  assert.deepEqual(await run(null), ['Stará 1', 'stary@a.cz'], 'stránka nejde stáhnout');
 });

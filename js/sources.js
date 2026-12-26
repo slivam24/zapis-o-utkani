@@ -9,8 +9,6 @@ import {
 } from './parse.js';
 import { xlsxToGrid } from './xlsx.js';
 
-const toDoc = (html) => new DOMParser().parseFromString(html, 'text/html');
-
 /** Krátké stabilní id pro soutěž nahranou ze souboru, u které není známé číslo turnaje. */
 function idFromName(name) {
   let h = 2166136261;
@@ -58,11 +56,12 @@ export async function readFiles(files) {
 /** Rozlosování z nahraného souboru, přiřazené k družstvům už načtené soutěže. */
 export function roundsFor(draw, teamNames) {
   if (!draw) return [];
-  return draw.grid ? parseRoundsFromGrid(draw.grid, teamNames) : parseRounds(toDoc(draw.html ?? ''), teamNames);
+  return draw.grid ? parseRoundsFromGrid(draw.grid, teamNames) : parseRounds(draw.doc, teamNames);
 }
 
 /** Soutěž z nahraných souborů. Soupisky jsou povinné, rozlosování nepovinné. */
 export async function buildFromFiles(files, { boards, short, url } = {}) {
+  if (!Number.isInteger(boards) || boards < 1 || boards > 24) throw new Error('Zadej počet šachovnic, celé číslo od 1 do 24.');
   const { roster, draw, title } = await readFiles(files);
   if (!roster) {
     throw new Error(
@@ -76,7 +75,7 @@ export async function buildFromFiles(files, { boards, short, url } = {}) {
     throw new Error('V souboru jsou soupisky jen jednoho družstva. Vypadá to na turnaj jednotlivců.');
   }
   const names = teams.map((t) => t.name);
-  const rounds = draw ? (draw.grid ? parseRoundsFromGrid(draw.grid, names) : parseRounds(draw.doc, names)) : [];
+  const rounds = roundsFor(draw, names);
 
   const [name, season] = splitSeason(clean(title));
   const tnr = tournamentNumber(url ?? '');

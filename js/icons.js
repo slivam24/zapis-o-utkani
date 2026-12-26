@@ -19,5 +19,3 @@ const PATHS = {
 /** SVG ikona jako HTML. Je jen ozdoba, význam nese text tlačítka nebo jeho aria-label. */
 export const icon = (name) =>
   `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${PATHS[name] ?? ''}</svg>`;
-
-export const ICON_NAMES = Object.keys(PATHS);

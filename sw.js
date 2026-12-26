@@ -1,5 +1,5 @@
 // Service worker: aplikace funguje bez internetu. Data (soupisky) se berou přednostně ze sítě.
-const CACHE = 'zapis-v37';
+const CACHE = 'zapis-v38';
 // Stažené soupisky mají vlastní mezipaměť, kterou nová verze aplikace nemaže.
 const DATA = 'zapis-data';
 const SHELL = [

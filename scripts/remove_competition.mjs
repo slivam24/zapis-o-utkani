@@ -69,4 +69,4 @@ async function main() {
   return 0;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) process.exit(await main());
+if (process.argv[1] === fileURLToPath(import.meta.url)) process.exit(await main());
