@@ -202,6 +202,11 @@ async function prefetchMyRegion() {
 
 function save() {
   S.updatedAt = new Date().toISOString();
+  storeDraft();
+}
+
+/** Uloží rozpracovaný zápis beze změny jeho verze (updatedAt): zápis jen otevřený z archivu není upravený. */
+function storeDraft() {
   showSaveWarning(!store.saveDraft(S));
   markSteps();
 }
@@ -239,7 +244,7 @@ function askPersistentStorage() {
 
 /** Po uvolnění místa (smazání z archivu) zkusit rozpracovaný zápis uložit znovu. */
 function retrySave() {
-  if ($('.store-bar')) save();
+  if ($('.store-bar')) storeDraft();
 }
 
 /** Stav soupisek v hlavičce. Na úzkém telefonu se text zkrátí, celý je v popisku. */
@@ -337,6 +342,10 @@ function setTeam(side, name) {
   // logo družstva zapnuté podle profilu (vždy, jen u mého družstva, nikdy)
   S.logos = { ...L.logoFlags(S), [side]: P.defaultLogoFlags(profile(), { [side]: name })[side] };
 }
+
+/** Změna družstva nebo soutěže smaže sestavy i výsledky: když nějaké jsou, zeptá se. */
+const okToClear = (sides = ['home', 'away']) =>
+  !sides.some((side) => S[side].lineup.length) || confirm('Změnou se smažou vybrané sestavy a zadané výsledky. Pokračovat?');
 
 function resetCompetition(id) {
   S.compId = id;
@@ -1852,12 +1861,10 @@ async function openFromLink() {
       return false;
     }
   }
-  const started = S.home.team || S.away.team || S.home.lineup.length || S.away.lineup.length;
-  const inArchive = store.loadArchive().some((x) => x.id === S.id);
   const signed = S.sig?.home || S.sig?.ref || S.sig?.away;
   if (S.id === m.id) {
     if (signed && !confirm('Tento zápis už v zařízení je i s podpisy. Nahradit ho verzí z QR kódu? Podpisy se smažou.')) return false;
-  } else if (started && !inArchive && !confirm('Otevřít zápis z QR kódu? Rozpracovaný zápis v tomto zařízení není v archivu a zahodí se.')) {
+  } else if (!L.canDiscard(S, store.loadArchive()) && !confirm('Otevřít zápis z QR kódu? Rozpracovaný zápis v tomto zařízení nebo jeho poslední změny nejsou v archivu a zahodí se.')) {
     return false;
   }
   S = m;
@@ -2303,7 +2310,7 @@ view.addEventListener('click', (e) => {
     case 'pickMatch': {
       const round = comp()?.rounds.find((r) => String(r.no) === String(S.round));
       const m = round?.matches[Number(el.dataset.i)];
-      if (!m) return;
+      if (!m || (S.home.team === m.home && S.away.team === m.away) || !okToClear()) return;
       setTeam('home', m.home);
       setTeam('away', m.away);
       if (round.date) S.date = round.date;
@@ -2385,6 +2392,7 @@ view.addEventListener('click', (e) => {
     }
     case 'pickComp': {
       if (el.dataset.id !== S.compId) {
+        if (!okToClear()) return;
         resetCompetition(el.dataset.id);
         compFailed = null;
         save();
@@ -2508,13 +2516,12 @@ view.addEventListener('click', (e) => {
       return newMatch();
     }
     case 'openArch': {
-      const m = store.loadArchive().find((x) => x.id === el.dataset.id);
+      const list = store.loadArchive();
+      const m = list.find((x) => x.id === el.dataset.id);
       if (!m) return;
-      const inArchive = store.loadArchive().some((x) => x.id === S.id);
-      const started = S.home.team || S.away.team || S.home.lineup.length || S.away.lineup.length;
-      if (started && !inArchive && S.id !== m.id && !confirm('Rozpracovaný zápis není v archivu a otevřením se zahodí. Pokračovat?')) return;
+      if (!L.canDiscard(S, list) && !confirm('Rozpracovaný zápis nebo jeho poslední změny nejsou v archivu a otevřením se zahodí. Pokračovat?')) return;
       S = JSON.parse(JSON.stringify(m));
-      save();
+      storeDraft();
       return goTo('vystup');
     }
     case 'delArch':
@@ -2555,7 +2562,8 @@ view.addEventListener('click', (e) => {
       if (!confirm('Smazat všechna data aplikace z tohoto zařízení? Zmizí rozpracovaný zápis, archiv, profil, loga i nastavení. Nejde to vrátit.')) return;
       store.clearAll();
       try {
-        caches?.keys?.().then((ks) => Promise.all(ks.map((k) => caches.delete(k)))).finally(() => location.reload());
+        // jen mezipaměti téhle aplikace: na stejné adrese (github.io) běží i jiné
+        caches?.keys?.().then((ks) => Promise.all(ks.filter((k) => k.startsWith('zapis-')).map((k) => caches.delete(k)))).finally(() => location.reload());
       } catch {
         location.reload();
       }
@@ -2653,12 +2661,11 @@ async function loadNewCompetition(files) {
     }
     if (!store.saveUserComp(comp)) throw new Error('Soutěž se nepodařilo uložit, úložiště zařízení je plné.');
     DATA = reloadUserComps();
-    S.compId = comp.id;
-    S.round = '';
-    S.home = { team: '', lineup: [], captain: '' };
-    S.away = { team: '', lineup: [], captain: '' };
-    S.results = {};
-    save();
+    const selected = okToClear();
+    if (selected) {
+      resetCompetition(comp.id);
+      save();
+    }
     showDataStatus();
     const players = comp.teams.reduce((n, t) => n + t.players.length, 0);
     addComp = {
@@ -2674,7 +2681,7 @@ async function loadNewCompetition(files) {
       error: '',
     };
     renderView();
-    toast('Soutěž je přidaná a vybraná.');
+    toast(selected ? 'Soutěž je přidaná a vybraná.' : 'Soutěž je přidaná, najdeš ji v nabídce.');
   } catch (e) {
     addComp = { ...addComp, busy: false, msg: '', error: e.message };
     renderView();
@@ -2799,6 +2806,7 @@ view.addEventListener('change', (e) => {
   if (el.dataset.venue) rememberVenue();
   switch (el.dataset.chg) {
     case 'comp':
+      if (!okToClear()) return renderView(); // vrátí výběr na původní soutěž
       resetCompetition(el.value);
       compFailed = null;
       save();
@@ -2808,7 +2816,7 @@ view.addEventListener('change', (e) => {
       // v kole hraje moje družstvo (z profilu) jediný zápas: vybere se sám
       const round = comp()?.rounds?.find((r) => String(r.no) === String(S.round));
       const mine = P.myMatches(profile(), round);
-      if (mine.length === 1 && !S.home.team && !S.away.team) {
+      if (mine.length === 1 && !L.isStarted(S)) {
         setTeam('home', mine[0].home);
         setTeam('away', mine[0].away);
         if (round.date) S.date = round.date;
@@ -2818,6 +2826,7 @@ view.addEventListener('change', (e) => {
       return renderView();
     }
     case 'team':
+      if (!okToClear([el.dataset.side])) return renderView(); // vrátí výběr na původní družstvo
       setTeam(el.dataset.side, el.value);
       save();
       return renderView();
@@ -2825,7 +2834,6 @@ view.addEventListener('change', (e) => {
       const n = parseInt(el.value, 10);
       // prázdné nebo nesmyslné vrátí počet podle soutěže
       S.boards = Number.isInteger(n) && n >= 1 && n <= 24 ? n : null;
-      S.results = {};
       save();
       return renderView();
     }
@@ -2900,9 +2908,7 @@ $('#appMenu').addEventListener('click', (e) => {
   if (!b) return;
   $('#appMenu').open = false;
   if (b.dataset.menu === 'new') {
-    const started = S.home.team || S.away.team || S.home.lineup.length || S.away.lineup.length;
-    const inArchive = store.loadArchive().some((x) => x.id === S.id);
-    if (!started || inArchive || confirm('Rozpracovaný zápis není v archivu. Zahodit ho a začít nový?')) newMatch();
+    if (L.canDiscard(S, store.loadArchive()) || confirm('Rozpracovaný zápis nebo jeho poslední změny nejsou v archivu. Zahodit je a začít nový?')) newMatch();
     return;
   }
   if (b.dataset.menu === 'oaplikaci') aboutSub = 'navod';

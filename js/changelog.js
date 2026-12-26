@@ -5,6 +5,14 @@
 
 export const CHANGES = [
   {
+    date: '2026-12-26',
+    items: [
+      'Oprava: klepnutí na už vybraný zápas <b>nesmaže sestavy a výsledky</b>. Před změnou zápasu, družstva nebo soutěže se aplikace zeptá a změna počtu šachovnic výsledky nechá.',
+      'Oprava: když upravíš zápis otevřený <b>z archivu</b>, aplikace se před jeho zahozením zeptá.',
+      'Oprava: stažené soupisky zůstanou v zařízení i po aktualizaci aplikace, takže jsou dál <b>bez internetu</b>.',
+    ],
+  },
+  {
     date: '2026-12-06',
     items: [
       'Oprava: v prohlížeči <b>Brave</b> aplikace hlásila, že nejde uložit obrázek zápisu, a PDF nešlo stáhnout. Drobný šum, který Brave do obrázku přidává kvůli ochraně proti sledování, už nevadí. Když Brave čtení opravdu blokuje, aplikace poradí, jak to v něm povolit.',

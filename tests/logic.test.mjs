@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {
   parseTypes, maxRestricted, minPlayers, fmtPoints, fmtDate, autoResult, boardResult,
   setBoardResult, totals, newMatch, validate, hasErrors, matchBoards, restrictedCount, homeIsWhite, slug, defaultCaptain,
-  ratingColumns, dominantRatingKey, ratingSummary,
+  ratingColumns, dominantRatingKey, ratingSummary, isStarted, canDiscard,
 } from '../js/logic.js';
 
 const p = (no, types = [], name = `Hrac ${no}`) => ({ no, name, types, nat: 1800, fide: null });
@@ -260,4 +260,22 @@ test('plátno: barvy s drobným šumem (Brave) projdou, zablokované plátno ne'
   assert.ok(!nearColor([0, 0, 0, 0], [10, 200, 30]), 'průhledné plátno');
   assert.ok(!nearColor([93, 12, 177, 255], [250, 20, 140]), 'náhodná data');
   assert.ok(!nearColor(undefined, [10, 200, 30]));
+});
+
+test('zahození zápisu bez dotazu: jen prázdný nebo ve stejné verzi v archivu', () => {
+  assert.ok(!isStarted(newMatch()));
+  assert.ok(canDiscard(newMatch(), []));
+  const s = match([1], [1]);
+  s.updatedAt = '2026-12-26T10:00:00.000Z';
+  assert.ok(!canDiscard(s, []), 'v archivu není');
+  assert.ok(canDiscard(s, [{ ...s }]), 'v archivu je tatáž verze');
+  assert.ok(!canDiscard({ ...s, updatedAt: '2026-12-26T10:05:00.000Z' }, [s]), 'po archivaci upravený');
+});
+
+test('změna počtu šachovnic nechá zadané výsledky', () => {
+  const s = match([1, 2, 3], [1, 2, 3]);
+  setBoardResult(s, 1, 'W');
+  setBoardResult(s, 3, 'D');
+  assert.deepEqual(totals(s, 2), { home: 1, away: 0, missing: [2] });
+  assert.equal(boardResult(s, 3), 'D');
 });
